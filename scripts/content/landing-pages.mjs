@@ -89,6 +89,90 @@ export const LANDING_PAGES = [
         cta: { h2: ['Know How Your Bridge Behaves', 'Under Live Loads'], sub: 'Tell us about the bridge, its age and its traffic. We will recommend what to measure and where.' },
     },
 
+    // Sources: case-studies/railway-bridge-fatigue-life-assessment-load-testing,
+    // solutions/railway-bridge-monitoring. The load test programme in that case
+    // study is a methodology still to be agreed with the railway, so this page
+    // must not describe it as completed fieldwork.
+    {
+        file: 'solutions/bridge-load-testing.html',
+        title: 'Bridge Load Testing in India | Railway Bridges | Sentra',
+        description: 'Bridge load testing in India for steel railway bridges: static, moving and braking tests under RDSO guidance, with strain data and a calibrated FE model.',
+        serviceName: 'Bridge Load Testing',
+        asset: 'railway',
+        heroImage: '../image/solutions/landing-pages/railway/railway-bridge-field.webp',
+        heroAlt: 'Railway bridge crossing the Adyar River in Chennai, viewed from the riverbank',
+        fieldImage: '../image/solutions/landing-pages/railway/bridge-inspection.webp',
+        fieldAlt: 'Structural engineers carrying out a close bridge inspection',
+        fieldCaption: 'Reference inspection image: engineers examine bridge details before measurement locations are finalised.',
+        workflowImage: '../image/solutions/showcase/shm/Vibration Sensor Deployment.webp',
+        workflowAlt: 'Vibration sensor installed on an infrastructure asset for continuous data acquisition',
+        workflow: [
+            ['Plan', 'Review the drawings and traffic information, then agree the test programme with the railway.'],
+            ['Instrument', 'Fix strain gauges and accelerometers on the members where fatigue is a realistic risk.'],
+            ['Test', 'Run the agreed static and moving load tests while the sensors record.'],
+            ['Calibrate', 'Adjust the finite element model until it matches what the bridge actually did.'],
+        ],
+        signal: ['KNOWN LOAD', 'Static and moving tests', 'Strain + acceleration'],
+        tags: ['Static Tests', 'Moving Load Tests', 'Braking Tests', 'FE Calibration', 'RDSO Guidance'],
+        h1: ['Bridge Load', 'Testing in India'],
+        lead: 'A load test shows how a bridge responds to a load you know. We instrument the span, agree the test runs with the railway, and use the results to calibrate a finite element model.',
+        intro: {
+            h2: ['Why Load', 'Test a', 'Bridge'],
+            paras: [
+                'A load test gives you a known input and a measured output. Stand a locomotive on a span, or send a test train across at a set speed, and you can see how much strain and acceleration that load produces. Calibration needs that relationship. Normal traffic does a different job: it shows what the bridge goes through in service, which is what a fatigue cycle count needs. A proper assessment uses both.',
+                'This matters most on older steel bridges. Indian Railways is moving to heavier axle loads, and on a bridge built decades ago the hard part is not showing it can carry a 25 tonne axle once. You have to show how many more times it can carry one before fatigue becomes the limit.',
+                'The test data also keeps the analysis honest. An uncalibrated model reflects its builder\'s assumptions, especially about boundary conditions and connection stiffness. Once it matches the measured response, you can trust its predictions at details that have no sensors.',
+            ],
+            listTitle: 'What We Measure During a Load Test',
+            list: [
+                'Stress ranges at critical members (strain gauges)',
+                'Dynamic behaviour and natural frequencies (accelerometers)',
+                'Mid-span deflection (LVDTs)',
+                'Axial strain, bending and out-of-plane behaviour, separated by where each gauge sits',
+                'Girder temperature, to separate thermal movement from load response',
+            ],
+        },
+        stats: {
+            title: ['What the Methodology', 'Specifies'],
+            sub: 'From our fatigue life assessment methodology for two steel bridges in South Central Railway\'s Vijayawada Division. The detailed test programme is agreed with the railway before work starts.',
+            items: [
+                ['6', 'Load test conditions, from a stationary locomotive to braking'],
+                ['8', 'Strain gauges specified for Bridge No. 615 UP'],
+                ['4', '3-axis MEMS accelerometers specified for the same bridge'],
+                ['20 km/h', 'Approximate speed for the slow moving and braking tests'],
+                ['100 Hz', 'Upper sampling rate of the specified strain gauges'],
+            ],
+            link: ['Read the full methodology', '/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html'],
+        },
+        proof: {
+            title: ['Our Railway', 'Bridge Work'],
+            sub: 'What we have published on railway bridges, and what each piece covers.',
+            cards: [
+                ['Fatigue Life Assessment & Load Testing', 'Methodology for two steel bridges, South Central Railway, Vijayawada Division: RDSO, BS-106R, BS 5400 Part 10.', '/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html'],
+                ['IoT Bridge Monitoring on Railway Bridges', 'Strain, deflection, acceleration and tilt under live train loads, with fatigue-life estimation.', '/case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html'],
+                ['Railway Bridge Digital Twin', 'Drone and LiDAR capture of a 40.23 m open web girder bridge for South Central Railway.', '/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html'],
+            ],
+        },
+        hardware: [
+            ['Strain Gauge', 'Stress ranges and fatigue cycles at critical members under test and traffic loads.', '../products/strain-gauges.html'],
+            ['Accelerometer', 'Dynamic response and natural frequencies, used to check the finite element model.', '../products/accelerometers.html'],
+            ['Wireless Tiltmeter', 'Tilt and settlement at piers and bearings, if monitoring continues after the test.', '../products/tiltmeter.html'],
+        ],
+        faqs: [
+            { q: 'What is a bridge load test?',
+              a: 'A controlled test where a known load, such as a stationary locomotive or a test train at a set speed, is placed on or run across a span while sensors record the response. The results show how measured strain and acceleration relate to that load, and they are used to calibrate a finite element model of the bridge.' },
+            { q: 'Which load tests are run on a railway bridge?',
+              a: 'The conditions listed under RDSO guidance are a locomotive static test, a wagon static test, a slow moving test at about 20 km/h, a fast moving test at track design speed, accelerating load tests and a braking test at about 20 km/h on dynamic brakes. Which tests run, and in what order, is agreed with the railway for each site.' },
+            { q: 'Why run a load test if you can monitor normal traffic?',
+              a: 'They answer different questions. A controlled test gives a known input and a measured output, which is what model calibration needs. Normal traffic shows what the bridge goes through in service, which is what the fatigue cycle count needs. You need both.' },
+            { q: 'Which standards does the work follow?',
+              a: 'For railway bridges, our methodology is written against RDSO requirements, BS-106R guidance for instrumentation and the fatigue assessment provisions of BS 5400 Part 10.' },
+            { q: 'How much does bridge load testing cost?',
+              a: 'There is no fixed price. Scope depends on the number of spans and members instrumented, track access and block arrangements, which tests are run, whether finite element calibration and a fatigue assessment are included, and the reporting required. Request an assessment and we will scope it for your bridge.' },
+        ],
+        cta: { h2: ['Plan a Load Test', 'for Your Bridge'], sub: 'Tell us about the bridge, its age and the loading you need to justify. We will recommend which tests to run and what to measure.' },
+    },
+
     // Sources: blogs/monitoring-construction-induced-vibrations,
     // industries/construction-tunnelling-monitoring, solutions/geotechnical-and-foundation-monitoring.
     {

@@ -13,17 +13,36 @@ export default {
             return Response.redirect(new URL('/' + url.search, url), 301);
         }
 
-        // html_handling is "none": /dir/ is served from dir/index.html, and
-        // /foo is 301'd to /foo.html (the form canonicals and sitemap.xml use)
-        // so Google sees one URL per page instead of two.
+        // html_handling is "none": / is served from index.html, /dir and /dir/
+        // are 301'd to /dir/index.html, and /foo is 301'd to /foo.html (the forms
+        // canonicals and sitemap.xml use) so Google sees one URL per page.
         if (request.method === 'GET' || request.method === 'HEAD') {
-            if (url.pathname.endsWith('/')) {
-                const res = await env.ASSETS.fetch(new Request(new URL(`${url.pathname}index.html`, url), request));
+            // Every page advertises a Markdown twin at <page>.md with
+            // <link rel="alternate">. The files are generated into _md/.
+            if (url.pathname.endsWith('.md')) {
+                const twin = await env.ASSETS.fetch(new URL(`/_md${url.pathname}`, url));
+                if (twin.ok) {
+                    return new Response(request.method === 'HEAD' ? null : twin.body, {
+                        headers: {
+                            'content-type': 'text/markdown; charset=utf-8',
+                            // An alternate of the HTML page, not a page in its own right.
+                            link: `<${url.origin}${url.pathname.replace(/\.md$/, '.html')}>; rel="canonical"`,
+                            'x-robots-tag': 'noindex',
+                            'cache-control': 'public, max-age=3600',
+                            'x-content-type-options': 'nosniff',
+                        },
+                    });
+                }
+            } else if (url.pathname === '/') {
+                const res = await env.ASSETS.fetch(new Request(new URL('/index.html', url), request));
                 if (res.ok || res.status === 304) return res;
             } else {
-                const candidate = new URL(`${url.pathname}.html`, url);
-                const res = await env.ASSETS.fetch(new Request(candidate, { method: 'HEAD' }));
-                if (res.ok) return Response.redirect(new URL(candidate.pathname + url.search, url), 301);
+                const dir = url.pathname.replace(/\/$/, '');
+                const candidates = url.pathname.endsWith('/') ? [`${dir}/index.html`] : [`${dir}.html`, `${dir}/index.html`];
+                for (const path of candidates) {
+                    const res = await env.ASSETS.fetch(new Request(new URL(path, url), { method: 'HEAD' }));
+                    if (res.ok) return Response.redirect(new URL(path + url.search, url), 301);
+                }
             }
         }
 

@@ -59,6 +59,7 @@ export const PILLARS = {
                 ['fa-microchip', 'SHM Sensors', 'Which sensor measures what', '/technology/shm-sensors.html'],
                 ['fa-file-arrow-down', 'Sensor Selection Guide (PDF)', 'Which sensor for which failure mode', '/technology/sensor-selection-guide.html'],
                 ['fa-file-lines', 'Case Study: Highway Bridges', 'A year of continuous data on a 30-year-old bridge', '/case-studies/structural-health-monitoring-of-highway-bridges.html'],
+                ['fa-book-open', 'What Is Structural Health Monitoring?', 'The full guide to SHM systems and sensors', '/blogs/structural-health-monitoring.html'],
             ],
         },
         faqs: [
@@ -106,6 +107,7 @@ export const PILLARS = {
             title: 'Bridge Monitoring: Services, Case Studies and Guides',
             links: [
                 ['fa-train', 'Railway Bridge Monitoring', 'Strain, vibration and fatigue under live rail loads', '/solutions/railway-bridge-monitoring.html'],
+                ['fa-weight-hanging', 'Bridge Load Testing', 'Static and moving tests with a calibrated model', '/solutions/bridge-load-testing.html'],
                 ['fa-magnifying-glass', 'Bridge Inspection & Condition Assessment', 'Drone, NDT and AI-assisted inspection', '/solutions/bridge-inspection-and-condition-assessment.html'],
                 ['fa-chart-line', 'Bridge Fatigue & Residual Life', 'Remaining life from measured stress ranges', '/solutions/fatigue-and-residual-life-assessment.html'],
                 ['fa-file-lines', 'Case Study: BridgePulse', 'AI and drone bridge health monitoring', '/case-studies/bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.html'],
@@ -180,15 +182,15 @@ export const PILLARS = {
         asset: '',
         engineer: 'Talk to an Engineer',
         seo: {
-            title: 'Infrastructure Digital Twin for Monitoring | Sentra',
-            description: 'Infrastructure digital twins built from LiDAR and drone capture, with live IoT sensor data bound to each component, for bridges, railways, substations and buildings.',
+            title: 'Infrastructure Digital Twin Services in India | Sentra',
+            description: 'Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data bound to each component, for bridges, railways and substations.',
             subtitle: {
                 from: /<p class="sol-hero-subtitle">A living digital replica of your physical assets, integrating BIM, IoT sensor\s+data, and predictive analytics to enable real-time visibility, simulation, and smarter decisions.<\/p>/,
-                to: '<p class="sol-hero-subtitle">Digital twins for infrastructure monitoring and asset management: measured reality capture, BIM and live IoT sensor data in one model of your asset.</p>',
+                to: '<p class="sol-hero-subtitle">Digital twins for bridges, railways and substations in India: measured reality capture, BIM and live IoT sensor data in one model of your asset.</p>',
             },
         },
         guide: {
-            title: 'Planning an Infrastructure Digital Twin',
+            title: 'Planning an Infrastructure Digital Twin in India',
             subtitle: 'What goes into a monitoring-grade digital twin, how long it takes, and what to check before you commission one.',
             cards: [
                 { icon: 'fa-cube', title: 'What goes into it',
@@ -208,7 +210,7 @@ export const PILLARS = {
                 { icon: 'fa-plug', title: 'Platforms and protocols',
                   body: '<p>Delivered twins run in a browser-based viewer that combines 360° imagery, point cloud and the 3D model with measurement and records. Monitoring hardware reports over LoRaWAN, 4G and Modbus RTU. If you already run a twin or asset platform, we confirm what we can deliver into it before quoting.</p>' },
                 { icon: 'fa-train', title: 'Twins we have delivered',
-                  body: '<p>We built a twin of a 40.23 m open web girder railway bridge for South Central Railway, and a digital asset model of TGNPDCL\'s Bathupally substation. <a href="/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html">Railway bridge twin</a> · <a href="/case-studies/substation-digital-asset-management-predictive-maintenance.html">Substation case study</a></p>' },
+                  body: '<p>In India, we built a twin of a 40.23 m open web girder railway bridge for South Central Railway, and a digital asset model of TGNPDCL\'s Bathupally substation. <a href="/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html">Railway bridge twin</a> · <a href="/case-studies/substation-digital-asset-management-predictive-maintenance.html">Substation case study</a></p>' },
             ],
         },
         cluster: {
@@ -295,7 +297,7 @@ export const PILLARS = {
                 { icon: 'fa-diagram-project', title: 'How it is deployed',
                   body: '<p>We survey geometry, camber and bearing condition before instrumenting. Controlled train runs set reference stress and deflection profiles. Then we record continuously at operational speeds, log timestamped data automatically to the cloud, and validate it against the design model.</p>' },
                 { icon: 'fa-weight-hanging', title: 'Load testing',
-                  body: '<p>Under RDSO guidance the test conditions include a stationary locomotive and wagon, slow and design-speed moving loads, accelerating loads, and braking at about 20 km/h. Which tests run, and in what order, is agreed with the railway beforehand.</p>' },
+                  body: '<p>Under RDSO guidance the test conditions include a stationary locomotive and wagon, slow and design-speed moving loads, accelerating loads, and braking at about 20 km/h. Which tests run, and in what order, is agreed with the railway beforehand. <a href="/solutions/bridge-load-testing.html">Bridge load testing</a></p>' },
                 { icon: 'fa-clock', title: 'Monitoring period',
                   body: '<p>Our steel plate girder deployment logged continuously for three months at 100 Hz. For fatigue assessment, the methodology recommends around four weeks at 50–100 Hz, plus 72 hours of normal traffic for a selected train.</p>' },
                 { icon: 'fa-indian-rupee-sign', title: 'What drives the cost',
@@ -317,6 +319,8 @@ export const PILLARS = {
             links: [
                 ['fa-heart-pulse', 'Structural Health Monitoring', 'The full SHM service', '/solutions/structural-health-monitoring.html'],
                 ['fa-train', 'Railway Infrastructure Monitoring', 'Track, bridges and rail structures', '/industries/railway-infrastructure-monitoring.html'],
+                ['fa-weight-hanging', 'Bridge Load Testing', 'Static and moving tests with a calibrated model', '/solutions/bridge-load-testing.html'],
+                ['fa-route', 'Railway Track Monitoring Systems', 'What to measure on the track itself', '/blogs/railway-track-monitoring-system.html'],
                 ['fa-road-bridge', 'Bridge Monitoring System', 'Highway and road bridges', '/industries/bridges-highways-monitoring.html'],
                 ['fa-chart-line', 'Fatigue & Residual Life Assessment', 'Remaining life from measured stress ranges', '/solutions/fatigue-and-residual-life-assessment.html'],
                 ['fa-cube', 'Case Study: Railway Bridge Digital Twin', 'Drone and LiDAR for a 40.23 m girder bridge', '/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html'],
@@ -328,8 +332,51 @@ export const PILLARS = {
         faqs: [],
     },
 
+    'solutions/bridge-load-testing.html': {
+        asset: 'railway',
+        engineer: 'Talk to an SHM Engineer',
+        guide: {
+            title: 'Planning a Bridge Load Test',
+            subtitle: 'Which tests to run, where the sensors go and what you should have at the end, based on our methodology for steel railway bridges.',
+            cards: [
+                { icon: 'fa-weight-hanging', title: 'The test conditions',
+                  body: '<ul><li>Locomotive static test</li><li>Wagon static test</li><li>Slow moving test at about 20 km/h</li><li>Fast moving test at track design speed</li><li>Accelerating load tests</li><li>Braking test at about 20 km/h on dynamic brakes</li></ul>' },
+                { icon: 'fa-train', title: 'Why each kind of test',
+                  body: '<p>Static tests separate the load effect from the dynamic effect. Moving tests add speed. The braking test adds longitudinal force, which is the case most often underestimated. Which tests run, and in what order, depends on the structural and traffic information for the site.</p>' },
+                { icon: 'fa-diagram-project', title: 'Where the sensors go',
+                  body: '<p>Not evenly across the bridge. Gauges go on members that see repeated large stress ranges under train loading, such as bottom long girders, flanges and cross girders. A gauge in the wrong place measures a member that was never at risk. Final positions are confirmed against the structural drawings and the agreed test plan.</p>' },
+                { icon: 'fa-cube', title: 'Calibrating the model',
+                  body: '<p>We build a finite element model of the instrumented span, then adjust it until its predicted strain and acceleration match the test results. Natural frequencies are a useful check: if a model reproduces the strain but gets the frequencies wrong, something in its assumptions needs fixing.</p>' },
+                { icon: 'fa-indian-rupee-sign', title: 'What drives the cost',
+                  body: costPara([
+                      'Number of spans and members instrumented',
+                      'Track access and block arrangements',
+                      'Which tests are run',
+                      'Whether FE calibration and fatigue assessment are included',
+                      'Depth of reporting',
+                  ]) },
+                { icon: 'fa-chart-line', title: 'What you get at the end',
+                  body: '<p>Measured strain and acceleration for each test, and a finite element model calibrated against them. If fatigue is in scope, you also get accumulated damage and a residual life estimate. <a href="/solutions/fatigue-and-residual-life-assessment.html">Fatigue &amp; residual life assessment</a></p>' },
+            ],
+        },
+        cluster: {
+            title: 'Bridge Load Testing: Related Services and Reading',
+            links: [
+                ['fa-train', 'Railway Bridge Monitoring', 'Strain, vibration and fatigue under live rail loads', '/solutions/railway-bridge-monitoring.html'],
+                ['fa-chart-line', 'Fatigue & Residual Life Assessment', 'Remaining life from measured stress ranges', '/solutions/fatigue-and-residual-life-assessment.html'],
+                ['fa-magnifying-glass', 'Bridge Inspection & Condition Assessment', 'Drone, NDT and AI-assisted inspection', '/solutions/bridge-inspection-and-condition-assessment.html'],
+                ['fa-heart-pulse', 'Structural Health Monitoring', 'The full SHM service', '/solutions/structural-health-monitoring.html'],
+                ['fa-file-lines', 'Case Study: Fatigue Life & Load Testing', 'Methodology for two steel railway bridges', '/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html'],
+                ['fa-book-open', 'Fatigue Life Assessment Explained', 'Rainflow counting, S-N curves and Miner\'s rule', '/blogs/fatigue-life-assessment.html'],
+                ['fa-ruler', 'What Is a Strain Gauge?', 'How stress is measured on steel members', '/blogs/what-is-a-strain-gauge-types-working-principle.html'],
+                ['fa-wave-square', 'What Is an Accelerometer Sensor?', 'Types and working principles', '/blogs/what-is-an-accelerometer-sensor-guide.html'],
+            ],
+        },
+        faqs: [],
+    },
+
     'solutions/construction-vibration-monitoring.html': {
-        asset: 'building',
+        asset:  'building',
         engineer: 'Talk to an Engineer',
         guide: {
             title: 'Setting Up Vibration Monitoring Around Your Site',
@@ -486,7 +533,7 @@ export const POST_CLUSTERS = [
             'article/predictive-maintenance-industrial-facilities-iot-vibration-sensors.html',
             'article/intelligent-pump-house-monitoring-and-control.html',
             'blogs/intelligent-pump-house-monitoring-and-control.html',
-            'blogs/asset-monitoring-facility-management.html',
+            ['blogs/asset-monitoring-facility-management.html', ['Asset Monitoring & Management Solutions', '/solutions/asset-monitoring-and-management-solutions.html']],
             'blogs/advanced-iot-solutions.html',
         ],
     },
