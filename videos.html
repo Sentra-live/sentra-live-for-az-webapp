@@ -2301,7 +2301,7 @@
             <div class="yv-search-row">
                 <div class="yv-search">
                     <i class="fa-solid fa-magnifying-glass"></i>
-                    <input id="yvSearchInput" type="text" placeholder="Search videos & shorts…" aria-label="Search videos and shorts">
+                    <input id="yvSearchInput" type="text" placeholder="Search videos, podcasts & shorts…" aria-label="Search videos, podcasts and shorts">
                     <button id="yvSearchClear" class="yv-search-clear" type="button" aria-label="Clear search">✕</button>
                 </div>
                 <span class="yv-search-count" id="yvSearchCount">5 Videos</span>
@@ -2323,7 +2323,7 @@
             <!-- No results -->
             <div class="yv-empty" id="yvEmpty">
                 <i class="fa-solid fa-magnifying-glass"></i>
-                <p>No videos or shorts found.</p>
+                <p>No videos, podcasts or shorts found.</p>
                 <button id="yvEmptyClear" type="button">Clear search</button>
             </div>
 
@@ -2332,11 +2332,24 @@
                 <div class="yv-section-head">
                     <span class="yv-section-icon"><i class="fa-solid fa-video"></i></span>
                     <h2 class="yv-section-title">Videos</h2>
-                    <span class="yv-section-count">10</span>
+                    <span class="yv-section-count">12</span>
                 </div>
                 <p class="yv-section-desc">Product demos, project spotlights, and technology explainers from the Clove
                     Technologies &amp; Sentra channel.</p>
                 <div class="yv-grid" id="yvVideoGrid">
+                    <!-- cards injected below -->
+                </div>
+            </div>
+
+            <!-- ══ PODCASTS ══ -->
+            <div class="yv-section" id="podcasts">
+                <div class="yv-section-head">
+                    <span class="yv-section-icon"><i class="fa-solid fa-podcast"></i></span>
+                    <h2 class="yv-section-title">Podcasts</h2>
+                    <span class="yv-section-count">1</span>
+                </div>
+                <p class="yv-section-desc">In-depth episodes on how monitoring and digital twins keep infrastructure safe.</p>
+                <div class="yv-grid" id="yvPodcastGrid">
                     <!-- cards injected below -->
                 </div>
             </div>
@@ -2666,6 +2679,8 @@
     <script>
         (function () {
             var videos = [
+                { id: "HEsQS5ezXhE", title: "From Physical Railway Bridge to Digital Twin | Reality Capture & Infrastructure Intelligence", dur: "0:38", cat: "Digital Twin" },
+                { id: "p34QMUpEIQg", title: "From Smart Sensors to Early Alerts: Protecting Communities from Flood Risks", dur: "1:05", cat: "Flood Monitoring" },
                 { id: "90-Rqc9rHq8", title: "From LiDAR Scan to Interactive 3D Experience", dur: "0:57", cat: "LiDAR & 3D Scanning" },
                 { id: "EcCtWOFLGuI", title: "Drone LiDAR vs Terrestrial LiDAR: Which Is Better for Infrastructure Monitoring?", dur: "2:24", cat: "LiDAR & 3D Scanning" },
                 { id: "xmviDUnrtNo", title: "Connected Asset Intelligence for Water Infrastructure | SENTRA by Clove Technologies", dur: "1:15", cat: "Water Infrastructure" },
@@ -2676,6 +2691,10 @@
                 { id: "SdzX8MXYcis", title: "Predict Failures Before They Happen | Structural Health Monitoring by Sentra", dur: "1:40", cat: "Structural Health Monitoring" },
                 { id: "G91JkA9I2TE", title: "10 Early Warning Signs Your Bridge Needs Structural Monitoring | Sentra", dur: "1:11", cat: "Structural Health Monitoring" },
                 { id: "2vN1-4tC3q4", title: "Detect Structural Movement Early with Sentra Tiltmeter | Real-Time Tilt Monitoring | Sentra", dur: "0:26", cat: "SENTRA Products" }
+            ];
+
+            var podcasts = [
+                { id: "V43r1x9XM6c", title: "How Digital Twins Keep Metros Safe | Can a Bridge Warn You It’s Cracking? | Metro Safety Podcast", dur: "13:04", cat: "Digital Twin" }
             ];
 
             var shorts = [
@@ -2693,7 +2712,7 @@
             // still-true-16:9 mqdefault instead of the 4:3 hqdefault crop.
             var thumbFallback = " onload=\"if(this.naturalWidth===120){this.src=this.src.replace('maxresdefault','mqdefault');}\" onerror=\"this.onerror=null;this.src=this.src.replace('maxresdefault','mqdefault');\"";
 
-            var videoHtml = videos.map(function (v) {
+            function videoCard(v) {
                 return '' +
                     '<div class="yv-card" data-category="' + escapeHtml(v.cat) + '">' +
                     '<button class="yv-video-trigger yv-thumb" data-video="https://www.youtube.com/embed/' + v.id + '?autoplay=1">' +
@@ -2706,10 +2725,11 @@
                     '<h4>' + escapeHtml(v.title) + '</h4>' +
                     '</div>' +
                     '</div>';
-            }).join('');
-            document.getElementById('yvVideoGrid').innerHTML = videoHtml;
+            }
+            document.getElementById('yvVideoGrid').innerHTML = videos.map(videoCard).join('');
+            document.getElementById('yvPodcastGrid').innerHTML = podcasts.map(videoCard).join('');
 
-            var videoCategories = videos.reduce(function (categories, v) {
+            var videoCategories = videos.concat(podcasts).reduce(function (categories, v) {
                 if (categories.indexOf(v.cat) === -1) {
                     categories.push(v.cat);
                 }
@@ -2724,6 +2744,7 @@
 
             function applyFilters() {
                 var videosVisible = 0;
+                var podcastsVisible = 0;
                 var shortsVisible = 0;
 
                 var videoCards = document.querySelectorAll('#yvVideoGrid .yv-card');
@@ -2739,6 +2760,19 @@
                 var videoCountEl = document.querySelector('#videos .yv-section-count');
                 if (videoCountEl) videoCountEl.textContent = videosVisible;
 
+                var podcastCards = document.querySelectorAll('#yvPodcastGrid .yv-card');
+                podcastCards.forEach(function (card) {
+                    var cardCategory = card.getAttribute('data-category');
+                    var title = card.querySelector('h4').textContent;
+                    var matches = (state.category === 'all' || cardCategory === state.category) && matchesSearch(title);
+                    card.style.display = matches ? '' : 'none';
+                    if (matches) podcastsVisible++;
+                });
+                var podcastsSection = document.getElementById('podcasts');
+                if (podcastsSection) podcastsSection.style.display = podcastsVisible ? '' : 'none';
+                var podcastCountEl = document.querySelector('#podcasts .yv-section-count');
+                if (podcastCountEl) podcastCountEl.textContent = podcastsVisible;
+
                 var shortCards = document.querySelectorAll('#yvShortsTrack .yv-short-card');
                 shortCards.forEach(function (card) {
                     var title = card.querySelector('h4').textContent;
@@ -2751,7 +2785,7 @@
                 var shortCountEl = document.querySelector('#shorts .yv-section-count');
                 if (shortCountEl) shortCountEl.textContent = shortsVisible;
 
-                var visibleCount = videosVisible + shortsVisible;
+                var visibleCount = videosVisible + podcastsVisible + shortsVisible;
 
                 var countEl = document.getElementById('yvSearchCount');
                 if (countEl) {
