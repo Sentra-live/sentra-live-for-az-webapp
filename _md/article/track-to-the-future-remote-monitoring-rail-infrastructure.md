@@ -83,7 +83,7 @@ _Worldsensing_ showed at the Track to the Future event that the tools for herita
 
 Ageing assets, climate pressure, and rising demand are all real problems, and none of them are going away on their own. What the Worldsensing and DYWIDAG work shows is that partnership plus IoT monitoring produces measurable safety and efficiency improvements now rather than eventually.
 
-Sentra's contribution sits in the **Digital Twin layer** above that. Turning raw sensor data into predictions gives asset owners a view of what their infrastructure will need next year and in twenty years, not only what it is doing today.
+Sentra's contribution sits in the **Digital Twin layer** above that. Turning raw sensor data into predictions gives asset owners a view of what their infrastructure will need next year and in twenty years, not only what it is doing today. If you are planning sensors on the track itself, our guide to [railway track monitoring systems](https://sentratech.in/blogs/railway-track-monitoring-system.html) covers what to measure and where.
 
 The work ahead is less about building more and more about **getting safe, well understood service life out of what already exists**. Wireless monitoring, sensible partnerships, and Digital Twin technology are how legacy networks get there.
 

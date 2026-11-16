@@ -1,13 +1,13 @@
 # AI in Structural Health Monitoring: What We Use | Sentra
 
-> Where Sentra uses AI and machine learning in structural health monitoring: CNN crack and rust detection on drone imagery and anomaly detection on sensor data streams, and why fatigue and residual life assessment stays physics-based.
+> Where Sentra uses AI in structural health monitoring: crack and rust detection on drone imagery, anomaly detection on sensor data, and its limits.
 
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/ai-in-shm.html
 
 !
 
-![AI-assisted condition inspection highlighting structural anomalies on a steel railway bridge](https://sentratech.in/image/technology/shm-ai-inspection.png)
+![AI-assisted condition inspection highlighting structural anomalies on a steel railway bridge](https://sentratech.in/image/technology/shm-ai-inspection.webp)
 
 Computer Vision Anomaly Detection Drones Physics
 

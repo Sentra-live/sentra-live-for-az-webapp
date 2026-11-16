@@ -2380,21 +2380,26 @@ body.lightmode .qa-wired:hover {
     justify-content: center;
     gap: 8px;
     min-height: 36px;
-    padding: 8px 12px;
-    border: 1px solid rgba(244,129,32,.4);
-    border-radius: 8px;
-    background: rgba(244,129,32,.1);
-    color: #ffb16b;
+    padding: 8px 18px;
+    border: 1.5px solid #171717;
+    border-radius: 999px;
+    background: #fff;
+    color: #171717;
     font-size: 11px;
     font-weight: 700;
     line-height: 1.2;
     white-space: nowrap;
     text-decoration: none;
-    transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
 }
+.solutions-menu-actions > a:last-child { border-color: #f48120; }
 .solutions-menu-actions > a:hover,
-.solutions-menu-actions > a:focus-visible { background: #f48120; border-color: #f48120; color: #17120e; }
-.solutions-menu-actions > a i { margin: 0; font-size: 9px; }
+.solutions-menu-actions > a:focus-visible { background: #171717; border-color: #171717; color: #fff; transform: translateY(-1px); }
+.solutions-menu-actions > a:last-child:hover,
+.solutions-menu-actions > a:last-child:focus-visible { background: #f48120; border-color: #f48120; color: #fff; }
+.solutions-menu-actions > a i { margin: 0; font-size: 9px; color: #f48120; transition: color .18s ease, transform .18s ease; }
+.solutions-menu-actions > a:hover i,
+.solutions-menu-actions > a:focus-visible i { color: #fff; transform: translateX(2px); }
 .solutions-view-toggle { display: inline-grid; grid-template-columns: 1fr 1fr; padding: 3px; border-radius: 9px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); }
 .solutions-view-toggle button { min-width: 34px; padding: 5px 8px; border: 0; border-radius: 6px; color: rgba(255,255,255,.58); background: transparent; font: 800 10px/1 'Plus Jakarta Sans', sans-serif; cursor: pointer; }
 .solutions-view-toggle button[aria-pressed="true"] { color: #17120e; background: #f48120; box-shadow: 0 2px 8px rgba(244,129,32,.26); }
@@ -2429,9 +2434,6 @@ body.lightmode .qa-wired:hover {
 
 body.lightmode .solutions-menu-chrome { border-color: rgba(0,0,0,.09); }
 body.lightmode .solutions-menu-chrome strong { color: #171717; }
-body.lightmode .solutions-menu-actions > a { color: #8a3b00; background: #fff3e8; border-color: #efc6a3; }
-body.lightmode .solutions-menu-actions > a:hover,
-body.lightmode .solutions-menu-actions > a:focus-visible { color: #17120e; background: #f48120; border-color: #f48120; }
 body.lightmode .solutions-view-toggle { background: #f1f1f1; border-color: #dedede; }
 body.lightmode .solutions-view-toggle button { color: #626262; }
 body.lightmode .solutions-view-toggle button[aria-pressed="true"] { color: #fff; }
@@ -7776,6 +7778,17 @@ body.lightmode .card-case-studies .insight-marquee::after {
 
 .marquee-row--rtl .marquee-track {
     animation-direction: reverse;
+}
+
+/* Top row holds more cards; scale duration so scroll speed matches */
+.marquee-row--ltr .marquee-track {
+    animation-duration: 66s;
+}
+
+@media (max-width: 767px) {
+    .marquee-row--ltr .marquee-track {
+        animation-duration: 47s;
+    }
 }
 
 .insight-marquee:hover .marquee-track {

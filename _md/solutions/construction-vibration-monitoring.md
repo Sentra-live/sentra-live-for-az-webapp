@@ -1,6 +1,6 @@
 # Construction Vibration Monitoring Services | Sentra
 
-> Construction vibration monitoring for piling, demolition, tunnelling and blasting: wireless sensors on adjacent buildings, PPV alerts and automated compliance reports.
+> Construction vibration monitoring for piling, demolition, tunnelling and blasting: wireless sensors on nearby buildings, PPV alerts and compliance reports.
 
 Source: https://sentratech.in/solutions/construction-vibration-monitoring.html
 
@@ -20,7 +20,7 @@ What We Do
 
 ## Why Construction Vibration Monitoring Matters
 
-Construction vibration monitoring for piling, demolition, tunnelling and blasting: wireless sensors on adjacent buildings, PPV alerts and automated compliance reports.
+Construction vibration monitoring for piling, demolition, tunnelling and blasting: wireless sensors on nearby buildings, PPV alerts and compliance reports.
 
 ### Construction Vibration Monitoring
 

@@ -482,6 +482,7 @@ export const POST_CLUSTERS = [
             ['case-studies/railway-bridge-fatigue-life-assessment-load-testing.html', ['Railway Bridge Monitoring', '/solutions/railway-bridge-monitoring.html']],
             ['article/metro-rail-monitoring-tunnels-viaducts-stations.html', ['Railway Infrastructure Monitoring', '/industries/railway-infrastructure-monitoring.html']],
             ['blogs/railway-track-monitoring-system.html', ['Railway Infrastructure Monitoring', '/industries/railway-infrastructure-monitoring.html'], 'railway'],
+            'article/morth-bridge-health-monitoring-guidelines.html',
         ],
     },
     {
@@ -500,6 +501,8 @@ export const POST_CLUSTERS = [
             'blogs/what-is-a-data-logger-types-guide.html',
             ['blogs/building-continuous-monitoring-readiness-checklist.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
             'article/heritage-structure-monitoring-india.html',
+            ['blogs/tiltmeters-high-rise-building-monitoring.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
+            ['article/building-health-data-ownership.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
         ],
     },
     {
@@ -525,6 +528,8 @@ export const POST_CLUSTERS = [
             'case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html',
             'case-studies/substation-digital-asset-management-predictive-maintenance.html',
             'case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html',
+            'case-studies/amaravati-capital-city-digital-twin.html',
+            ['blogs/scan-to-bim-handheld-lidar-workflow.html', ['Digital Engineering & Documentation', '/solutions/digital-engineering-and-documentation.html']],
         ],
     },
     {

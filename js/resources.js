@@ -9,6 +9,30 @@
     var RESOURCES = [
         // ---------- Blogs ----------
         {
+            id: 'blog-scan-to-bim-handheld-lidar-workflow',
+            title: 'Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables',
+            excerpt: 'How scan to BIM works with a handheld SLAM scanner: the step-by-step workflow, the accuracy to expect, choosing the LOD, and the point cloud, model and QA deliverables to ask for.',
+            category: 'Digital Twin',
+            color: 'orange',
+            type: 'blogs',
+            date: '12 Nov 2026',
+            image: './image/blogs/banners/blogs_scan-to-bim-handheld-lidar-workflow.webp',
+            link: './blogs/scan-to-bim-handheld-lidar-workflow.html',
+            featured: true
+        },
+        {
+            id: 'blog-tiltmeters-high-rise-building-monitoring',
+            title: 'Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data',
+            excerpt: 'Where to put tiltmeters on a tall building, linked twin towers and sky parks, the tilt alarm limits engineers use from 1:1000 to 1:500, and how to separate real movement from the daily thermal cycle.',
+            category: 'Structural Health',
+            color: 'orange',
+            type: 'blogs',
+            date: '6 Nov 2026',
+            image: './image/blogs/banners/blogs_tiltmeters-high-rise-building-monitoring.webp',
+            link: './blogs/tiltmeters-high-rise-building-monitoring.html',
+            featured: true
+        },
+        {
             id: 'blog-building-monitoring-readiness-checklist',
             title: 'Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist',
             excerpt: 'Purpose, drawings, a condition survey, sensor locations, access, signal, alert thresholds, data access and a baseline: what to have ready before a building monitoring installation.',
@@ -299,6 +323,18 @@
 
         // ---------- Case Studies ----------
         {
+            id: 'cs-amaravati-capital-city-digital-twin',
+            title: 'Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring',
+            excerpt: 'The city-scale digital twin behind Amaravati\'s command centre: land pooling records, BIM models, construction progress, drone, CCTV and IoT feeds and funding reports on one geospatial base.',
+            category: 'Smart Cities',
+            color: 'orange',
+            type: 'case-studies',
+            date: '13 Nov 2026',
+            image: './image/case-studies/banners/case_studies_amaravati-capital-city-digital-twin.webp',
+            link: './case-studies/amaravati-capital-city-digital-twin.html',
+            featured: true
+        },
+        {
             id: 'cs-substation-digital-asset-management',
             title: 'Digital Asset Management & Digital Twin for Substation - Bathupally TGNPDCL',
             excerpt: 'TGNPDCL\'s Bathupally substation as a digital twin: 360° imagery, a 3D asset model and point cloud in one viewer, with measurements, maintenance POIs and construction records.',
@@ -382,6 +418,30 @@
         },
 
         // ---------- Articles ----------
+        {
+            id: 'art-building-health-data-ownership',
+            title: 'Who Owns Building Health Data? Owners, Contractors and Regulators',
+            excerpt: 'Who has a claim to structural monitoring data in India, how copyright, the DPDP Act and RERA apply, and the data, export and handover terms owners and contractors should put in the contract.',
+            category: 'Structural Health',
+            color: 'orange',
+            type: 'articles',
+            date: '16 Nov 2026',
+            image: './image/articles/article_building-health-data-ownership.webp',
+            link: './article/building-health-data-ownership.html',
+            featured: true
+        },
+        {
+            id: 'art-morth-bridge-health-monitoring-guidelines',
+            title: "MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know",
+            excerpt: "Which national highway bridges need sensors under MoRTH's 2024 guidelines, what the May 2026 Model RFP specifies, who can bid, and what the July 2026 descoping circular means for existing contracts.",
+            category: 'Bridge Safety',
+            color: 'orange',
+            type: 'articles',
+            date: '6 Nov 2026',
+            image: './image/articles/article_morth-bridge-health-monitoring-guidelines.webp',
+            link: './article/morth-bridge-health-monitoring-guidelines.html',
+            featured: true
+        },
         {
             id: 'art-heritage-structure-monitoring-india',
             title: "Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring",

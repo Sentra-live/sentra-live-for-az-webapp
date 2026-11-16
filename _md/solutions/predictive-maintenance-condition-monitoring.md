@@ -1,6 +1,6 @@
 # Predictive Maintenance & Condition Monitoring | Sentra
 
-> IoT predictive maintenance for pumps, motors, fans, compressors and gearboxes: wireless vibration and temperature sensors, edge analytics and alerts before failure.
+> IoT predictive maintenance for pumps, motors, fans, compressors and gearboxes: wireless vibration and temperature sensors with alerts before failure.
 
 Source: https://sentratech.in/solutions/predictive-maintenance-condition-monitoring.html
 
@@ -20,7 +20,7 @@ What We Do
 
 ## Maintain on Condition, Not the Calendar
 
-IoT predictive maintenance for pumps, motors, fans, compressors and gearboxes: wireless vibration and temperature sensors, edge analytics and alerts before failure.
+IoT predictive maintenance for pumps, motors, fans, compressors and gearboxes: wireless vibration and temperature sensors with alerts before failure.
 
 ### Predictive Maintenance and Condition Monitoring
 

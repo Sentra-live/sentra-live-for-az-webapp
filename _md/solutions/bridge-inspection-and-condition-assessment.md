@@ -1,6 +1,6 @@
-# Bridge Inspection & Condition Assessment | Sentra
+# Bridge Inspection Services in India | Sentra
 
-> Drone surveys, NDT and AI analysis for bridge inspection. Condition reports ranked by risk with maintenance recommendations.
+> Bridge inspection services in India for railway and highway bridges: drone surveys, NDT and AI analysis, with condition reports ranked by risk.
 
 Source: https://sentratech.in/solutions/bridge-inspection-and-condition-assessment.html
 
@@ -8,23 +8,25 @@ Source: https://sentratech.in/solutions/bridge-inspection-and-condition-assessme
 
 Railway Bridges Highway Bridges Flyovers Waterway Structures
 
-## Bridge Inspection & Condition Assessment
+## Bridge Inspection & Condition Assessment in India
 
-Know the true condition of your infrastructure before it fails: drone-assisted inspection, NDT, and AI-powered analysis in one integrated service.
+Railway and highway bridge inspection across India: drone surveys, NDT and AI analysis from one team, with a report ranked by risk.
 
 [Schedule an Inspection ](https://sentratech.in/monitoring-assessment.html?asset=bridge&amp;source=bridge-inspection-and-condition-assessment) [Explore Solution](#sol-overview)
 
 What We Do
 
-## Comprehensive Condition Intelligence for Every Bridge
+## Inspection for Railway and Highway Bridges
 
-Sentra combines drone aerial surveys, non-destructive testing, and AI defect analysis to give bridge owners a complete, evidence-based picture of structural condition.
+Sentra combines drone surveys, non-destructive testing and AI defect analysis, so bridge owners get a condition record backed by evidence.
 
 ### From Visual Survey to Risk-Ranked Engineering Report
 
-Traditional bridge inspection is time-consuming, expensive, and often incomplete, particularly for elements above water, in confined spaces, or at height. Sentra's integrated inspection service replaces that model with a technology-driven approach that covers every accessible and inaccessible element. Our inspection teams combine close visual inspection with UAV drone surveys, NDT techniques including ultrasonic testing, radiography, and magnetic particle inspection, and AI-powered defect detection from high-resolution imagery.
+Traditional bridge inspection takes time, costs a lot and is often incomplete, particularly for elements above water, in confined spaces or at height. Our inspection teams combine close visual inspection with UAV drone surveys, NDT techniques including ultrasonic testing, radiography, and magnetic particle inspection, and AI-powered defect detection from high-resolution imagery.
 
-The result is a complete condition dataset, not a set of inspector notes that vary in quality and completeness. All findings are rated using recognised condition rating frameworks and delivered in digital, searchable reports with photographic evidence, defect mapping on structure drawings, and a prioritised maintenance schedule. Clients receive a report they can act on immediately, and one that stands up to regulatory scrutiny.
+Findings are rated using recognised condition rating frameworks and delivered in digital, searchable reports with photographic evidence, defects mapped on the structure drawings and a prioritised maintenance schedule.
+
+For railway bridge inspection in India, reports are structured to meet Indian Railways requirements. We have captured a 40.23 m open web girder bridge for South Central Railway by [drone and LiDAR](https://sentratech.in/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html). Inspection shows the condition of a bridge today but not how much fatigue life it has left. That takes [railway bridge monitoring](https://sentratech.in/solutions/railway-bridge-monitoring.html) and [load testing](https://sentratech.in/solutions/bridge-load-testing.html).
 
 - Drone, NDT and close visual inspection combined
 

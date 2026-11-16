@@ -157,6 +157,8 @@ Fatigue damage builds up with load cycles, not with age. Every train that crosse
 
 So the real question is **how this bridge actually responds when a train crosses it.** Answering it means measuring dynamic strain, acceleration and stress ranges at critical members, under controlled test loads and under ordinary traffic, and turning the results into cycle counts for a fatigue calculation.
 
+What happens to those cycle counts afterwards (rainflow counting, S-N curves and the Palmgren-Miner damage index) is explained in [fatigue life assessment](https://sentratech.in/blogs/fatigue-life-assessment.html).
+
 ## The Two Bridges
 
 The two bridges in the assignment are very different in size.
@@ -283,7 +285,7 @@ Test train braking at approximately 20 km/h on dynamic brakes
 
 |
 
-Static tests separate the load effect from the dynamic effect. Moving tests add speed, and the braking test adds longitudinal force, which is the case most often underestimated. Which tests are run, and in what order, is decided with South Central Railway based on the structural and traffic information for each site.
+Static tests separate the load effect from the dynamic effect. Moving tests add speed, and the braking test adds longitudinal force, which is the case most often underestimated. Which tests are run, and in what order, is decided with South Central Railway based on the structural and traffic information for each site. Our [bridge load testing](https://sentratech.in/solutions/bridge-load-testing.html) page explains how we plan these tests on other bridges.
 
 ## Finite Element Modelling and Calibration
 

@@ -85,6 +85,8 @@ A raw point cloud is not usable on its own; it becomes valuable through a define
 
 Each stage adds structure the last one didn't have. Field scanning gets accurate geometry off the physical asset. Registration and processing turn scattered scans into one coherent dataset. Scan-to-BIM gives that dataset meaning: walls become walls, girders become girders. Digital twin integration is what keeps the model alive after handover, rather than letting it go stale the day the survey team leaves site.
 
+Two parts of that pipeline are changing. Capture is no longer tied to a tripod: a light-field device such as the [XGRIDS PortalCam](https://sentratech.in/products/portalcam.html) reconstructs a splat scene as the operator walks, which suits interiors and plant rooms where a full scan is overkill. And delivery is no longer a file handed over at the end: scenes published through [LCC](https://sentratech.in/products/lcc.html) open in a browser or headset, so an inspector can walk the asset without a workstation.
+
 ## Scan-to-BIM: Turning Points into an Intelligent Model
 
 Scan-to-BIM is the process of converting a registered point cloud into a structured Building Information Model: walls, slabs, structural members, MEP routing and other elements, each modelled as an intelligent object rather than an unstructured cluster of points.

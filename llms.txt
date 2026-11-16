@@ -35,14 +35,15 @@ How the system works: architecture, sensors, digital twin and AI, each layer mar
 What Sentra delivers, by discipline.
 
 - [Advanced Non-Destructive Testing (NDT)](https://sentratech.in/solutions/advanced-non-destructive-testing-ndt.html): Ultrasonic, radiographic, magnetic particle and other NDT methods to find subsurface defects without shutting down operations
-- [Asset Monitoring & Management Solutions](https://sentratech.in/solutions/asset-monitoring-and-management-solutions.html): Industrial asset monitoring with IoT sensors and live dashboards for manufacturing, utility and mining assets, with predictive maintenance alerts
-- [Bridge Inspection & Condition Assessment](https://sentratech.in/solutions/bridge-inspection-and-condition-assessment.html): Drone surveys, NDT and AI analysis for bridge inspection
+- [Asset Monitoring & Management Solutions in India](https://sentratech.in/solutions/asset-monitoring-and-management-solutions.html): Asset monitoring and management in India: IoT sensors and live dashboards for manufacturing, utility and mining assets, with predictive maintenance..
+- [Bridge Inspection Services in India](https://sentratech.in/solutions/bridge-inspection-and-condition-assessment.html): Bridge inspection services in India for railway and highway bridges: drone surveys, NDT and AI analysis, with condition reports ranked by risk
+- [Bridge Load Testing in India](https://sentratech.in/solutions/bridge-load-testing.html): Bridge load testing in India for steel railway bridges: static, moving and braking tests under RDSO guidance, with strain data and a calibrated FE..
 - [Construction Vibration Monitoring Services](https://sentratech.in/solutions/construction-vibration-monitoring.html): Construction vibration monitoring for piling, demolition, tunnelling and blasting: wireless sensors on nearby buildings, PPV alerts and compliance..
 - [Consulting & Advisory Services](https://sentratech.in/solutions/consulting-and-advisory-services.html): Vendor-neutral consulting for structural monitoring, asset management and digital engineering
 - [Digital Engineering & Documentation](https://sentratech.in/solutions/digital-engineering-and-documentation.html): ISO 19650-aligned BIM, scan-to-BIM, digital twin, and asset information management services that build a lasting digital foundation for your..
-- [Infrastructure Digital Twin for Monitoring](https://sentratech.in/solutions/digital-twin.html): Infrastructure digital twins built from LiDAR and drone capture, with live IoT sensor data bound to each component, for bridges, railways,..
+- [Infrastructure Digital Twin Services in India](https://sentratech.in/solutions/digital-twin.html): Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data bound to each component, for bridges, railways..
 - [Fatigue & Residual Life Assessment](https://sentratech.in/solutions/fatigue-and-residual-life-assessment.html): Engineering-grade fatigue and residual life assessment for bridges, steel structures and offshore platforms: quantify remaining life and extend..
-- [Geotechnical Monitoring Services India](https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html): Geotechnical monitoring services in India: inclinometers, piezometers, settlement and vibration monitoring with Amber/Red alerts for excavations,..
+- [Geotechnical Monitoring Services India](https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html): Geotechnical monitoring in India: inclinometers, piezometers, settlement and vibration sensors with Amber/Red alerts for excavations, tunnels and..
 - [Predictive Maintenance & Condition Monitoring](https://sentratech.in/solutions/predictive-maintenance-condition-monitoring.html): IoT predictive maintenance for pumps, motors, fans, compressors and gearboxes: wireless vibration and temperature sensors with alerts before failure
 - [Railway Bridge Monitoring System](https://sentratech.in/solutions/railway-bridge-monitoring.html): Railway bridge monitoring under live train loads: strain, deflection, vibration and tilt sensors, load testing and fatigue life assessment to RDSO..
 - [Structural Health Monitoring Services in India](https://sentratech.in/solutions/structural-health-monitoring.html): Structural health monitoring services in India: site survey, sensor design, installation, 24/7 analytics and alerts for bridges, railways, buildings..
@@ -55,10 +56,10 @@ The same capabilities framed by sector.
 - [Building & High-Rise Structural Monitoring: IoT Sensors](https://sentratech.in/industries/buildings-highrise-monitoring.html): Settlement monitoring, tilt tracking and seismic response systems for residential, commercial and heritage buildings using Sentra's IoT sensor..
 - [Construction & Tunnelling Monitoring: Vibration Control](https://sentratech.in/industries/construction-tunnelling-monitoring.html): Real-time deformation, convergence and vibration control during deep excavation, tunnelling and high-rise construction phases using Sentra's IoT..
 - [Dam & Reservoir Monitoring: IoT Sensors & GNSS Tracking](https://sentratech.in/industries/dams-reservoirs-monitoring.html): GNSS-based displacement, pore pressure and seepage monitoring for earthfill, concrete and masonry dams using Sentra's wireless IoT sensor networks
-- [Industrial Vibration & Condition Monitoring](https://sentratech.in/industries/industrial-facilities-monitoring.html): Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with predictive..
+- [Industrial Vibration & Condition Monitoring](https://sentratech.in/industries/industrial-facilities-monitoring.html): Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with early..
 - [Mining & Geotechnical Monitoring: Slope Stability](https://sentratech.in/industries/mining-geotechnical-monitoring.html): Slope stability, subsidence and ground deformation monitoring for open-pit mines, tunnels and retaining structures using Sentra's IoT sensors
 - [Port & Marine Monitoring: Corrosion & Load Tracking](https://sentratech.in/industries/ports-marine-monitoring.html): Corrosion tracking, jetty tilt and structural load monitoring for quays, wharves and offshore platforms using Sentra's IoT sensors in harsh marine..
-- [Railway Infrastructure Monitoring: IoT Analytics](https://sentratech.in/industries/railway-infrastructure-monitoring.html): Real-time vibration, tilt and dynamic load monitoring for railway tracks, bridges and rail structures using Sentra's IoT sensor networks and edge..
+- [Railway Infrastructure Monitoring in India](https://sentratech.in/industries/railway-infrastructure-monitoring.html): Railway infrastructure monitoring in India: vibration, tilt, strain and settlement sensors for tracks, bridges and viaducts, with early warning under..
 
 ## Products
 
@@ -116,6 +117,11 @@ Definitional and technical material, useful for resolving terminology.
 
 Newest first. The full, filterable index lives at https://sentratech.in/resources.html
 
+- [Who Owns Building Health Data? Owners, Contractors and Regulators](https://sentratech.in/article/building-health-data-ownership.html): Article, Structural Health, 16 Nov 2026
+- [Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring](https://sentratech.in/case-studies/amaravati-capital-city-digital-twin.html): Case study, Smart Cities, 13 Nov 2026
+- [Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables](https://sentratech.in/blogs/scan-to-bim-handheld-lidar-workflow.html): Blog, Digital Twin, 12 Nov 2026
+- [Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data](https://sentratech.in/blogs/tiltmeters-high-rise-building-monitoring.html): Blog, Structural Health, 6 Nov 2026
+- [MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know](https://sentratech.in/article/morth-bridge-health-monitoring-guidelines.html): Article, Bridge Safety, 6 Nov 2026
 - [Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist](https://sentratech.in/blogs/building-continuous-monitoring-readiness-checklist.html): Blog, Structural Health, 27 Oct 2026
 - [Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring](https://sentratech.in/article/heritage-structure-monitoring-india.html): Article, Structural Health, 27 Oct 2026
 - [Railway Track Monitoring Systems: What to Measure and Why](https://sentratech.in/blogs/railway-track-monitoring-system.html): Blog, Rail Infrastructure, 23 Oct 2026
@@ -131,16 +137,16 @@ Newest first. The full, filterable index lives at https://sentratech.in/resource
 - [Port & Marine Infrastructure Monitoring: Protecting Jetties, Quays & Offshore Structures](https://sentratech.in/article/port-marine-infrastructure-monitoring.html): Article, Ports, 25 Sep 2026
 - [Handheld SLAM vs. TLS for Highway Bridge Surveys, A Comparison Study](https://sentratech.in/case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html): Case study, Comparison Study, 17 Sep 2026
 - [Dam Safety Monitoring: How LiDAR, Drones, Sensors & Digital Twins Are Transforming Dam Inspection](https://sentratech.in/blogs/dam-safety-monitoring-lidar-drones-digital-twins.html): Blog, Dams, 16 Sep 2026
-- [3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html): Article, Digital Twin, 10 Sep 2026
-- [GNSS Displacement Monitoring: How Satellite Sensors Detect Ground & Structural Movement](https://sentratech.in/blogs/gnss-displacement-monitoring-satellite-sensors.html): Blog, Geotechnical, 9 Sep 2026
-- [What Is Ground Penetrating Radar (GPR)? A Technical Guide for Roads and Tunnels](https://sentratech.in/blogs/what-is-ground-penetrating-radar-gpr-infrastructure-monitoring.html): Blog, Advanced NDT, 8 Sep 2026
-- [Predictive Maintenance for Industrial Facilities: How IoT Vibration Sensors Prevent Failure](https://sentratech.in/article/predictive-maintenance-industrial-facilities-iot-vibration-sensors.html): Article, Industrial, 7 Sep 2026
-- [Railway Bridge Fatigue Life Assessment and Load Testing](https://sentratech.in/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html): Case study, Railways, 28 Aug 2026
 
 ## Optional
 
 Older published work, same index.
 
+- [3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html): Article, Digital Twin, 10 Sep 2026
+- [GNSS Displacement Monitoring: How Satellite Sensors Detect Ground & Structural Movement](https://sentratech.in/blogs/gnss-displacement-monitoring-satellite-sensors.html): Blog, Geotechnical, 9 Sep 2026
+- [What Is Ground Penetrating Radar (GPR)? A Technical Guide for Roads and Tunnels](https://sentratech.in/blogs/what-is-ground-penetrating-radar-gpr-infrastructure-monitoring.html): Blog, Advanced NDT, 8 Sep 2026
+- [Predictive Maintenance for Industrial Facilities: How IoT Vibration Sensors Prevent Failure](https://sentratech.in/article/predictive-maintenance-industrial-facilities-iot-vibration-sensors.html): Article, Industrial, 7 Sep 2026
+- [Railway Bridge Fatigue Life Assessment and Load Testing](https://sentratech.in/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html): Case study, Railways, 28 Aug 2026
 - [Flood Monitoring & Early Warning System](https://sentratech.in/article/flood-monitoring-early-warning-system.html): Article, Flood Early Warning, 27 Aug 2026
 - [Continuous Building Monitoring with IoT Sensors: What Actually Gets Measured](https://sentratech.in/blogs/continuous-building-shm-iot-sensors.html): Blog, Structural Health, 25 Aug 2026
 - [10 Construction Technologies Redefining the Industry](https://sentratech.in/article/10-construction-technologies-redefining-the-industry.html): Article, Construction Tech, 21 Aug 2026

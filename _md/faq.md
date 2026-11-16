@@ -712,7 +712,7 @@ The Lixel L3 runs for up to **100 minutes** per charge and weighs **2.5kg** incl
 
 AI-based **dynamic object removal** filters out noise and moving people, keeping the final model clean. **Automatic face and license-plate blurring** supports compliant capture on public and semi-public sites.
 
-Sentra is XGRIDS' official authorised reseller for the Lixel L3 in India, providing sales, demos, training and after-sales support. [Contact our team](https://sentratech.in/contact.html?enquiry=1&product=Lixel%20L3) for a quote, a demo or the full technical datasheet.
+Sentra is XGRIDS' official authorised reseller for the Lixel L3 in India, providing sales, demos, training and after-sales support. [Contact our team](https://sentratech.in/contact.html?enquiry=1&amp;product=Lixel%20L3) for a quote, a demo or the full technical datasheet.
 
 Bridge Inspection & Monitoring 10 questions
 

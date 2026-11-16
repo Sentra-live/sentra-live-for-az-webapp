@@ -16,9 +16,9 @@ A bridge monitoring system that tracks displacement, strain, tilt and vibration 
 ## Why Bridge
 Monitoring Matters
 
-Bridges and highway structures face continuous stress from traffic loads, environmental exposure, and aging materials. Cracks, corrosion, and fatigue develop over time, often invisible until they become critical.
+Traffic, weather and age load a bridge every day. Cracks, corrosion and fatigue build up slowly, and periodic visual inspections often miss them until they are serious.
 
-Sentra's wireless IoT sensors provide 24/7 vigilance, measuring strain, displacement, tilt, and vibration. Real-time alerts enable proactive maintenance, extending asset life and preventing catastrophic failures.
+Our wireless sensors measure strain, displacement, tilt and vibration around the clock. When a reading crosses a threshold your engineers get an alert, so repairs are planned early, the bridge lasts longer and a serious failure becomes far less likely.
 
 ## Key Monitoring Parameters
 
@@ -36,7 +36,7 @@ Sentra's wireless IoT sensors provide 24/7 vigilance, measuring strain, displace
 
 ## Relevant Solutions
 
-Sentra's solutions purpose-built for bridge and highway structure monitoring.
+What we deliver for bridges and highway structures.
 
 [ Bridge Inspection & Condition Assessment Comprehensive evaluation of bridge health with IoT data and NDT methods. ](https://sentratech.in/solutions/bridge-inspection-and-condition-assessment.html) [ Structural Health Monitoring Continuous sensing and analytics for bridge structures. ](https://sentratech.in/solutions/structural-health-monitoring.html) [ Fatigue & Residual Life Assessment Structural lifespan evaluation and remaining useful life estimation for bridges. ](https://sentratech.in/solutions/fatigue-and-residual-life-assessment.html)
 
@@ -147,6 +147,12 @@ Explore This Topic
 Strain, vibration and fatigue under live rail loads
 
 ](https://sentratech.in/solutions/railway-bridge-monitoring.html) [
+
+#### Bridge Load Testing
+
+Static and moving tests with a calibrated model
+
+](https://sentratech.in/solutions/bridge-load-testing.html) [
 
 #### Bridge Inspection & Condition Assessment
 

@@ -121,6 +121,8 @@ Introduced in recent years, Gaussian Splatting represents 3D scenes using millio
 
 The result is an immersive, photorealistic experience that closely resembles the real world. Unlike traditional meshes, Gaussian Splatting preserves fine visual details such as reflections, vegetation, cables, machinery, and textured surfaces with impressive efficiency.
 
+Capture for these scenes is getting simpler. A light-field device such as the [XGRIDS PortalCam](https://sentratech.in/products/portalcam.html) reconstructs a splat scene as the operator walks, with no separate processing PC.
+
 ![3D Gaussian Splatting point cloud measurement accuracy example](https://sentratech.in/image/products/scanners/lixel-k2-splat-output.jpg)
 
 ## Mesh vs Point Cloud vs Gaussian Splatting
@@ -199,7 +201,7 @@ Rather than replacing point clouds, Gaussian Splatting complements them. A pract
 
 3. Create [BIM](https://clovetech.com/services/digital-built/scan-to-bim/) or CAD models for engineering.
 
-4. Produce Gaussian Splatting scenes for immersive visualization and collaboration.
+4. Produce and publish Gaussian Splatting scenes in [LCC](https://sentratech.in/products/lcc.html) for immersive visualization and collaboration.
 
 This hybrid approach combines measurement-grade accuracy with highly realistic visual experiences.
 

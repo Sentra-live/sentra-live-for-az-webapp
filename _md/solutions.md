@@ -135,6 +135,12 @@ Applications
 
 [
 
+#### Bridge Load Testing
+
+Static and moving tests with a calibrated model
+
+](https://sentratech.in/solutions/bridge-load-testing.html) [
+
 #### Railway Bridge Monitoring
 
 Strain, vibration and fatigue under live rail loads

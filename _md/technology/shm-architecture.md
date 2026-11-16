@@ -1,13 +1,13 @@
 # Structural Health Monitoring System Architecture | Sentra
 
-> How an SHM system moves data from sensors through data acquisition, IoT gateways, cloud storage and structural analytics to an engineering decision, with each layer of Sentra's stack marked as delivered, partner-supplied or a gap.
+> How an SHM system moves data from sensors through data loggers, IoT gateways and cloud analytics to an engineering decision, layer by layer.
 
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/shm-architecture.html
 
 !
 
-![Railway bridge sensors, edge logger and wireless gateway connected to an engineering data platform](https://sentratech.in/image/technology/shm-architecture.png)
+![Railway bridge sensors, edge logger and wireless gateway connected to an engineering data platform](https://sentratech.in/image/technology/shm-architecture.webp)
 
 Sensors Edge LoRaWAN Analytics Twin
 
@@ -78,6 +78,8 @@ LAYER 05 · EDGE & NETWORKPartner technology
 ### IoT communication
 
 LoRaWAN from node to gateway (up to 15 km in open terrain, repeaters underground), 4G LTE backhaul, AES-128 on the radio link.
+
+How those layers fit together, from the radio packet to the platform reading, is covered in [IoT infrastructure monitoring: sensors, edge gateways and digital twins](https://sentratech.in/article/revolutionizing-infrastructure-monitoring-with-iot.html).
 
 Data outEncrypted packets Implemented bySentra
 

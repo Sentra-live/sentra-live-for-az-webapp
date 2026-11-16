@@ -128,7 +128,7 @@ LiDAR, visual and inertial SLAM fused with onboard RTK for centimetre-level abso
 
 #### Native 3D Gaussian Splatting
 
-Point clouds and photoreal Gaussian Splat models generated together: deliver both survey data and immersive walkthroughs from one scan.
+Point clouds and photoreal Gaussian Splat models generated together: deliver both survey data and immersive walkthroughs from one scan. Splat scenes are edited and published in [LCC](https://sentratech.in/products/lcc.html).
 
 #### Walk-and-Scan Workflow
 

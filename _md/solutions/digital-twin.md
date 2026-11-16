@@ -1,6 +1,6 @@
-# Infrastructure Digital Twin for Monitoring | Sentra
+# Infrastructure Digital Twin Services in India | Sentra
 
-> Infrastructure digital twins built from LiDAR and drone capture, with live IoT sensor data bound to each component, for bridges, railways, substations and buildings.
+> Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data bound to each component, for bridges, railways and substations.
 
 Source: https://sentratech.in/solutions/digital-twin.html
 
@@ -8,23 +8,23 @@ Source: https://sentratech.in/solutions/digital-twin.html
 
 Infrastructure Smart Cities BIM IoT AEC
 
-## Digital Twin Solutions
+## Infrastructure Digital Twins in India
 
-Digital twins for infrastructure monitoring and asset management: measured reality capture, BIM and live IoT sensor data in one model of your asset.
+Digital twins for bridges, railways and substations in India: measured reality capture, BIM and live IoT sensor data in one model of your asset.
 
 [Start Your Digital Journey ](https://sentratech.in/monitoring-assessment.html?source=digital-twin) [Explore Solution](#sol-overview)
 
 What We Do
 
-## From Static Models to Living Digital Twins
+## Digital Twins for Bridges, Railways and Substations
 
-Sentra's Digital Twin solutions bridge the gap between design, construction, and operations by creating dynamic, data-enriched virtual replicas that evolve with your assets in real time.
+We build digital twins of Indian infrastructure from what is actually on site, then keep them current with inspection records and live sensor data, from construction through to operations.
 
-### Intelligent Virtual Replicas for Real-World Assets
+### Digital Twins Built from Measured Site Data
 
-A Digital Twin is more than a 3D model; it is a continuously updated digital mirror of a physical asset, building, infrastructure system, or operational process. Unlike static documentation or conventional BIM, a Digital Twin integrates real-world data from IoT sensors, connected systems, and operational records to provide continuous, real-time visibility into asset performance and condition throughout its lifecycle.
+A digital twin is a continuously updated model of a physical asset, building, infrastructure system or operational process. Static documents and conventional BIM stop at what was designed or last recorded. A twin also takes in data from IoT sensors, connected systems and operational records, so you can see how the asset is performing throughout its life.
 
-Sentra builds the twin from what is actually on site. Drone survey, terrestrial LiDAR, handheld SLAM and 360° imagery capture the asset as it stands; the point cloud is modelled into named components; and inspection records, maintenance points and construction history are attached to the components they describe. We have delivered this for a 40.23 m open web girder railway bridge for South Central Railway and for TGNPDCL's Bathupally substation. Because we also install structural monitoring, live sensor channels are bound to the same components in our in-house monitoring application, so readings and alerts appear on the part of the structure they come from.
+Sentra builds the twin from what is actually on site. Drone survey, terrestrial LiDAR, handheld SLAM and 360° imagery capture the asset as it stands; the point cloud is modelled into named components; and inspection records, maintenance points and construction history are attached to the components they describe. In India we have delivered this for a 40.23 m open web girder railway bridge for South Central Railway and for TGNPDCL's Bathupally substation. Because we also install structural monitoring, live sensor channels are bound to the same components in our in-house monitoring application, so readings and alerts appear on the part of the structure they come from.
 
 - Built from measured reality capture, not old drawings
 
@@ -306,7 +306,7 @@ A structured, scalable process from data capture through to live Digital Twin de
 
 ### Data Capture & 3D Scanning
 
-Terrestrial LiDAR scanning, drone photogrammetry, and BIM model audit capture complete as-built geometry of existing assets or design models for new builds.
+Terrestrial LiDAR scanning, drone photogrammetry, and BIM model audit capture complete as-built geometry of existing assets or design models for new builds. Interiors and tight plant rooms are covered by light-field capture with the [XGRIDS PortalCam](https://sentratech.in/products/portalcam.html), and scan data becomes shareable splat scenes in [LCC](https://sentratech.in/products/lcc.html).
 
 ![Digital Twin Platform Setup](https://sentratech.in/image/solutions/Solutions%20Stages/digital-twin/stage%202.webp)
 
@@ -534,7 +534,7 @@ A railway bridge beside a running line and an energised substation yard: both ca
 
 Buyer Guide
 
-## Planning an Infrastructure Digital Twin
+## Planning an Infrastructure Digital Twin in India
 
 What goes into a monitoring-grade digital twin, how long it takes, and what to check before you commission one.
 
@@ -576,7 +576,7 @@ Delivered twins run in a browser-based viewer that combines 360° imagery, point
 
 ### Twins we have delivered
 
-We built a twin of a 40.23 m open web girder railway bridge for South Central Railway, and a digital asset model of TGNPDCL's Bathupally substation. [Railway bridge twin](https://sentratech.in/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html) · [Substation case study](https://sentratech.in/case-studies/substation-digital-asset-management-predictive-maintenance.html)
+In India, we built a twin of a 40.23 m open web girder railway bridge for South Central Railway, and a digital asset model of TGNPDCL's Bathupally substation. [Railway bridge twin](https://sentratech.in/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html) · [Substation case study](https://sentratech.in/case-studies/substation-digital-asset-management-predictive-maintenance.html)
 
 [Request a Monitoring Assessment ](https://sentratech.in/monitoring-assessment.html?source=digital-twin) [Talk to an Engineer](https://calendly.com/sentra-clovetech/30min?primary_color=f48120)
 

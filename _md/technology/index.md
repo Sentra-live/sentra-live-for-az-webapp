@@ -1,13 +1,13 @@
 # SHM Technology & Methods | Sentra
 
-> The structural health monitoring technology behind Sentra: system architecture, sensors, digital twins and AI, with each layer marked as delivered, partner-supplied or not yet in place.
+> Sentra's structural health monitoring technology: architecture, sensors, digital twins and AI, each marked as delivered, partner-supplied or not yet built.
 
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/index.html
 
 !
 
-![Railway bridge with structural health monitoring sensors and connected engineering intelligence](https://sentratech.in/image/technology/shm-overview.png)
+![Railway bridge with structural health monitoring sensors and connected engineering intelligence](https://sentratech.in/image/technology/shm-overview.webp)
 
 Sensors IoT Analytics Digital Twin AI
 

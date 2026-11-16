@@ -1,13 +1,13 @@
 # Structural Health Monitoring Digital Twin | Sentra
 
-> What a structural health monitoring digital twin is, how it differs from a 3D model and from BIM, how sensor data binds to structural components, and where Sentra's delivered twins sit on the maturity ladder.
+> What a structural health monitoring digital twin is, how it differs from a 3D model or BIM, and how sensor data binds to structural components.
 
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/structural-health-monitoring-digital-twin.html
 
 !
 
-![Layered digital twin visualization of a steel railway bridge with live sensor points](https://sentratech.in/image/technology/shm-digital-twin.png)
+![Layered digital twin visualization of a steel railway bridge with live sensor points](https://sentratech.in/image/technology/shm-digital-twin.webp)
 
 Reality Capture Components Live Data Analytics
 
