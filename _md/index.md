@@ -657,6 +657,46 @@ Our latest blogs, case studies and company news on IoT monitoring, real projects
 
 [
 
+![What Is a Piezometer? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-piezometer-types-working-principle.webp)
+
+Blog
+
+Sensor Technology
+
+#### What Is a Piezometer? Types, Working Principle & Applications
+
+](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
+
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_aptidco-digital-twin-facility-management.webp)
+
+Case Study
+
+Digital Twin
+
+#### APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
+
+](https://sentratech.in/case-studies/aptidco-digital-twin-facility-management.html) [
+
+![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
+
+Article
+
+Rail Infrastructure
+
+#### Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore
+
+](https://sentratech.in/article/tunnelling-vibration-settlement-monitoring.html) [
+
+![Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need](https://sentratech.in/image/blogs/banners/blogs_structural-audit-vs-structural-health-monitoring.webp)
+
+Blog
+
+Structural Health
+
+#### Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need
+
+](https://sentratech.in/blogs/structural-audit-vs-structural-health-monitoring.html) [
+
 ![Who Owns Building Health Data? Owners, Contractors and Regulators](https://sentratech.in/image/articles/article_building-health-data-ownership.webp)
 
 Article
@@ -906,6 +946,46 @@ Structural Health
 #### Continuous Building Monitoring with IoT Sensors: What Actually Gets Measured
 
 ](https://sentratech.in/blogs/continuous-building-shm-iot-sensors.html) [
+
+![What Is a Piezometer? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-piezometer-types-working-principle.webp)
+
+Blog
+
+Sensor Technology
+
+#### What Is a Piezometer? Types, Working Principle & Applications
+
+](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
+
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_aptidco-digital-twin-facility-management.webp)
+
+Case Study
+
+Digital Twin
+
+#### APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
+
+](https://sentratech.in/case-studies/aptidco-digital-twin-facility-management.html) [
+
+![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
+
+Article
+
+Rail Infrastructure
+
+#### Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore
+
+](https://sentratech.in/article/tunnelling-vibration-settlement-monitoring.html) [
+
+![Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need](https://sentratech.in/image/blogs/banners/blogs_structural-audit-vs-structural-health-monitoring.webp)
+
+Blog
+
+Structural Health
+
+#### Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need
+
+](https://sentratech.in/blogs/structural-audit-vs-structural-health-monitoring.html) [
 
 ![Who Owns Building Health Data? Owners, Contractors and Regulators](https://sentratech.in/image/articles/article_building-health-data-ownership.webp)
 
@@ -1551,6 +1631,46 @@ Articles on IoT adoption, infrastructure monitoring, AI and automation, with pra
 [View All Articles](https://sentratech.in/resources.html#articles)
 
 [
+
+![What Is a Piezometer? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-piezometer-types-working-principle.webp)
+
+Sensor Technology
+
+#### What Is a Piezometer? Types, Working Principle & Applications
+
+Sensor Technology · Nov 26, 2026
+
+](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
+
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_aptidco-digital-twin-facility-management.webp)
+
+Digital Twin
+
+#### APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
+
+Digital Twin · Nov 25, 2026
+
+](https://sentratech.in/case-studies/aptidco-digital-twin-facility-management.html) [
+
+![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
+
+Rail Infrastructure
+
+#### Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore
+
+Rail Infrastructure · Nov 20, 2026
+
+](https://sentratech.in/article/tunnelling-vibration-settlement-monitoring.html) [
+
+![Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need](https://sentratech.in/image/blogs/banners/blogs_structural-audit-vs-structural-health-monitoring.webp)
+
+Structural Health
+
+#### Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need
+
+Structural Health · Nov 19, 2026
+
+](https://sentratech.in/blogs/structural-audit-vs-structural-health-monitoring.html) [
 
 ![Who Owns Building Health Data? Owners, Contractors and Regulators](https://sentratech.in/image/articles/article_building-health-data-ownership.webp)
 

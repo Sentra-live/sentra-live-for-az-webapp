@@ -9,6 +9,30 @@
     var RESOURCES = [
         // ---------- Blogs ----------
         {
+            id: 'blog-what-is-a-piezometer-types-working-principle',
+            title: 'What Is a Piezometer? Types, Working Principle & Applications',
+            excerpt: 'Piezometer types, from standpipe to vibrating wire, how they work and are installed, and where they are used in dams, embankments, excavations, tunnels and slopes.',
+            category: 'Sensor Technology',
+            color: 'orange',
+            type: 'blogs',
+            date: '26 Nov 2026',
+            image: './image/blogs/banners/blogs_what-is-a-piezometer-types-working-principle.webp',
+            link: './blogs/what-is-a-piezometer-types-working-principle.html',
+            featured: true
+        },
+        {
+            id: 'blog-structural-audit-vs-structural-health-monitoring',
+            title: 'Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need',
+            excerpt: 'What a structural audit and structural health monitoring each involve, when an audit is mandatory in India, and how owners decide which they need, or how to use both.',
+            category: 'Structural Health',
+            color: 'orange',
+            type: 'blogs',
+            date: '19 Nov 2026',
+            image: './image/blogs/banners/blogs_structural-audit-vs-structural-health-monitoring.webp',
+            link: './blogs/structural-audit-vs-structural-health-monitoring.html',
+            featured: true
+        },
+        {
             id: 'blog-scan-to-bim-handheld-lidar-workflow',
             title: 'Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables',
             excerpt: 'How scan to BIM works with a handheld SLAM scanner: the step-by-step workflow, the accuracy to expect, choosing the LOD, and the point cloud, model and QA deliverables to ask for.',
@@ -323,6 +347,18 @@
 
         // ---------- Case Studies ----------
         {
+            id: 'cs-aptidco-digital-twin-facility-management',
+            title: 'APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight',
+            excerpt: 'A BIM and digital twin based facility management system at the APCRDA project: QR-code service requests, work orders, asset tracking and a phased rollout across building services.',
+            category: 'Digital Twin',
+            color: 'orange',
+            type: 'case-studies',
+            date: '25 Nov 2026',
+            image: './image/case-studies/banners/case_studies_aptidco-digital-twin-facility-management.webp',
+            link: './case-studies/aptidco-digital-twin-facility-management.html',
+            featured: true
+        },
+        {
             id: 'cs-amaravati-capital-city-digital-twin',
             title: 'Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring',
             excerpt: 'The city-scale digital twin behind Amaravati\'s command centre: land pooling records, BIM models, construction progress, drone, CCTV and IoT feeds and funding reports on one geospatial base.',
@@ -418,6 +454,18 @@
         },
 
         // ---------- Articles ----------
+        {
+            id: 'art-tunnelling-vibration-settlement-monitoring',
+            title: 'Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore',
+            excerpt: 'How tunnelling moves the ground, how damage risk to buildings above is assessed, and the settlement, tilt and vibration monitoring and trigger levels that protect them.',
+            category: 'Rail Infrastructure',
+            color: 'orange',
+            type: 'articles',
+            date: '20 Nov 2026',
+            image: './image/articles/article_tunnelling-vibration-settlement-monitoring.webp',
+            link: './article/tunnelling-vibration-settlement-monitoring.html',
+            featured: true
+        },
         {
             id: 'art-building-health-data-ownership',
             title: 'Who Owns Building Health Data? Owners, Contractors and Regulators',

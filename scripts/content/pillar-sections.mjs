@@ -503,6 +503,7 @@ export const POST_CLUSTERS = [
             'article/heritage-structure-monitoring-india.html',
             ['blogs/tiltmeters-high-rise-building-monitoring.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
             ['article/building-health-data-ownership.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
+            ['blogs/structural-audit-vs-structural-health-monitoring.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
         ],
     },
     {
@@ -516,6 +517,8 @@ export const POST_CLUSTERS = [
             'blogs/what-is-an-inclinometer-digital-tiltmeter-guide.html',
             ['blogs/monitoring-construction-induced-vibrations.html', ['Construction Vibration Monitoring', '/solutions/construction-vibration-monitoring.html']],
             ['article/10-construction-technologies-redefining-the-industry.html', ['Construction Vibration Monitoring', '/solutions/construction-vibration-monitoring.html']],
+            ['article/tunnelling-vibration-settlement-monitoring.html', ['Construction Vibration Monitoring', '/solutions/construction-vibration-monitoring.html']],
+            'blogs/what-is-a-piezometer-types-working-principle.html',
         ],
     },
     {
@@ -530,6 +533,7 @@ export const POST_CLUSTERS = [
             'case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html',
             'case-studies/amaravati-capital-city-digital-twin.html',
             ['blogs/scan-to-bim-handheld-lidar-workflow.html', ['Digital Engineering & Documentation', '/solutions/digital-engineering-and-documentation.html']],
+            ['case-studies/aptidco-digital-twin-facility-management.html', ['Asset Monitoring & Management Solutions', '/solutions/asset-monitoring-and-management-solutions.html']],
         ],
     },
     {
