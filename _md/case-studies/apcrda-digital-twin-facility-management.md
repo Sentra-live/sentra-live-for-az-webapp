@@ -3,7 +3,7 @@
 > How Clove Technologies deployed a BIM and digital twin based facility management system at the APCRDA project: service requests, work orders, assets and oversight.
 
 Published: 2026-11-25  
-Source: https://sentratech.in/case-studies/aptidco-digital-twin-facility-management.html
+Source: https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html
 
 Clove Technologies deployed a facility management system for the APCRDA project in Amaravati, linked to BIM and digital twin models: one platform for service requests, work orders, assets and maintenance, rolled out service by service, with a live view of the whole facility.
 
@@ -103,10 +103,10 @@ Related service [Asset Monitoring & Management Solutions ](https://sentratech.in
 
 - [3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html)
 
-[Request a monitoring assessment for your asset](https://sentratech.in/monitoring-assessment.html?source=aptidco-digital-twin-facility-management)
+[Request a monitoring assessment for your asset](https://sentratech.in/monitoring-assessment.html?source=apcrda-digital-twin-facility-management)
 
 ## Planning a Facility Management Platform?
 
 Tell us about your buildings, the services you run and the systems you want connected. We will scope the asset register, the BIM or digital twin model and a rollout plan that starts where it makes the most difference.
 
-[Talk to Our Digital Twin Team ](https://sentratech.in/contact.html?enquiry=1&amp;source=aptidco-digital-twin-facility-management)
+[Talk to Our Digital Twin Team ](https://sentratech.in/contact.html?enquiry=1&amp;source=apcrda-digital-twin-facility-management)

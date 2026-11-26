@@ -533,7 +533,7 @@ export const POST_CLUSTERS = [
             'case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html',
             'case-studies/amaravati-capital-city-digital-twin.html',
             ['blogs/scan-to-bim-handheld-lidar-workflow.html', ['Digital Engineering & Documentation', '/solutions/digital-engineering-and-documentation.html']],
-            ['case-studies/aptidco-digital-twin-facility-management.html', ['Asset Monitoring & Management Solutions', '/solutions/asset-monitoring-and-management-solutions.html']],
+            ['case-studies/apcrda-digital-twin-facility-management.html', ['Asset Monitoring & Management Solutions', '/solutions/asset-monitoring-and-management-solutions.html']],
         ],
     },
     {

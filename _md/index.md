@@ -667,7 +667,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
 
-![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_aptidco-digital-twin-facility-management.webp)
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_apcrda-digital-twin-facility-management.webp)
 
 Case Study
 
@@ -675,7 +675,7 @@ Digital Twin
 
 #### APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
 
-](https://sentratech.in/case-studies/aptidco-digital-twin-facility-management.html) [
+](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html) [
 
 ![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
 
@@ -957,7 +957,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
 
-![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_aptidco-digital-twin-facility-management.webp)
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_apcrda-digital-twin-facility-management.webp)
 
 Case Study
 
@@ -965,7 +965,7 @@ Digital Twin
 
 #### APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
 
-](https://sentratech.in/case-studies/aptidco-digital-twin-facility-management.html) [
+](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html) [
 
 ![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
 
@@ -1642,7 +1642,7 @@ Sensor Technology · Nov 26, 2026
 
 ](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
 
-![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_aptidco-digital-twin-facility-management.webp)
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_apcrda-digital-twin-facility-management.webp)
 
 Digital Twin
 
@@ -1650,7 +1650,7 @@ Digital Twin
 
 Digital Twin · Nov 25, 2026
 
-](https://sentratech.in/case-studies/aptidco-digital-twin-facility-management.html) [
+](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html) [
 
 ![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
 

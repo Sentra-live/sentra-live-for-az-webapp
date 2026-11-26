@@ -347,15 +347,15 @@
 
         // ---------- Case Studies ----------
         {
-            id: 'cs-aptidco-digital-twin-facility-management',
+            id: 'cs-apcrda-digital-twin-facility-management',
             title: 'APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight',
             excerpt: 'A BIM and digital twin based facility management system at the APCRDA project: QR-code service requests, work orders, asset tracking and a phased rollout across building services.',
             category: 'Digital Twin',
             color: 'orange',
             type: 'case-studies',
             date: '25 Nov 2026',
-            image: './image/case-studies/banners/case_studies_aptidco-digital-twin-facility-management.webp',
-            link: './case-studies/aptidco-digital-twin-facility-management.html',
+            image: './image/case-studies/banners/case_studies_apcrda-digital-twin-facility-management.webp',
+            link: './case-studies/apcrda-digital-twin-facility-management.html',
             featured: true
         },
         {

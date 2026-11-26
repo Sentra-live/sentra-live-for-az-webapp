@@ -118,7 +118,7 @@ Definitional and technical material, useful for resolving terminology.
 Newest first. The full, filterable index lives at https://sentratech.in/resources.html
 
 - [What Is a Piezometer? Types, Working Principle & Applications](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html): Blog, Sensor Technology, 26 Nov 2026
-- [APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/case-studies/aptidco-digital-twin-facility-management.html): Case study, Digital Twin, 25 Nov 2026
+- [APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html): Case study, Digital Twin, 25 Nov 2026
 - [Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/article/tunnelling-vibration-settlement-monitoring.html): Article, Rail Infrastructure, 20 Nov 2026
 - [Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need](https://sentratech.in/blogs/structural-audit-vs-structural-health-monitoring.html): Blog, Structural Health, 19 Nov 2026
 - [Who Owns Building Health Data? Owners, Contractors and Regulators](https://sentratech.in/article/building-health-data-ownership.html): Article, Structural Health, 16 Nov 2026
