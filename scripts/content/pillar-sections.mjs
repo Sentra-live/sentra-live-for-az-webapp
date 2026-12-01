@@ -496,6 +496,7 @@ export const POST_CLUSTERS = [
             'article/ai-infrastructure-monitoring.html',
             'article/revolutionizing-infrastructure-monitoring-with-iot.html',
             'article/shm-consulting-expert-advisory-infrastructure-risk.html',
+            'article/how-to-choose-structural-health-monitoring-company-india.html',
             'blogs/what-is-a-strain-gauge-types-working-principle.html',
             'blogs/what-is-an-accelerometer-sensor-guide.html',
             'blogs/what-is-a-data-logger-types-guide.html',

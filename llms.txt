@@ -117,6 +117,7 @@ Definitional and technical material, useful for resolving terminology.
 
 Newest first. The full, filterable index lives at https://sentratech.in/resources.html
 
+- [How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask](https://sentratech.in/article/how-to-choose-structural-health-monitoring-company-india.html): Article, Consulting, 27 Nov 2026
 - [What Is a Piezometer? Types, Working Principle & Applications](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html): Blog, Sensor Technology, 26 Nov 2026
 - [APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html): Case study, Digital Twin, 25 Nov 2026
 - [Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/article/tunnelling-vibration-settlement-monitoring.html): Article, Rail Infrastructure, 20 Nov 2026

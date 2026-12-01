@@ -455,6 +455,18 @@
 
         // ---------- Articles ----------
         {
+            id: 'art-how-to-choose-structural-health-monitoring-company-india',
+            title: 'How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask',
+            excerpt: 'Ten questions to ask any structural health monitoring provider in India, from experience and sensor calibration to data ownership, alert limits, support and pricing, plus a one-page checklist.',
+            category: 'Consulting',
+            color: 'orange',
+            type: 'articles',
+            date: '27 Nov 2026',
+            image: './image/articles/article_how-to-choose-structural-health-monitoring-company-india.webp',
+            link: './article/how-to-choose-structural-health-monitoring-company-india.html',
+            featured: true
+        },
+        {
             id: 'art-tunnelling-vibration-settlement-monitoring',
             title: 'Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore',
             excerpt: 'How tunnelling moves the ground, how damage risk to buildings above is assessed, and the settlement, tilt and vibration monitoring and trigger levels that protect them.',
