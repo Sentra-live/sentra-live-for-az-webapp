@@ -1,6 +1,6 @@
 # Sensor Selection Guide for Structural Monitoring | Sentra
 
-> Which sensor to use for strain, vibration, tilt, displacement, settlement and fatigue monitoring: failure mode to measurement, datasheet figures, sampling rates and loggers.
+> Which sensor to use for strain, vibration, tilt, displacement, settlement and fatigue monitoring, with datasheet figures, sampling rates and loggers.
 
 Published: 2026-10-03  
 Source: https://sentratech.in/technology/sensor-selection-guide.html

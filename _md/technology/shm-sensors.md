@@ -1,13 +1,13 @@
 # SHM Sensors: Strain, Vibration, Tilt & GNSS | Sentra
 
-> Engineering reference for the structural monitoring sensors Sentra installs: vibrating wire strain gauges, MEMS accelerometers, vibration meters, tiltmeters, laser tiltmeters and RTK GNSS, with measurement principle, installation, data output and what each detects.
+> The SHM sensors Sentra installs: vibrating wire strain gauges, MEMS accelerometers, tiltmeters and RTK GNSS, how each works and what it detects.
 
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/shm-sensors.html
 
 !
 
-![Close technical installation of strain, vibration and tilt sensors on a steel railway bridge](https://sentratech.in/image/technology/shm-sensors.png)
+![Close technical installation of strain, vibration and tilt sensors on a steel railway bridge](https://sentratech.in/image/technology/shm-sensors.webp)
 
 Strain Vibration Tilt Convergence GNSS
 
@@ -239,6 +239,8 @@ Delivered
 
 Strain, LVDT and accelerometer channels on one clock at 100 Hz, for load tests and dynamic response.
 
+The complete path from a node on a girder to a dashboard decision is walked through in [IoT infrastructure monitoring](https://sentratech.in/article/revolutionizing-infrastructure-monitoring-with-iot.html).
+
 Choosing Sensors
 
 ## Start From the Failure Mode
@@ -247,7 +249,7 @@ Match the question to the measurement.
 
 ### Fatigue in steel members
 
-**Measure** dynamic strain, stress ranges, cycle counts. **With** strain gauges on critical details and a synchronised DAQ.
+**Measure** dynamic strain, stress ranges, cycle counts. **With** strain gauges on critical details and a synchronised DAQ. How those stress ranges become a remaining-life estimate is set out in [fatigue life assessment](https://sentratech.in/blogs/fatigue-life-assessment.html).
 
 ### Loss of stiffness
 

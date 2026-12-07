@@ -9,6 +9,78 @@
     var RESOURCES = [
         // ---------- Blogs ----------
         {
+            id: 'blog-what-is-a-piezometer-types-working-principle',
+            title: 'What Is a Piezometer? Types, Working Principle & Applications',
+            excerpt: 'Piezometer types, from standpipe to vibrating wire, how they work and are installed, and where they are used in dams, embankments, excavations, tunnels and slopes.',
+            category: 'Sensor Technology',
+            color: 'orange',
+            type: 'blogs',
+            date: '26 Nov 2026',
+            image: './image/blogs/banners/blogs_what-is-a-piezometer-types-working-principle.webp',
+            link: './blogs/what-is-a-piezometer-types-working-principle.html',
+            featured: true
+        },
+        {
+            id: 'blog-structural-audit-vs-structural-health-monitoring',
+            title: 'Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need',
+            excerpt: 'What a structural audit and structural health monitoring each involve, when an audit is mandatory in India, and how owners decide which they need, or how to use both.',
+            category: 'Structural Health',
+            color: 'orange',
+            type: 'blogs',
+            date: '19 Nov 2026',
+            image: './image/blogs/banners/blogs_structural-audit-vs-structural-health-monitoring.webp',
+            link: './blogs/structural-audit-vs-structural-health-monitoring.html',
+            featured: true
+        },
+        {
+            id: 'blog-scan-to-bim-handheld-lidar-workflow',
+            title: 'Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables',
+            excerpt: 'How scan to BIM works with a handheld SLAM scanner: the step-by-step workflow, the accuracy to expect, choosing the LOD, and the point cloud, model and QA deliverables to ask for.',
+            category: 'Digital Twin',
+            color: 'orange',
+            type: 'blogs',
+            date: '12 Nov 2026',
+            image: './image/blogs/banners/blogs_scan-to-bim-handheld-lidar-workflow.webp',
+            link: './blogs/scan-to-bim-handheld-lidar-workflow.html',
+            featured: true
+        },
+        {
+            id: 'blog-tiltmeters-high-rise-building-monitoring',
+            title: 'Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data',
+            excerpt: 'Where to put tiltmeters on a tall building, linked twin towers and sky parks, the tilt alarm limits engineers use from 1:1000 to 1:500, and how to separate real movement from the daily thermal cycle.',
+            category: 'Structural Health',
+            color: 'orange',
+            type: 'blogs',
+            date: '6 Nov 2026',
+            image: './image/blogs/banners/blogs_tiltmeters-high-rise-building-monitoring.webp',
+            link: './blogs/tiltmeters-high-rise-building-monitoring.html',
+            featured: true
+        },
+        {
+            id: 'blog-building-monitoring-readiness-checklist',
+            title: 'Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist',
+            excerpt: 'Purpose, drawings, a condition survey, sensor locations, access, signal, alert thresholds, data access and a baseline: what to have ready before a building monitoring installation.',
+            category: 'Structural Health',
+            color: 'orange',
+            type: 'blogs',
+            date: '27 Oct 2026',
+            image: './image/blogs/banners/blogs_building-continuous-monitoring-readiness-checklist.webp',
+            link: './blogs/building-continuous-monitoring-readiness-checklist.html',
+            featured: true
+        },
+        {
+            id: 'blog-railway-track-monitoring-system',
+            title: 'Railway Track Monitoring Systems: What to Measure and Why',
+            excerpt: 'Track geometry, rail temperature and stress, formation settlement, dynamic response, transition zones and slopes: what to measure on Indian rail lines, and why.',
+            category: 'Rail Infrastructure',
+            color: 'blue',
+            type: 'blogs',
+            date: '23 Oct 2026',
+            image: './image/blogs/banners/blogs_railway-track-monitoring-system.webp',
+            link: './blogs/railway-track-monitoring-system.html',
+            featured: true
+        },
+        {
             id: 'blog-early-warning-plan-critical-infrastructure',
             title: 'How to Build an Early-Warning Plan for Critical Infrastructure: A 6-Step Checklist',
             excerpt: 'Rank assets by consequence, name how each one fails, set tiered thresholds, keep data flowing through the storm and decide in advance who acts on an alert.',
@@ -275,6 +347,30 @@
 
         // ---------- Case Studies ----------
         {
+            id: 'cs-apcrda-digital-twin-facility-management',
+            title: 'APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight',
+            excerpt: 'A BIM and digital twin based facility management system at the APCRDA project: QR-code service requests, work orders, asset tracking and a phased rollout across building services.',
+            category: 'Digital Twin',
+            color: 'orange',
+            type: 'case-studies',
+            date: '25 Nov 2026',
+            image: './image/case-studies/banners/case_studies_apcrda-digital-twin-facility-management.webp',
+            link: './case-studies/apcrda-digital-twin-facility-management.html',
+            featured: true
+        },
+        {
+            id: 'cs-amaravati-capital-city-digital-twin',
+            title: 'Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring',
+            excerpt: 'The city-scale digital twin behind Amaravati\'s command centre: land pooling records, BIM models, construction progress, drone, CCTV and IoT feeds and funding reports on one geospatial base.',
+            category: 'Smart Cities',
+            color: 'orange',
+            type: 'case-studies',
+            date: '13 Nov 2026',
+            image: './image/case-studies/banners/case_studies_amaravati-capital-city-digital-twin.webp',
+            link: './case-studies/amaravati-capital-city-digital-twin.html',
+            featured: true
+        },
+        {
             id: 'cs-substation-digital-asset-management',
             title: 'Digital Asset Management & Digital Twin for Substation - Bathupally TGNPDCL',
             excerpt: 'TGNPDCL\'s Bathupally substation as a digital twin: 360° imagery, a 3D asset model and point cloud in one viewer, with measurements, maintenance POIs and construction records.',
@@ -358,6 +454,78 @@
         },
 
         // ---------- Articles ----------
+        {
+            id: 'art-how-to-choose-structural-health-monitoring-company-india',
+            title: 'How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask',
+            excerpt: 'Ten questions to ask any structural health monitoring provider in India, from experience and sensor calibration to data ownership, alert limits, support and pricing, plus a one-page checklist.',
+            category: 'Consulting',
+            color: 'orange',
+            type: 'articles',
+            date: '27 Nov 2026',
+            image: './image/articles/article_how-to-choose-structural-health-monitoring-company-india.webp',
+            link: './article/how-to-choose-structural-health-monitoring-company-india.html',
+            featured: true
+        },
+        {
+            id: 'art-tunnelling-vibration-settlement-monitoring',
+            title: 'Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore',
+            excerpt: 'How tunnelling moves the ground, how damage risk to buildings above is assessed, and the settlement, tilt and vibration monitoring and trigger levels that protect them.',
+            category: 'Rail Infrastructure',
+            color: 'orange',
+            type: 'articles',
+            date: '20 Nov 2026',
+            image: './image/articles/article_tunnelling-vibration-settlement-monitoring.webp',
+            link: './article/tunnelling-vibration-settlement-monitoring.html',
+            featured: true
+        },
+        {
+            id: 'art-building-health-data-ownership',
+            title: 'Who Owns Building Health Data? Owners, Contractors and Regulators',
+            excerpt: 'Who has a claim to structural monitoring data in India, how copyright, the DPDP Act and RERA apply, and the data, export and handover terms owners and contractors should put in the contract.',
+            category: 'Structural Health',
+            color: 'orange',
+            type: 'articles',
+            date: '16 Nov 2026',
+            image: './image/articles/article_building-health-data-ownership.webp',
+            link: './article/building-health-data-ownership.html',
+            featured: true
+        },
+        {
+            id: 'art-morth-bridge-health-monitoring-guidelines',
+            title: "MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know",
+            excerpt: "Which national highway bridges need sensors under MoRTH's 2024 guidelines, what the May 2026 Model RFP specifies, who can bid, and what the July 2026 descoping circular means for existing contracts.",
+            category: 'Bridge Safety',
+            color: 'orange',
+            type: 'articles',
+            date: '6 Nov 2026',
+            image: './image/articles/article_morth-bridge-health-monitoring-guidelines.webp',
+            link: './article/morth-bridge-health-monitoring-guidelines.html',
+            featured: true
+        },
+        {
+            id: 'art-heritage-structure-monitoring-india',
+            title: "Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring",
+            excerpt: "Construction, traffic and heavier monsoons are changing the conditions around India's monuments. What to monitor on a historic structure, how to do it without harming the fabric, and why a full year of data matters.",
+            category: 'Structural Health',
+            color: 'orange',
+            type: 'articles',
+            date: '27 Oct 2026',
+            image: './image/articles/article_heritage-structure-monitoring-india.webp',
+            link: './article/heritage-structure-monitoring-india.html',
+            featured: true
+        },
+        {
+            id: 'art-structural-health-monitoring-of-bridges',
+            title: 'Structural Health Monitoring of Bridges: Sensors, Data and How It Works',
+            excerpt: 'What a bridge SHM system measures, which sensors go where, how readings become alerts, and what the data showed on an in-service railway bridge and a 30-year-old highway bridge.',
+            category: 'Bridge Safety',
+            color: 'rose',
+            type: 'articles',
+            date: '23 Oct 2026',
+            image: './image/articles/article_structural-health-monitoring-of-bridges.webp',
+            link: './article/structural-health-monitoring-of-bridges.html',
+            featured: true
+        },
         {
             id: 'art-metro-rail-monitoring',
             title: 'Metro Rail Monitoring: Tunnels, Viaducts and Stations in Real Time',

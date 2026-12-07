@@ -8,7 +8,7 @@ Source: https://sentratech.in/solutions/structural-health-monitoring.html
 
 Railways Bridges Buildings Highways Dams
 
-## Structural Health Monitoring
+## Structural Health Monitoring Services in India
 
 Structural health monitoring services for bridges, railways, buildings and dams in India: continuous sensing, instant alerts and engineering analysis from one team.
 
@@ -18,13 +18,13 @@ What We Do
 
 ## Continuous Structural Health Monitoring for Critical Infrastructure
 
-From single-span bridges to city-wide rail networks, Sentra deploys purpose-built IoT systems that deliver structural intelligence around the clock.
+Sentra is a structural health monitoring company working across India. We survey the structure, design the sensor layout, install it with our own field engineers, then send you alerts and monthly engineering reports.
 
 ### End-to-End SHM, Purpose-Built for Your Asset
 
 Sentra combines high-fidelity sensors (GNSS, accelerometers, tiltmeters and vibrating wire gauges) with edge data acquisition and cloud analytics, giving asset owners a continuous, real-time picture of how their structure behaves.
 
-Every programme is designed around the failure modes of your structure: fatigue cracking in steel railway bridges, differential settlement under high-rise foundations, spalling on highway flyovers or seepage in dams. Alert thresholds are calibrated against design limits, so your team is notified about what matters, not noise. The analytics build on [AI-driven infrastructure monitoring](https://sentratech.in/article/ai-infrastructure-monitoring.html) to turn raw readings into decisions.
+Every programme is designed around the failure modes of your structure: fatigue cracking in steel railway bridges, differential settlement under high-rise foundations, spalling on highway flyovers or seepage in dams. Alert thresholds are calibrated against design limits, so your team is notified about what matters, not noise. The analytics build on [AI-driven infrastructure monitoring](https://sentratech.in/article/ai-infrastructure-monitoring.html) to turn raw readings into decisions. New to the subject? Start with our [guide to structural health monitoring](https://sentratech.in/blogs/structural-health-monitoring.html).
 
 - Static and dynamic monitoring in one system
 
@@ -900,7 +900,13 @@ Which sensor for which failure mode
 
 A year of continuous data on a 30-year-old bridge
 
-](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html)
+](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html) [
+
+#### What Is Structural Health Monitoring?
+
+The full guide to SHM systems and sensors
+
+](https://sentratech.in/blogs/structural-health-monitoring.html)
 
 FAQ
 

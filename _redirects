@@ -27,6 +27,11 @@
 /Products/*  /products/:splat  301
 /Solutions/* /solutions/:splat  301
 /Industries/* /industries/:splat  301
+/Article/*    /article/:splat     301
+/Blogs/*      /blogs/:splat       301
+
+# Old mixed-case slug still crawled by Google (Search Console: 404)
+/article/revolutionizing-infrastructure-monitoring-with-IoT.html /article/revolutionizing-infrastructure-monitoring-with-iot.html 301
 
 # 301 Redirects for old product URLs that no longer exist
 /products/gateway-cloud.html     /products/gateway.html     301
@@ -59,3 +64,7 @@
 # error page instead of Netlify's generic 'Page not found'.
 # Must stay LAST - rules are evaluated in order.
 /*  /404-page.html  404
+
+# Case study slug renamed 2026-11-26
+/case-studies/aptidco-digital-twin-facility-management.html /case-studies/apcrda-digital-twin-facility-management.html 301!
+/case-studies/aptidco-digital-twin-facility-management /case-studies/apcrda-digital-twin-facility-management.html 301!

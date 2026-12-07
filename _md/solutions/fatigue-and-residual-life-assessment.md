@@ -122,7 +122,7 @@ Fatigue Assessment Resources
 
 ## Fatigue and Residual Life in Practice
 
-Case studies, engineering guides and articles on load testing, strain measurement and remaining-life assessment.
+Case studies, engineering guides and articles on [bridge load testing](https://sentratech.in/solutions/bridge-load-testing.html), strain measurement and remaining-life assessment.
 
 [
 

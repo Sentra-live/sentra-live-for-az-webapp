@@ -1,6 +1,6 @@
 # Industrial Vibration & Condition Monitoring | Sentra
 
-> Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with predictive maintenance alerts.
+> Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with early alerts.
 
 Source: https://sentratech.in/industries/industrial-facilities-monitoring.html
 
@@ -16,9 +16,9 @@ Vibration and condition monitoring that detects equipment deterioration before f
 ## Why Industrial
 Monitoring Matters
 
-Industrial facilities operate expensive, high-risk equipment that must run reliably 24/7. Unplanned downtime from equipment failure can cost millions in lost production and repair. Traditional time-based maintenance misses early signs of degradation.
+Pumps, motors, compressors and transformers are expensive to repair, and in most plants they run around the clock. When one fails without warning, the lost production usually costs more than the repair itself, and on a large site that can run into millions. Servicing on a fixed calendar doesn't help much, because nobody is looking at the early signs of wear between visits.
 
-Sentra's IoT condition monitoring solutions track vibration, temperature, and operational parameters in real time by enabling predictive maintenance that catches developing faults before they cause failures.
+Sentra fits that equipment with IoT sensors that measure vibration, temperature and operating data continuously. Your maintenance team sees a fault developing and can fix it at a planned stop instead of after a breakdown.
 
 ## Key Monitoring Parameters
 
@@ -36,7 +36,7 @@ Sentra's IoT condition monitoring solutions track vibration, temperature, and op
 
 ## Relevant Solutions
 
-Sentra's solutions for industrial facility monitoring.
+What we deliver for plants and industrial sites.
 
 [ Asset Monitoring & Management Predictive maintenance and equipment health monitoring for industrial assets. ](https://sentratech.in/solutions/asset-monitoring-and-management-solutions.html) [ Structural Health Monitoring Structural integrity monitoring for industrial buildings and foundations. ](https://sentratech.in/solutions/structural-health-monitoring.html) [ Advanced NDT Non-destructive testing for industrial equipment and piping systems. ](https://sentratech.in/solutions/advanced-non-destructive-testing-ndt.html)
 
@@ -152,7 +152,7 @@ The sensor behind vibration monitoring
 
 ##
 
-Asset condition monitoring uses sensors, vibration, temperature, tilt and load, attached to critical equipment and structures to continuously assess health, so maintenance teams act on real degradation trends instead of a fixed inspection calendar.
+Sensors on critical equipment and structures measure vibration, temperature, tilt and load all the time. Maintenance teams then work from how each asset is actually wearing, not from a fixed inspection calendar.
 
 ##
 

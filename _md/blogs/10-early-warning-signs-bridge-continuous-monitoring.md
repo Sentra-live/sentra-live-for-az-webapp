@@ -39,7 +39,7 @@ Scour, the erosion of riverbed material around bridge piers, is one of the leadi
 
 ## 8. Fatigue Cracks in Steel Members
 
-Repeated cyclic loading from heavy traffic initiates fatigue cracks in steel girders, welded connections, and orthotropic decks. These cracks often begin at the microscopic level and propagate undetected. [Acoustic emission sensors](https://sentratech.in/solutions/fatigue-and-residual-life-assessment.html) and strain-based fatigue monitoring detect active crack growth in real time.
+Repeated cyclic loading from heavy traffic initiates fatigue cracks in steel girders, welded connections, and orthotropic decks. These cracks often begin at the microscopic level and propagate undetected. [Acoustic emission sensors](https://sentratech.in/solutions/fatigue-and-residual-life-assessment.html) and strain-based fatigue monitoring detect active crack growth in real time. Turning that measured crack growth into a remaining-life figure is covered in [fatigue life assessment](https://sentratech.in/blogs/fatigue-life-assessment.html).
 
 ## 9. Abnormal Temperature or Environmental Response
 

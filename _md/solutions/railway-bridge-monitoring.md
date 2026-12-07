@@ -1,6 +1,6 @@
 # Railway Bridge Monitoring System | Strain & Fatigue | Sentra
 
-> Railway bridge monitoring under live train loads: strain, deflection, vibration and tilt sensors, load testing and residual fatigue life assessment to RDSO and BS-106R guidance.
+> Railway bridge monitoring under live train loads: strain, deflection, vibration and tilt sensors, load testing and fatigue life assessment to RDSO norms.
 
 Source: https://sentratech.in/solutions/railway-bridge-monitoring.html
 
@@ -20,7 +20,7 @@ What We Do
 
 ## Why Railway Bridges Need Measured Data
 
-Railway bridge monitoring under live train loads: strain, deflection, vibration and tilt sensors, load testing and residual fatigue life assessment to RDSO and BS-106R guidance.
+Railway bridge monitoring under live train loads: strain, deflection, vibration and tilt sensors, load testing and fatigue life assessment to RDSO norms.
 
 ### Railway Bridge Monitoring
 
@@ -92,7 +92,7 @@ Process
 
 From field deployment to an engineering decision.
 
-![Deploy](https://sentratech.in/image/solutions/landing-pages/railway/bridge-inspection.webp)
+![Deploy structural monitoring sensors at critical railway bridge members](https://sentratech.in/image/solutions/landing-pages/railway/step1.webp)
 
 01 Step One
 
@@ -100,7 +100,7 @@ From field deployment to an engineering decision.
 
 Install strain, deflection, tilt and vibration sensors at critical members.
 
-![Acquire](https://sentratech.in/image/solutions/showcase/shm/Vibration Sensor Deployment.webp)
+![Acquire engineering-grade train passage measurements](https://sentratech.in/image/solutions/landing-pages/railway/step2.webp)
 
 02 Step Two
 
@@ -116,7 +116,7 @@ Capture each train passage at engineering-grade sampling rates.
 
 Separate thermal effects, count stress cycles and compare modal behaviour.
 
-![Decide](https://sentratech.in/image/solutions/landing-pages/railway/bridge-inspection.webp)
+![Decide inspection and maintenance actions from measured evidence](https://sentratech.in/image/solutions/landing-pages/railway/step4.webp)
 
 04 Step Four
 
@@ -190,7 +190,7 @@ We survey geometry, camber and bearing condition before instrumenting. Controlle
 
 ### Load testing
 
-Under RDSO guidance the test conditions include a stationary locomotive and wagon, slow and design-speed moving loads, accelerating loads, and braking at about 20 km/h. Which tests run, and in what order, is agreed with the railway beforehand.
+Under RDSO guidance the test conditions include a stationary locomotive and wagon, slow and design-speed moving loads, accelerating loads, and braking at about 20 km/h. Which tests run, and in what order, is agreed with the railway beforehand. [Bridge load testing](https://sentratech.in/solutions/bridge-load-testing.html)
 
 ### Monitoring period
 
@@ -237,6 +237,18 @@ The full SHM service
 Track, bridges and rail structures
 
 ](https://sentratech.in/industries/railway-infrastructure-monitoring.html) [
+
+#### Bridge Load Testing
+
+Static and moving tests with a calibrated model
+
+](https://sentratech.in/solutions/bridge-load-testing.html) [
+
+#### Railway Track Monitoring Systems
+
+What to measure on the track itself
+
+](https://sentratech.in/blogs/railway-track-monitoring-system.html) [
 
 #### Bridge Monitoring System
 

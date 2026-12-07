@@ -657,6 +657,146 @@ Our latest blogs, case studies and company news on IoT monitoring, real projects
 
 [
 
+![How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask](https://sentratech.in/image/articles/article_how-to-choose-structural-health-monitoring-company-india.webp)
+
+Article
+
+Consulting
+
+#### How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask
+
+](https://sentratech.in/article/how-to-choose-structural-health-monitoring-company-india.html) [
+
+![What Is a Piezometer? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-piezometer-types-working-principle.webp)
+
+Blog
+
+Sensor Technology
+
+#### What Is a Piezometer? Types, Working Principle & Applications
+
+](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
+
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_apcrda-digital-twin-facility-management.webp)
+
+Case Study
+
+Digital Twin
+
+#### APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
+
+](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html) [
+
+![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
+
+Article
+
+Rail Infrastructure
+
+#### Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore
+
+](https://sentratech.in/article/tunnelling-vibration-settlement-monitoring.html) [
+
+![Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need](https://sentratech.in/image/blogs/banners/blogs_structural-audit-vs-structural-health-monitoring.webp)
+
+Blog
+
+Structural Health
+
+#### Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need
+
+](https://sentratech.in/blogs/structural-audit-vs-structural-health-monitoring.html) [
+
+![Who Owns Building Health Data? Owners, Contractors and Regulators](https://sentratech.in/image/articles/article_building-health-data-ownership.webp)
+
+Article
+
+Structural Health
+
+#### Who Owns Building Health Data? Owners, Contractors and Regulators
+
+](https://sentratech.in/article/building-health-data-ownership.html) [
+
+![Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring](https://sentratech.in/image/case-studies/banners/case_studies_amaravati-capital-city-digital-twin.webp)
+
+Case Study
+
+Smart Cities
+
+#### Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring
+
+](https://sentratech.in/case-studies/amaravati-capital-city-digital-twin.html) [
+
+![Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables](https://sentratech.in/image/blogs/banners/blogs_scan-to-bim-handheld-lidar-workflow.webp)
+
+Blog
+
+Digital Twin
+
+#### Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables
+
+](https://sentratech.in/blogs/scan-to-bim-handheld-lidar-workflow.html) [
+
+![Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data](https://sentratech.in/image/blogs/banners/blogs_tiltmeters-high-rise-building-monitoring.webp)
+
+Blog
+
+Structural Health
+
+#### Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data
+
+](https://sentratech.in/blogs/tiltmeters-high-rise-building-monitoring.html) [
+
+![MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know](https://sentratech.in/image/articles/article_morth-bridge-health-monitoring-guidelines.webp)
+
+Article
+
+Bridge Safety
+
+#### MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know
+
+](https://sentratech.in/article/morth-bridge-health-monitoring-guidelines.html) [
+
+![Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist](https://sentratech.in/image/blogs/banners/blogs_building-continuous-monitoring-readiness-checklist.webp)
+
+Blog
+
+Structural Health
+
+#### Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist
+
+](https://sentratech.in/blogs/building-continuous-monitoring-readiness-checklist.html) [
+
+![Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring](https://sentratech.in/image/articles/article_heritage-structure-monitoring-india.webp)
+
+Article
+
+Structural Health
+
+#### Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring
+
+](https://sentratech.in/article/heritage-structure-monitoring-india.html) [
+
+![Railway Track Monitoring Systems: What to Measure and Why](https://sentratech.in/image/blogs/banners/blogs_railway-track-monitoring-system.webp)
+
+Blog
+
+Rail Infrastructure
+
+#### Railway Track Monitoring Systems: What to Measure and Why
+
+](https://sentratech.in/blogs/railway-track-monitoring-system.html) [
+
+![Structural Health Monitoring of Bridges: Sensors, Data and How It Works](https://sentratech.in/image/articles/article_structural-health-monitoring-of-bridges.webp)
+
+Article
+
+Bridge Safety
+
+#### Structural Health Monitoring of Bridges: Sensors, Data and How It Works
+
+](https://sentratech.in/article/structural-health-monitoring-of-bridges.html) [
+
 ![Metro Rail Monitoring: Tunnels, Viaducts and Stations in Real Time](https://sentratech.in/image/articles/article_metro-rail-monitoring-tunnels-viaducts-stations.webp)
 
 Article
@@ -816,6 +956,146 @@ Structural Health
 #### Continuous Building Monitoring with IoT Sensors: What Actually Gets Measured
 
 ](https://sentratech.in/blogs/continuous-building-shm-iot-sensors.html) [
+
+![How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask](https://sentratech.in/image/articles/article_how-to-choose-structural-health-monitoring-company-india.webp)
+
+Article
+
+Consulting
+
+#### How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask
+
+](https://sentratech.in/article/how-to-choose-structural-health-monitoring-company-india.html) [
+
+![What Is a Piezometer? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-piezometer-types-working-principle.webp)
+
+Blog
+
+Sensor Technology
+
+#### What Is a Piezometer? Types, Working Principle & Applications
+
+](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
+
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_apcrda-digital-twin-facility-management.webp)
+
+Case Study
+
+Digital Twin
+
+#### APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
+
+](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html) [
+
+![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
+
+Article
+
+Rail Infrastructure
+
+#### Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore
+
+](https://sentratech.in/article/tunnelling-vibration-settlement-monitoring.html) [
+
+![Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need](https://sentratech.in/image/blogs/banners/blogs_structural-audit-vs-structural-health-monitoring.webp)
+
+Blog
+
+Structural Health
+
+#### Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need
+
+](https://sentratech.in/blogs/structural-audit-vs-structural-health-monitoring.html) [
+
+![Who Owns Building Health Data? Owners, Contractors and Regulators](https://sentratech.in/image/articles/article_building-health-data-ownership.webp)
+
+Article
+
+Structural Health
+
+#### Who Owns Building Health Data? Owners, Contractors and Regulators
+
+](https://sentratech.in/article/building-health-data-ownership.html) [
+
+![Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring](https://sentratech.in/image/case-studies/banners/case_studies_amaravati-capital-city-digital-twin.webp)
+
+Case Study
+
+Smart Cities
+
+#### Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring
+
+](https://sentratech.in/case-studies/amaravati-capital-city-digital-twin.html) [
+
+![Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables](https://sentratech.in/image/blogs/banners/blogs_scan-to-bim-handheld-lidar-workflow.webp)
+
+Blog
+
+Digital Twin
+
+#### Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables
+
+](https://sentratech.in/blogs/scan-to-bim-handheld-lidar-workflow.html) [
+
+![Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data](https://sentratech.in/image/blogs/banners/blogs_tiltmeters-high-rise-building-monitoring.webp)
+
+Blog
+
+Structural Health
+
+#### Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data
+
+](https://sentratech.in/blogs/tiltmeters-high-rise-building-monitoring.html) [
+
+![MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know](https://sentratech.in/image/articles/article_morth-bridge-health-monitoring-guidelines.webp)
+
+Article
+
+Bridge Safety
+
+#### MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know
+
+](https://sentratech.in/article/morth-bridge-health-monitoring-guidelines.html) [
+
+![Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist](https://sentratech.in/image/blogs/banners/blogs_building-continuous-monitoring-readiness-checklist.webp)
+
+Blog
+
+Structural Health
+
+#### Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist
+
+](https://sentratech.in/blogs/building-continuous-monitoring-readiness-checklist.html) [
+
+![Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring](https://sentratech.in/image/articles/article_heritage-structure-monitoring-india.webp)
+
+Article
+
+Structural Health
+
+#### Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring
+
+](https://sentratech.in/article/heritage-structure-monitoring-india.html) [
+
+![Railway Track Monitoring Systems: What to Measure and Why](https://sentratech.in/image/blogs/banners/blogs_railway-track-monitoring-system.webp)
+
+Blog
+
+Rail Infrastructure
+
+#### Railway Track Monitoring Systems: What to Measure and Why
+
+](https://sentratech.in/blogs/railway-track-monitoring-system.html) [
+
+![Structural Health Monitoring of Bridges: Sensors, Data and How It Works](https://sentratech.in/image/articles/article_structural-health-monitoring-of-bridges.webp)
+
+Article
+
+Bridge Safety
+
+#### Structural Health Monitoring of Bridges: Sensors, Data and How It Works
+
+](https://sentratech.in/article/structural-health-monitoring-of-bridges.html) [
 
 ![Metro Rail Monitoring: Tunnels, Viaducts and Stations in Real Time](https://sentratech.in/image/articles/article_metro-rail-monitoring-tunnels-viaducts-stations.webp)
 
@@ -1298,37 +1578,69 @@ From the first conversation to long-term operation, our engineers and automated 
 
 [Start Your Monitoring Journey](https://sentratech.in/contact.html)
 
+1.
+
 search_insights
 
 01
 
-##### Discovery & Project Assessment
+Step 1
+
+### Discovery & Project Assessment
 
 We start by understanding your infrastructure goals and site conditions, and work out where monitoring and data integration will help most.
+
+- Site survey
+
+- Risk mapping
+
+2.
 
 precision_manufacturing
 
 02
 
-##### Strategy & System Design
+Step 2
+
+### Strategy & System Design
 
 Our engineers design a monitoring system for your project, choosing the sensors, edge analytics and network layout to fit your requirements.
+
+- Sensor plan
+
+- Network layout
+
+3.
 
 construction
 
 03
 
-##### Implementation & Optimization
+Step 3
+
+### Implementation & Optimization
 
 We install and calibrate the system and make sure the data is reliable from day one. After that we keep tuning it so it keeps performing well.
+
+- Installation
+
+- Calibration
+
+4.
 
 analytics
 
 04
 
-##### Insights, Reporting & Growth
+Step 4
+
+### Insights, Reporting & Growth
 
 We provide clear analytics and straightforward reports, so you can make decisions from the data and see the return on your investment.
+
+- Live dashboards
+
+- Reports & alerts
 
 Insights & Trends
 
@@ -1339,6 +1651,146 @@ Articles on IoT adoption, infrastructure monitoring, AI and automation, with pra
 [View All Articles](https://sentratech.in/resources.html#articles)
 
 [
+
+![How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask](https://sentratech.in/image/articles/article_how-to-choose-structural-health-monitoring-company-india.webp)
+
+Consulting
+
+#### How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask
+
+Consulting · Nov 27, 2026
+
+](https://sentratech.in/article/how-to-choose-structural-health-monitoring-company-india.html) [
+
+![What Is a Piezometer? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-piezometer-types-working-principle.webp)
+
+Sensor Technology
+
+#### What Is a Piezometer? Types, Working Principle & Applications
+
+Sensor Technology · Nov 26, 2026
+
+](https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html) [
+
+![APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight](https://sentratech.in/image/case-studies/banners/case_studies_apcrda-digital-twin-facility-management.webp)
+
+Digital Twin
+
+#### APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
+
+Digital Twin · Nov 25, 2026
+
+](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html) [
+
+![Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore](https://sentratech.in/image/articles/article_tunnelling-vibration-settlement-monitoring.webp)
+
+Rail Infrastructure
+
+#### Tunnelling Vibration and Settlement Monitoring: Protecting the Buildings Above the Bore
+
+Rail Infrastructure · Nov 20, 2026
+
+](https://sentratech.in/article/tunnelling-vibration-settlement-monitoring.html) [
+
+![Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need](https://sentratech.in/image/blogs/banners/blogs_structural-audit-vs-structural-health-monitoring.webp)
+
+Structural Health
+
+#### Structural Audit vs Structural Health Monitoring: What Building Owners Actually Need
+
+Structural Health · Nov 19, 2026
+
+](https://sentratech.in/blogs/structural-audit-vs-structural-health-monitoring.html) [
+
+![Who Owns Building Health Data? Owners, Contractors and Regulators](https://sentratech.in/image/articles/article_building-health-data-ownership.webp)
+
+Structural Health
+
+#### Who Owns Building Health Data? Owners, Contractors and Regulators
+
+Structural Health · Nov 16, 2026
+
+](https://sentratech.in/article/building-health-data-ownership.html) [
+
+![Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring](https://sentratech.in/image/case-studies/banners/case_studies_amaravati-capital-city-digital-twin.webp)
+
+Smart Cities
+
+#### Amaravati Capital City Digital Twin: A Unified Geospatial Platform for Planning and Monitoring
+
+Smart Cities · Nov 13, 2026
+
+](https://sentratech.in/case-studies/amaravati-capital-city-digital-twin.html) [
+
+![Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables](https://sentratech.in/image/blogs/banners/blogs_scan-to-bim-handheld-lidar-workflow.webp)
+
+Digital Twin
+
+#### Scan-to-BIM with Handheld LiDAR: Workflow, Accuracy and Deliverables
+
+Digital Twin · Nov 12, 2026
+
+](https://sentratech.in/blogs/scan-to-bim-handheld-lidar-workflow.html) [
+
+![Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data](https://sentratech.in/image/blogs/banners/blogs_tiltmeters-high-rise-building-monitoring.webp)
+
+Structural Health
+
+#### Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data
+
+Structural Health · Nov 6, 2026
+
+](https://sentratech.in/blogs/tiltmeters-high-rise-building-monitoring.html) [
+
+![MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know](https://sentratech.in/image/articles/article_morth-bridge-health-monitoring-guidelines.webp)
+
+Bridge Safety
+
+#### MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know
+
+Bridge Safety · Nov 6, 2026
+
+](https://sentratech.in/article/morth-bridge-health-monitoring-guidelines.html) [
+
+![Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist](https://sentratech.in/image/blogs/banners/blogs_building-continuous-monitoring-readiness-checklist.webp)
+
+Structural Health
+
+#### Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist
+
+Structural Health · Oct 27, 2026
+
+](https://sentratech.in/blogs/building-continuous-monitoring-readiness-checklist.html) [
+
+![Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring](https://sentratech.in/image/articles/article_heritage-structure-monitoring-india.webp)
+
+Structural Health
+
+#### Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring
+
+Structural Health · Oct 27, 2026
+
+](https://sentratech.in/article/heritage-structure-monitoring-india.html) [
+
+![Railway Track Monitoring Systems: What to Measure and Why](https://sentratech.in/image/blogs/banners/blogs_railway-track-monitoring-system.webp)
+
+Rail Infrastructure
+
+#### Railway Track Monitoring Systems: What to Measure and Why
+
+Rail Infrastructure · Oct 23, 2026
+
+](https://sentratech.in/blogs/railway-track-monitoring-system.html) [
+
+![Structural Health Monitoring of Bridges: Sensors, Data and How It Works](https://sentratech.in/image/articles/article_structural-health-monitoring-of-bridges.webp)
+
+Bridge Safety
+
+#### Structural Health Monitoring of Bridges: Sensors, Data and How It Works
+
+Bridge Safety · Oct 23, 2026
+
+](https://sentratech.in/article/structural-health-monitoring-of-bridges.html) [
 
 ![Metro Rail Monitoring: Tunnels, Viaducts and Stations in Real Time](https://sentratech.in/image/articles/article_metro-rail-monitoring-tunnels-viaducts-stations.webp)
 

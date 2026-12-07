@@ -14,13 +14,19 @@ Product demos and project walkthroughs from the Sentra team: structural health m
 
 [ Subscribe on YouTube ](https://www.youtube.com/@Sentra-tech/) [ Explore Resources ](https://sentratech.in/resources.html)
 
-No videos or shorts found.
+No videos, podcasts or shorts found.
 
 ## Videos
 
-10
+12
 
 Product demos, project spotlights, and technology explainers from the Clove Technologies & Sentra channel.
+
+## Podcasts
+
+1
+
+In-depth episodes on how monitoring and digital twins keep infrastructure safe.
 
 ## Shorts
 

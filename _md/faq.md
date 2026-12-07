@@ -10,7 +10,7 @@ Support
 
 Sensor specs, solution capabilities, digital twin integration, deployment timelines. If what you need is not here, ask us directly.
 
-All Questions 71
+All Questions 81
 
 Sensor Products 10
 
@@ -28,7 +28,7 @@ Predictive AI 5
 
 By Industry 5
 
-Laser Scanners 6
+Laser Scanners 16
 
 Bridge Inspection 10
 
@@ -618,9 +618,11 @@ Slope stability monitoring is critical for open pit mining operations, where slo
 
 Sentra's mining monitoring solutions are designed for the harsh conditions of open pit operations: dust, vibration, extreme temperatures, and very little communications infrastructure. Rugged IP68-rated sensors and long-range wireless connectivity are what keep them running there.
 
-Laser Scanners & Reality Capture 6 questions
+Laser Scanners & Reality Capture 16 questions
 
 Sentra is the official India reseller for **XGRIDS**, a global leader in handheld SLAM LiDAR scanners and spatial cameras. The range includes:
+
+- **Lixel L3**: Flagship high-accuracy spatial scanner with 5mm relative accuracy, up to 640,000 pts/s, triple 50MP cameras and built-in RTK
 
 - **Lixel K2**: Handheld SLAM LiDAR scanner with onboard RTK, 200,000 pts/s, and native 3D Gaussian Splatting
 
@@ -628,7 +630,7 @@ Sentra is the official India reseller for **XGRIDS**, a global leader in handhel
 
 - **Lixel L2 Pro**: Precision long-range scanner, up to 640,000 pts/s and 300m range for large-scale infrastructure
 
-All three scanners share the same LixelStudio / LixelGo processing pipeline. [Explore the full range →](https://sentratech.in/products/laser-scanners.html)
+All four scanners share the same LixelStudio / LixelGo processing pipeline. [Explore the full range →](https://sentratech.in/products/laser-scanners.html)
 
 SLAM (Simultaneous Localization and Mapping) fuses LiDAR, visual, and inertial data in real time so the scanner continuously calculates its own position while building the 3D map. That removes the static setups, targets, and ground control points a traditional terrestrial laser scanner needs.
 
@@ -645,6 +647,8 @@ A **point cloud** is millions of measured XYZ coordinates, the most accurate rep
 XGRIDS scanners capture a survey-grade point cloud and a native Gaussian Splat model in a single pass, so you get measurement accuracy and an immersive visualization together. [Read our full comparison of Mesh, Point Cloud, and Gaussian Splatting →](https://sentratech.in/blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html)
 
 The right scanner depends on your site and range requirements:
+
+- **Highest-accuracy survey & photoreal digital twins**: [Lixel L3](https://sentratech.in/products/lixel-l3.html) (5mm relative accuracy, up to 120m range, built-in RTK)
 
 - **General survey & AEC**: [Lixel K2](https://sentratech.in/products/lixel-k2.html) (1.2kg, up to 100m range, onboard RTK)
 
@@ -667,6 +671,48 @@ Reality capture is the foundation of every Digital Twin. A typical workflow is:
 [Explore Sentra's Digital Twin solutions →](https://sentratech.in/solutions/digital-twin.html)
 
 All XGRIDS scanners export to open formats: **LAS, LAZ, E57, PLY, and Gaussian Splat**, compatible with Revit, AutoCAD, Unreal Engine, Unity, and Blender. Processing runs through **LixelGo** (mobile, one-click on-device registration) and **LixelStudio** (desktop, full registration, classification, and export). Sentra provides local demos, training, and after-sales support across India as the official reseller. [See full specifications →](https://sentratech.in/products/laser-scanners.html)
+
+The **Lixel L3** is XGRIDS' flagship high-accuracy spatial scanner. It combines a high-precision LiDAR, three 50MP true-color cameras, built-in RTK and a 4.3-inch display in one handheld device. It suits:
+
+- **Surveying and digital twins**: engineering-grade surveys and precise as-built models
+
+- **Scan-to-BIM and AEC**: capture for architecture, engineering and construction workflows
+
+- **Infrastructure and asset management**: repeatable capture of large, complex sites
+
+- **Film and virtual production**: photoreal 3D Gaussian Splat scenes for previs and immersive media
+
+[See the Lixel L3 →](https://sentratech.in/products/lixel-l3.html)
+
+The Lixel L3 has **5mm relative accuracy**, validated by independent third-party testing on post-processed data. Absolute accuracy is about **2cm RMSE**, or about 2.5cm in real time during live capture. Levelness is 0.005° with RTK fusion and 0.02° without RTK.
+
+The difference is point rate. The **16-channel** configuration captures 320,000 points per second and the **32-channel** configuration captures 640,000. Both cover a 0.7m to 120m range with 5mm relative accuracy, so the choice comes down to how much point density the project needs.
+
+One scan produces three deliverables: a **true-color point cloud**, a **textured mesh** and a photorealistic **Lixel CyberColor 3D Gaussian Splat (3DGS)** scene. The proprietary LCC2 format works with Autodesk 3ds Max and Trimble SketchUp, and processing runs through the LixelGo and LixelStudio pipeline.
+
+- **Lixel L3**: choose it for the highest validated accuracy and photoreal output (5mm relative accuracy, up to 120m range, 2.5kg)
+
+- [Lixel L2 Pro](https://sentratech.in/products/lixel-l2-pro.html): choose it for maximum range on long corridor projects (up to 300m, 2cm relative accuracy within 100m, 1.7kg)
+
+- [Lixel K2](https://sentratech.in/products/lixel-k2.html): choose it for general survey and AEC work where a lighter scanner matters (up to 100m range, 1.2kg)
+
+See the side-by-side comparison on our [Laser Scanners](https://sentratech.in/products/laser-scanners.html) page.
+
+Not for most projects. The built-in RTK module provides centimetre-level georeferencing without an external base station, with WGS84 and CGCS2000 coordinate conversion. **Control-point-free map fusion** also aligns multiple scan sessions across a large site without preset ground control points.
+
+Yes. Its SLAM system combines real-time vision-aided localization, loop-closure optimisation and a high-accuracy IMU to keep scans stable on difficult sites:
+
+- **Urban canyons**: stable LiDAR mapping between tall buildings where GNSS signal is weak or blocked
+
+- **Tunnels and long corridors**: loop closure stops featureless, repetitive spaces drifting out of alignment
+
+- **Waterside sites**: clean, complete point clouds around bridges and embankments
+
+The Lixel L3 runs for up to **100 minutes** per charge and weighs **2.5kg** including the battery. It measures 206 × 107 × 329 mm, has an IP54-rated body and operates from -20°C to 50°C. The 1000-nit display lets the operator check coverage live in the field. Coverage is typically around 100m² of high-accuracy data in 10 minutes, varying with site complexity.
+
+AI-based **dynamic object removal** filters out noise and moving people, keeping the final model clean. **Automatic face and license-plate blurring** supports compliant capture on public and semi-public sites.
+
+Sentra is XGRIDS' official authorised reseller for the Lixel L3 in India, providing sales, demos, training and after-sales support. [Contact our team](https://sentratech.in/contact.html?enquiry=1&amp;product=Lixel%20L3) for a quote, a demo or the full technical datasheet.
 
 Bridge Inspection & Monitoring 10 questions
 

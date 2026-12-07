@@ -1,6 +1,6 @@
 # How Much Does Structural Health Monitoring Cost? What Drives the Price
 
-> What decides the cost of a structural health monitoring system: measurement points, static or dynamic monitoring, connectivity, site access, duration and reporting, and how a pilot fixes the budget.
+> What drives structural health monitoring cost: measurement points, static vs dynamic monitoring, connectivity, site access, duration and reporting.
 
 Published: 2026-10-03  
 Source: https://sentratech.in/blogs/structural-health-monitoring-cost-factors.html

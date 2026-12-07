@@ -1,6 +1,6 @@
-# Asset Monitoring & Management Solutions | Sentra
+# Asset Monitoring & Management Solutions in India | Sentra
 
-> Industrial asset monitoring with IoT sensors and live dashboards for manufacturing, utility and mining assets, with predictive maintenance alerts.
+> Asset monitoring and management in India: IoT sensors and live dashboards for manufacturing, utility and mining assets, with predictive maintenance alerts.
 
 Source: https://sentratech.in/solutions/asset-monitoring-and-management-solutions.html
 
@@ -8,23 +8,23 @@ Source: https://sentratech.in/solutions/asset-monitoring-and-management-solution
 
 Manufacturing Water Treatment Energy & Utilities Mining Ports
 
-## Asset Monitoring & Management
+## Asset Monitoring & Management in India
 
-Transform reactive maintenance into predictive intelligence: real-time asset health visibility, predictive failure alerts, and lifecycle dashboards across every site you operate.
+Real-time asset health, predictive failure alerts and lifecycle dashboards across every site you operate in India.
 
 [Connect with Our Expert ](https://sentratech.in/monitoring-assessment.html?asset=industrial&amp;source=asset-monitoring-and-management-solutions) [Explore Solution](#sol-overview)
 
 What We Do
 
-## Real-Time Intelligence Across Every Asset
+## Real-Time Monitoring Across Every Asset
 
 Sentra's IoT-native asset monitoring platform connects your physical assets to a cloud analytics layer that predicts failures, optimises maintenance, and extends equipment life. It is built as a real-time infrastructure monitoring system first: every sensor reading reaches the dashboard as it happens, not on a batch schedule, so a developing fault shows up while there is still time to act on it.
 
-### From Reactive Firefighting to Predictive Control
+### From Reactive Repairs to Planned Maintenance
 
 Most industrial and infrastructure operations still manage equipment reactively by maintaining on fixed schedules or responding to failures after they happen. Both approaches are wasteful: scheduled maintenance replaces components before they are worn, and reactive repair means unplanned downtime at the worst possible time.
 
-Sentra's Asset Monitoring and Management solution deploys IoT sensors, including vibration, temperature, pressure, flow, power, and environmental, on critical assets, transmits data continuously via edge-processing gateways, and presents real-time health status, trend analysis, and predictive maintenance alerts through a multi-asset dashboard accessible from any device. Our platform integrates with your existing CMMS, ERP, and SCADA systems, enriching the data your maintenance team already has with continuous condition intelligence. The result is maintenance that happens at the right time, not too early, not too late: driven by the actual condition of each individual asset.
+Sentra's Asset Monitoring and Management solution deploys IoT sensors, including vibration, temperature, pressure, flow, power, and environmental, on critical assets, transmits data continuously via edge-processing gateways, and presents real-time health status, trend analysis, and predictive maintenance alerts through a multi-asset dashboard accessible from any device. Our platform integrates with your existing CMMS, ERP and SCADA systems, so your maintenance team sees condition data next to the records it already has, and can plan work around the actual condition of each asset.
 
 This is what separates an IoT solution built for infrastructure from a generic industrial-IoT platform retrofitted onto it: the sensor types, mounting hardware, communication protocols and alert thresholds are chosen for bridges, dams, pump houses and industrial plant specifically, not adapted from a consumer or factory-floor product.
 
