@@ -147,11 +147,11 @@ A registered point cloud (E57, LAS or RCP), the BIM model (RVT and IFC), 2D draw
 
 Related service [Digital Engineering & Documentation ](https://sentratech.in/solutions/digital-engineering-and-documentation.html)
 
-- [3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html)
+- [Digital Twin for Predictive Maintenance: How It Works, Benefits, Architecture & Implementation](https://sentratech.in/article/digital-twin-predictive-maintenance-sentra.html)
+
+- [The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own](https://sentratech.in/article/ai-iot-bim-digital-twin-predictive-maintenance.html)
 
 - [The Future of Digital Twins: Mesh, Point Clouds, and Gaussian Splatting Compared](https://sentratech.in/blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html)
-
-- [Handheld SLAM vs. TLS for Highway Bridge Surveys, A Comparison Study](https://sentratech.in/case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html)
 
 [Request a monitoring assessment for your asset](https://sentratech.in/monitoring-assessment.html?source=scan-to-bim-handheld-lidar-workflow)
 

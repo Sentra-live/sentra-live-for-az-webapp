@@ -99,9 +99,9 @@ Related service [Asset Monitoring & Management Solutions ](https://sentratech.in
 
 - [Digital Twin for Predictive Maintenance: How It Works, Benefits, Architecture & Implementation](https://sentratech.in/article/digital-twin-predictive-maintenance-sentra.html)
 
-- [The Future of Digital Twins: Mesh, Point Clouds, and Gaussian Splatting Compared](https://sentratech.in/blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html)
+- [The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own](https://sentratech.in/article/ai-iot-bim-digital-twin-predictive-maintenance.html)
 
-- [3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html)
+- [The Future of Digital Twins: Mesh, Point Clouds, and Gaussian Splatting Compared](https://sentratech.in/blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html)
 
 [Request a monitoring assessment for your asset](https://sentratech.in/monitoring-assessment.html?source=apcrda-digital-twin-facility-management)
 

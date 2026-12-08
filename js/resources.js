@@ -455,6 +455,18 @@
 
         // ---------- Articles ----------
         {
+            id: 'art-ai-iot-bim-digital-twin-predictive-maintenance',
+            title: 'The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own',
+            excerpt: 'How AI, IoT sensors and BIM turn a digital twin into a live model that thinks: replacing routine field visits with predictive maintenance to cut costs, reduce downtime and improve asset performance.',
+            category: 'Digital Twin',
+            color: 'purple',
+            type: 'articles',
+            date: '8 Dec 2026',
+            image: './image/articles/article_ai-iot-bim-digital-twin-predictive-maintenance.webp',
+            link: './article/ai-iot-bim-digital-twin-predictive-maintenance.html',
+            featured: true
+        },
+        {
             id: 'art-how-to-choose-structural-health-monitoring-company-india',
             title: 'How to Choose a Structural Health Monitoring Company in India: 10 Questions to Ask',
             excerpt: 'Ten questions to ask any structural health monitoring provider in India, from experience and sensor calibration to data ownership, alert limits, support and pricing, plus a one-page checklist.',

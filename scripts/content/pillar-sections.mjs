@@ -526,6 +526,7 @@ export const POST_CLUSTERS = [
         pillar: ['Infrastructure Digital Twins', '/solutions/digital-twin.html'], asset: '',
         posts: [
             'article/digital-twin-predictive-maintenance-sentra.html',
+            'article/ai-iot-bim-digital-twin-predictive-maintenance.html',
             'blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html',
             'article/3d-laser-scanning-lidar-infrastructure-digital-twins.html',
             'article/building-resilient-smart-cities-with-data-driven-insights.html',

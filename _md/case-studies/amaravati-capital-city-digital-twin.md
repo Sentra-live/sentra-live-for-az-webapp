@@ -221,11 +221,11 @@ Banner photo: [Permanent Secretariat Tower 5 under construction in Amaravati (Ap
 
 Related service [Infrastructure Digital Twins ](https://sentratech.in/solutions/digital-twin.html)
 
-- [Building Resilient Smart Cities with Data-Driven Insights](https://sentratech.in/article/building-resilient-smart-cities-with-data-driven-insights.html)
-
 - [Digital Twin for Predictive Maintenance: How It Works, Benefits, Architecture & Implementation](https://sentratech.in/article/digital-twin-predictive-maintenance-sentra.html)
 
-- [Digital Asset Management & Digital Twin for Substation - Bathupally TGNPDCL](https://sentratech.in/case-studies/substation-digital-asset-management-predictive-maintenance.html)
+- [The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own](https://sentratech.in/article/ai-iot-bim-digital-twin-predictive-maintenance.html)
+
+- [The Future of Digital Twins: Mesh, Point Clouds, and Gaussian Splatting Compared](https://sentratech.in/blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html)
 
 [Request a monitoring assessment for your asset](https://sentratech.in/monitoring-assessment.html?source=amaravati-capital-city-digital-twin)
 
