@@ -1,4 +1,4 @@
-# G7 Vibrating Wire Data Logger: Wireless Data Acquisition | Sentra
+# G7 Wireless Vibrating Wire Data Logger | Sentra
 
 > G7 Vibrating Wire Data Logger: wirelessly stream data from all leading vibrating wire sensor manufacturers. Up to 15-year battery, IP68, LoRaWAN & 4G LTE.
 

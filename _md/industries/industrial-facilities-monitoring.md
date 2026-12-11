@@ -1,6 +1,6 @@
 # Industrial Vibration & Condition Monitoring | Sentra
 
-> Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with early alerts.
+> Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with predictive alerts.
 
 Source: https://sentratech.in/industries/industrial-facilities-monitoring.html
 

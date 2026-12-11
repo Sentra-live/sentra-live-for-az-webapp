@@ -4,7 +4,7 @@
 
 Source: https://sentratech.in/solutions/bridge-load-testing.html
 
-!
+![Bridge Load Testing in India](https://sentratech.in/image/solutions/landing-pages/railway/railway-bridge-field.webp)
 
 ![Structural engineers carrying out a close bridge inspection](https://sentratech.in/image/solutions/landing-pages/railway/bridge-inspection.webp)
 

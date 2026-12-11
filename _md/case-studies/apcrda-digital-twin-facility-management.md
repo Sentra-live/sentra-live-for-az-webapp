@@ -1,6 +1,6 @@
 # APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight
 
-> How Clove Technologies deployed a BIM and digital twin based facility management system at the APCRDA project: service requests, work orders, assets and oversight.
+> How Clove Technologies deployed a BIM and digital twin facility management system at APCRDA: service requests, work orders, assets and oversight.
 
 Published: 2026-11-25  
 Source: https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html

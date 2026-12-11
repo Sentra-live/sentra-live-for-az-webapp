@@ -1,4 +1,4 @@
-# LixelStudio: Point Cloud Processing Workstation | Sentra × XGRIDS
+# LixelStudio: Point Cloud Processing Workstation | Sentra
 
 > LixelStudio by XGRIDS: one-click processing from raw scan data to production-ready point clouds, with SLAM mapping and BIM/CAD/GIS export, via Sentra.
 

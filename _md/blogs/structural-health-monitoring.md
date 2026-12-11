@@ -1,4 +1,4 @@
-# Structural Health Monitoring
+# Structural Health Monitoring (SHM): Complete Guide
 
 > Structural health monitoring (SHM) uses IoT sensors to catch cracks, fatigue and stress in bridges and buildings early. Types, benefits, cost and India market.
 

@@ -1,4 +1,4 @@
-# Lixel K2: Handheld SLAM LiDAR Scanner with RTK | Sentra × XGRIDS
+# Lixel K2 Handheld SLAM LiDAR Scanner with RTK | Sentra
 
 > Lixel K2 by XGRIDS: lightweight handheld SLAM LiDAR scanner with onboard RTK, 200,000 pts/s, 1cm accuracy and up to 100m range. Available via Sentra.
 

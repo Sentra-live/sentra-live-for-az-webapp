@@ -1,6 +1,6 @@
 # Bridge Health Monitoring System India | Sentra
 
-> Bridge monitoring system for highway and railway bridges in India: strain, tilt, displacement and vibration sensors with real-time alerts and engineering reports.
+> Bridge monitoring system for highway and railway bridges in India: strain, tilt, displacement and vibration sensors with real-time alerts and reports.
 
 Source: https://sentratech.in/industries/bridges-highways-monitoring.html
 
@@ -54,7 +54,7 @@ Related Reading
 
 [
 
-!
+![BridgePulse: AI and Drone Technology for Bridge Health Monitoring](https://sentratech.in/image/case-studies/banners/case_studies_bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.webp)
 
 Case study
 
@@ -64,7 +64,7 @@ How BridgePulse uses drones and AI to find bridge cracks, track defects over tim
 
 Read more ](https://sentratech.in/case-studies/bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.html) [
 
-!
+![Structural Health Monitoring of Highway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_structural-health-monitoring-of-highway-bridges.webp)
 
 Case study
 
@@ -74,7 +74,7 @@ What a year of continuous SHM data showed about a 30-year-old highway bridge, an
 
 Read more ](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html) [
 
-!
+![10 Early Warning Signs Continuous Bridge Monitoring Can Catch](https://sentratech.in/image/blogs/banners/blogs_10-early-warning-signs-bridge-continuous-monitoring.webp)
 
 Article
 

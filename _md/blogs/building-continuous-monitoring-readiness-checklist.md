@@ -1,6 +1,6 @@
 # Is Your Building Ready for Continuous Monitoring? A Pre-Installation Checklist
 
-> A pre-installation checklist for building structural health monitoring in India: purpose, drawings, condition survey, sensor locations, access, signal, alert thresholds and baseline.
+> Pre-installation checklist for building structural health monitoring in India: drawings, condition survey, sensor locations, access, alerts and baseline.
 
 Published: 2026-10-27  
 Source: https://sentratech.in/blogs/building-continuous-monitoring-readiness-checklist.html

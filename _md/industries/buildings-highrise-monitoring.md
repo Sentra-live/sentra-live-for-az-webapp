@@ -1,4 +1,4 @@
-# Building & High-Rise Structural Monitoring: IoT Sensors | Sentra
+# Building & High-Rise Structural Monitoring | Sentra
 
 > Settlement monitoring, tilt tracking and seismic response systems for residential, commercial and heritage buildings using Sentra's IoT sensor networks.
 

@@ -5,7 +5,7 @@
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/shm-sensors.html
 
-!
+![Structural Monitoring Sensors](https://sentratech.in/image/solutions/showcase/shm/Vibration%20Sensor%20Deployment.webp)
 
 ![Close technical installation of strain, vibration and tilt sensors on a steel railway bridge](https://sentratech.in/image/technology/shm-sensors.webp)
 

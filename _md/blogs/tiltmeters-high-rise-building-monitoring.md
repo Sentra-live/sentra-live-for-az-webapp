@@ -1,6 +1,6 @@
 # Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data
 
-> Wireless tiltmeters on skyscrapers, twin towers, sky parks and high-rise buildings: where to place them, tilt alarm limits from 1:1000 to 1:500, and how to read the data.
+> Wireless tiltmeters for high-rise buildings and towers: where to place them, tilt alarm limits from 1:1000 to 1:500, and how to read the data.
 
 Published: 2026-11-06  
 Source: https://sentratech.in/blogs/tiltmeters-high-rise-building-monitoring.html

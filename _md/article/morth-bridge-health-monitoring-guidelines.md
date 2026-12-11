@@ -1,6 +1,6 @@
 # MoRTH's Bridge Health Monitoring Rules: What National Highway Bridge Owners and Contractors Need to Know
 
-> MoRTH's bridge health monitoring rules explained: which national highway bridges need sensors, the May 2026 Model RFP, sensor specs, data rules and bidder eligibility.
+> MoRTH's bridge health monitoring rules explained: which highway bridges need sensors, the May 2026 Model RFP, sensor specs, data rules and bidder eligibility.
 
 Published: 2026-11-06  
 Source: https://sentratech.in/article/morth-bridge-health-monitoring-guidelines.html

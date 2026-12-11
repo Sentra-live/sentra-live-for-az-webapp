@@ -1,4 +1,4 @@
-# Analog Data Logger: 4-Channel Wireless Data Acquisition | Sentra
+# 4-Channel Wireless Analog Data Logger | Sentra
 
 > 4-channel wireless analog data logger for voltage, current, Wheatstone bridge and thermistor sensors. Up to 10-year battery, IP68, 15 km LoRa range.
 

@@ -5,7 +5,7 @@
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/shm-architecture.html
 
-!
+![SHM System Architecture](https://sentratech.in/image/solutions/showcase/shm/Railway%20Bridge%20Monitoring%20System.webp)
 
 ![Railway bridge sensors, edge logger and wireless gateway connected to an engineering data platform](https://sentratech.in/image/technology/shm-architecture.webp)
 

@@ -1,6 +1,6 @@
 # Preserving India's Heritage: Why Historic Structures Need Continuous Monitoring
 
-> Why India's historic structures need continuous monitoring: crack, tilt, vibration and moisture monitoring that is non-invasive, reversible and read across the seasons.
+> Why India's historic structures need continuous monitoring: non-invasive, reversible crack, tilt, vibration and moisture monitoring read across the seasons.
 
 Published: 2026-10-27  
 Source: https://sentratech.in/article/heritage-structure-monitoring-india.html

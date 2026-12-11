@@ -1,6 +1,6 @@
 # Geotechnical Monitoring Services India | Sentra
 
-> Geotechnical monitoring in India: inclinometers, piezometers, settlement and vibration sensors with Amber/Red alerts for excavations, tunnels and slopes.
+> Geotechnical monitoring in India: inclinometers, piezometers, settlement and vibration sensors with Amber/Red alerts for excavations, tunnels and dams.
 
 Source: https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html
 
@@ -232,7 +232,7 @@ Company News
 
 ](https://sentratech.in/article/worldsensing-official-reseller-india.html) [
 
-!
+![Slope Stability Monitoring in Mining: Sensors & Early Warning for Open-Pit Mines](https://sentratech.in/image/blogs/banners/blogs_slope-stability-monitoring-mining.webp)
 
 Blog
 
@@ -242,7 +242,7 @@ Mining
 
 ](https://sentratech.in/blogs/slope-stability-monitoring-mining.html) [
 
-!
+![GNSS Displacement Monitoring: How Satellite Sensors Detect Ground & Structural Movement](https://sentratech.in/image/blogs/banners/blogs_gnss-displacement-monitoring.webp)
 
 Blog
 
@@ -252,7 +252,7 @@ Geotechnical
 
 ](https://sentratech.in/blogs/gnss-displacement-monitoring-satellite-sensors.html) [
 
-!
+![What Is an Inclinometer? Digital Tiltmeters Explained](https://sentratech.in/image/blogs/banners/blogs_what-is-an-inclinometer-digital-tiltmeter-guide.webp)
 
 Blog
 
@@ -262,7 +262,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-an-inclinometer-digital-tiltmeter-guide.html) [
 
-!
+![Dam Safety Monitoring: How LiDAR, Drones, Sensors & Digital Twins Are Transforming Dam Inspection](https://sentratech.in/image/blogs/banners/blogs_dam-safety-monitoring-lidar-drones-digital-twins.webp)
 
 Blog
 
@@ -272,7 +272,7 @@ Dams
 
 ](https://sentratech.in/blogs/dam-safety-monitoring-lidar-drones-digital-twins.html) [
 
-!
+![Bridge Scour: How IoT Sensors and Digital Twins Catch What Inspections Miss](https://sentratech.in/image/blogs/banners/blogs_bridge-scour-iot-sensors-digital-twins.webp)
 
 Blog
 
@@ -282,7 +282,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/bridge-scour-monitoring-iot-digital-twins.html) [
 
-!
+![Flood Monitoring & Early Warning System](https://sentratech.in/image/articles/articles_floodmonitoringandearlywarningsystem.webp)
 
 Article
 
@@ -292,7 +292,7 @@ Flood Early Warning
 
 ](https://sentratech.in/article/flood-monitoring-early-warning-system.html) [
 
-!
+![Monitoring Construction-Induced Vibrations in Urban Environments](https://sentratech.in/image/blogs/banners/blogs_monitoring-construction-induced-vibrations.webp)
 
 Blog
 
@@ -302,7 +302,7 @@ Structural Monitoring
 
 ](https://sentratech.in/blogs/monitoring-construction-induced-vibrations.html) [
 
-!
+![Port & Marine Infrastructure Monitoring: Protecting Jetties, Quays & Offshore Structures](https://sentratech.in/image/articles/article_port-marine-infrastructure-monitoring.webp)
 
 Article
 
@@ -312,7 +312,7 @@ Ports
 
 ](https://sentratech.in/article/port-marine-infrastructure-monitoring.html) [
 
-!
+![What Is a Data Logger? Types, How They Work & How to Choose One](https://sentratech.in/image/blogs/banners/blogs_what-is-a-data-logger-types-guide.webp)
 
 Blog
 
@@ -322,7 +322,7 @@ IoT Sensors
 
 ](https://sentratech.in/blogs/what-is-a-data-logger-types-guide.html) [
 
-!
+![Celebrating One Year of Partnership: Clove Technologies & Worldsensing](https://sentratech.in/image/articles/worldsensing-official-reseller-india.png)
 
 Article
 
@@ -544,7 +544,7 @@ Wherever construction, mining, or infrastructure development interacts with grou
 
 [
 
-!
+![Construction & Real Estate](https://sentratech.in/image/industries/hero/buildings-skyscrapers.webp)
 
 ### Construction & Real Estate
 
@@ -554,7 +554,7 @@ Explore
 
 ](https://sentratech.in/industries/buildings-highrise-monitoring.html) [
 
-!
+![Metro & Tunnel Projects](https://sentratech.in/image/industries/hero/construction-tunnelling.webp)
 
 ### Metro & Tunnel Projects
 
@@ -564,7 +564,7 @@ Explore
 
 ](https://sentratech.in/industries/construction-tunnelling-monitoring.html) [
 
-!
+![Mining](https://sentratech.in/image/industries/hero/mining-excavators.webp)
 
 ### Mining
 
@@ -574,7 +574,7 @@ Explore
 
 ](https://sentratech.in/industries/mining-geotechnical-monitoring.html) [
 
-!
+![Coastal Development](https://sentratech.in/image/industries/hero/port-containers.webp)
 
 ### Coastal Development
 
@@ -584,7 +584,7 @@ Explore
 
 ](https://sentratech.in/industries/ports-marine-monitoring.html)
 
-!
+![Slope Management](https://sentratech.in/image/solutions/showcase/geotechnical/Slope%20Stability%20Radar.webp)
 
 ### Slope Management
 

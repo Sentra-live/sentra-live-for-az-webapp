@@ -5,7 +5,7 @@
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/ai-in-shm.html
 
-!
+![AI in Structural Health Monitoring](https://sentratech.in/image/solutions/Homepage/Bridge%20Inspection%20%26%20Condition%20Assessment.webp)
 
 ![AI-assisted condition inspection highlighting structural anomalies on a steel railway bridge](https://sentratech.in/image/technology/shm-ai-inspection.webp)
 

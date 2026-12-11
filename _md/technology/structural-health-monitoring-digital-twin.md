@@ -5,7 +5,7 @@
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/structural-health-monitoring-digital-twin.html
 
-!
+![Structural Health Monitoring Digital Twin](https://sentratech.in/image/case-studies/substation-digital-asset-management-predictive-maintenance/3d-model-view.webp)
 
 ![Layered digital twin visualization of a steel railway bridge with live sensor points](https://sentratech.in/image/technology/shm-digital-twin.webp)
 

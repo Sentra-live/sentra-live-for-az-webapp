@@ -1,4 +1,4 @@
-# Wireless Tiltmeter: 3-Axis Event Detection & Monitoring | Sentra
+# Wireless 3-Axis Tiltmeter with Event Detection | Sentra
 
 > Wireless 3-axis tiltmeter with event detection, edge processing, and up to 10-year battery life. IP68 rated for railway, mining, and geotechnical monitoring.
 

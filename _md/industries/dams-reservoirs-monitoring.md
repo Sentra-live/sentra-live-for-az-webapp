@@ -1,4 +1,4 @@
-# Dam & Reservoir Monitoring: IoT Sensors & GNSS Tracking | Sentra
+# Dam & Reservoir Monitoring: IoT Sensors & GNSS | Sentra
 
 > GNSS-based displacement, pore pressure and seepage monitoring for earthfill, concrete and masonry dams using Sentra's wireless IoT sensor networks.
 

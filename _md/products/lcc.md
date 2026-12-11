@@ -1,4 +1,4 @@
-# LCC: 3D Gaussian Splatting Content Platform | Sentra × XGRIDS
+# LCC: 3D Gaussian Splatting Content Platform | Sentra
 
 > LCC by XGRIDS: capture, create and share 3D Gaussian Splatting models with Studio, Cloud, Model & Scene Editor, available in India via Sentra.
 

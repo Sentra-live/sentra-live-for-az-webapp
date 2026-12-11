@@ -1,4 +1,4 @@
-# Vibrating Wire RCR: Embedded Data Logger for Concrete | Sentra
+# Vibrating Wire RCR Embedded Concrete Data Logger | Sentra
 
 > Vibrating Wire RCR: ultra-robust wireless data logger embedded in precast concrete. Up to 25-year battery, IP68, internal antenna for underground monitoring.
 

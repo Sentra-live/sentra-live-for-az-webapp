@@ -1,6 +1,6 @@
 # Who Owns Building Health Data? Owners, Contractors and Regulators
 
-> Who owns structural monitoring data in India? How copyright, the DPDP Act and RERA apply, who has a claim, and what owners and contractors should put in the contract.
+> Who owns structural monitoring data in India? How copyright, the DPDP Act and RERA apply, and what owners and contractors should put in the contract.
 
 Published: 2026-11-16  
 Source: https://sentratech.in/article/building-health-data-ownership.html
@@ -127,11 +127,11 @@ Only to the extent the contract allows. Many contracts give the vendor a licence
 
 Related service [Buildings & High-Rise Monitoring ](https://sentratech.in/industries/buildings-highrise-monitoring.html)
 
+- [Structural Health Monitoring](https://sentratech.in/blogs/structural-health-monitoring.html)
+
 - [How Much Does Structural Health Monitoring Cost? What Drives the Price](https://sentratech.in/blogs/structural-health-monitoring-cost-factors.html)
 
 - [Continuous Building Monitoring with IoT Sensors: What Actually Gets Measured](https://sentratech.in/blogs/continuous-building-shm-iot-sensors.html)
-
-- [Tiltmeters for Skyscrapers, Twin Towers, Sky Parks and High-Rise Buildings: Placement, Alarm Limits and Reading the Data](https://sentratech.in/blogs/tiltmeters-high-rise-building-monitoring.html)
 
 [Request a monitoring assessment for your asset](https://sentratech.in/monitoring-assessment.html?asset=building&amp;source=building-health-data-ownership)
 

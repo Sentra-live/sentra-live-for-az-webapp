@@ -202,7 +202,7 @@ Company News
 
 ](https://sentratech.in/article/xgrids-authorized-reseller-india.html) [
 
-!
+![3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/image/articles/article_3d-laser-scanning-lidar-infrastructure-digital-twins.webp)
 
 Article
 
@@ -212,7 +212,7 @@ Digital Twin
 
 ](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html) [
 
-!
+![Handheld SLAM vs. TLS for Highway Bridge Surveys, A Comparison Study](https://sentratech.in/image/case-studies/banners/case_studies_handheld-slam-vs-tls-highway-bridge-surveys.webp)
 
 Case Study
 
@@ -222,7 +222,7 @@ Comparison Study
 
 ](https://sentratech.in/case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html) [
 
-!
+![The Future of Digital Twins: Mesh, Point Clouds, and Gaussian Splatting Compared](https://sentratech.in/image/blogs/banners/blogs_future-digital-twins-mesh-point-cloud-gaussian-splatting.webp)
 
 Blog
 
@@ -232,7 +232,7 @@ Digital Twin
 
 ](https://sentratech.in/blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html) [
 
-!
+![Railway Bridge Digital Twin Using Drone and LiDAR Inspection](https://sentratech.in/image/case-studies/banners/case_studies_railway-bridge-digital-twin-drone-lidar-inspection.webp)
 
 Case Study
 
@@ -242,7 +242,7 @@ Railways
 
 ](https://sentratech.in/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html) [
 
-!
+![Dam Safety Monitoring: How LiDAR, Drones, Sensors & Digital Twins Are Transforming Dam Inspection](https://sentratech.in/image/blogs/banners/blogs_dam-safety-monitoring-lidar-drones-digital-twins.webp)
 
 Blog
 
@@ -252,7 +252,7 @@ Dams
 
 ](https://sentratech.in/blogs/dam-safety-monitoring-lidar-drones-digital-twins.html) [
 
-!
+![Digital Twin for Predictive Maintenance: How It Works, Benefits, Architecture & Implementation](https://sentratech.in/image/articles/article_digital-twin-predictive-maintenance-sentra.webp)
 
 Article
 
@@ -262,7 +262,7 @@ Digital Twin
 
 ](https://sentratech.in/article/digital-twin-predictive-maintenance-sentra.html) [
 
-!
+![10 Construction Technologies Redefining the Industry](https://sentratech.in/image/articles/articles_10constructiontechnologiesredefiningtheindustry.webp)
 
 Article
 
@@ -272,7 +272,7 @@ Construction Tech
 
 ](https://sentratech.in/article/10-construction-technologies-redefining-the-industry.html) [
 
-!
+![Clove Technologies Becomes Authorized XGRIDS Reseller in India](https://sentratech.in/image/articles/xgrids-authorized-reseller-india.webp)
 
 Article
 
@@ -452,7 +452,7 @@ Sentra's digital engineering capability serves the full range of clients who own
 
 [
 
-!
+![Infrastructure Owners](https://sentratech.in/image/industries/hero/bridge-structure.webp)
 
 ### Infrastructure Owners
 
@@ -462,7 +462,7 @@ Explore
 
 ](https://sentratech.in/industries/bridges-highways-monitoring.html) [
 
-!
+![EPC Contractors](https://sentratech.in/image/industries/hero/construction-tunnelling.webp)
 
 ### EPC Contractors
 
@@ -472,13 +472,13 @@ Explore
 
 ](https://sentratech.in/industries/construction-tunnelling-monitoring.html)
 
-!
+![Municipal Corporations](https://sentratech.in/image/industries/hero/dam-water.webp)
 
 ### Municipal Corporations
 
 City authorities digitising existing infrastructure and planning future development
 
-!
+![Smart City Projects](https://sentratech.in/image/solutions/showcase/digital%20twin/City-scale%20Digital%20Twin%20for%20smart%20infrastructure%20management.webp)
 
 ### Smart City Projects
 
@@ -486,7 +486,7 @@ Digital infrastructure programmes requiring integrated BIM, GIS, and sensor data
 
 [
 
-!
+![Real Estate Developers](https://sentratech.in/image/industries/hero/buildings-skyscrapers.webp)
 
 ### Real Estate Developers
 

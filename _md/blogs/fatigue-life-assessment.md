@@ -1,6 +1,6 @@
-# Fatigue Life Assessment
+# Fatigue Life Assessment of Bridges with IoT Monitoring
 
-> Discover the importance of fatigue life assessment in structural engineering and how it can help ensure the safety and longevity of infrastructure.
+> How fatigue life assessment works for bridges and steel structures, how IoT strain and vibration sensors track fatigue damage, and a steel arch bridge example.
 
 Published: 2025-09-10  
 Source: https://sentratech.in/blogs/fatigue-life-assessment.html

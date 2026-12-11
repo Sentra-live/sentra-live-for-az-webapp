@@ -5,7 +5,7 @@
 Published: 2026-09-30  
 Source: https://sentratech.in/technology/index.html
 
-!
+![How Sentra Works](https://sentratech.in/image/solutions/Homepage/Structural%20Health%20Monitoring.webp)
 
 ![Railway bridge with structural health monitoring sensors and connected engineering intelligence](https://sentratech.in/image/technology/shm-overview.webp)
 
@@ -25,7 +25,7 @@ Start with the system as a whole, or go straight to the part you need to evaluat
 
 [
 
-!
+![SHM System Architecture](https://sentratech.in/image/technology/shm-architecture.webp)
 
 ### SHM System Architecture
 
@@ -33,7 +33,7 @@ Sixteen layers from sensor to decision: what happens at each, who implements it,
 
 Explore the stack ](https://sentratech.in/technology/shm-architecture.html) [
 
-!
+![Sensors & Data Acquisition](https://sentratech.in/image/technology/shm-sensors.webp)
 
 ### Sensors & Data Acquisition
 
@@ -41,7 +41,7 @@ Strain, vibration, tilt, convergence and GNSS: principle, installation, data out
 
 Open the sensor explorer ](https://sentratech.in/technology/shm-sensors.html) [
 
-!
+![Structural Health Monitoring Digital Twin](https://sentratech.in/image/technology/shm-digital-twin.webp)
 
 ### Structural Health Monitoring Digital Twin
 
@@ -49,7 +49,7 @@ Open the sensor explorer ](https://sentratech.in/technology/shm-sensors.html) [
 
 See the twin ](https://sentratech.in/technology/structural-health-monitoring-digital-twin.html) [
 
-!
+![AI in Structural Health Monitoring](https://sentratech.in/image/technology/shm-ai-inspection.webp)
 
 ### AI in Structural Health Monitoring
 

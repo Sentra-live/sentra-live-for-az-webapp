@@ -1,4 +1,4 @@
-# Wired Sensors: Precision Monitoring for Structural Health | Sentra
+# Wired Sensors for Structural Health Monitoring | Sentra
 
 > High-precision accelerometers and strain gauges engineered for accurate, reliable structural health monitoring in challenging infrastructure environments.
 

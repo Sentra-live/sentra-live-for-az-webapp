@@ -1,6 +1,6 @@
-# Advanced IoT Solutions
+# Advanced IoT Solutions for Infrastructure Monitoring
 
-> Comprehensive IoT Implementation with Smart Sensors & Real-Time Data Analytics. Learn how IoT, GIS, and Digital Twins are transforming infrastructure.
+> How IoT sensors, GIS and GeoBIM, digital twins and cloud platforms combine into one stack for real-time monitoring of bridges, railways and infrastructure.
 
 Published: 2025-10-20  
 Source: https://sentratech.in/blogs/advanced-iot-solutions.html

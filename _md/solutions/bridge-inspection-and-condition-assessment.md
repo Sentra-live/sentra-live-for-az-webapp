@@ -224,7 +224,7 @@ AI & Monitoring
 
 ](https://sentratech.in/article/ai-infrastructure-monitoring.html) [
 
-!
+![BridgePulse: AI & Drone Technology for Bridge Health Monitoring](https://sentratech.in/image/case-studies/banners/case_studies_bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.webp)
 
 Case Study
 
@@ -234,7 +234,7 @@ Bridge Safety
 
 ](https://sentratech.in/case-studies/bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.html) [
 
-!
+![Top 5 Hidden Structural Damages Manual Bridge Inspection Misses](https://sentratech.in/image/blogs/banners/blogs_top-5-hidden-structural-damages-bridge-inspection.webp)
 
 Blog
 
@@ -244,7 +244,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/top-5-hidden-structural-damages-bridge-inspection.html) [
 
-!
+![Handheld SLAM vs. TLS for Highway Bridge Surveys, A Comparison Study](https://sentratech.in/image/case-studies/banners/case_studies_handheld-slam-vs-tls-highway-bridge-surveys.webp)
 
 Case Study
 
@@ -254,7 +254,7 @@ Comparison Study
 
 ](https://sentratech.in/case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html) [
 
-!
+![10 Early Warning Signs Your Bridge Needs Continuous Monitoring](https://sentratech.in/image/blogs/banners/blogs_10-early-warning-signs-bridge-continuous-monitoring.webp)
 
 Blog
 
@@ -264,7 +264,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/10-early-warning-signs-bridge-continuous-monitoring.html) [
 
-!
+![Railway Bridge Digital Twin Using Drone and LiDAR Inspection](https://sentratech.in/image/case-studies/banners/case_studies_railway-bridge-digital-twin-drone-lidar-inspection.webp)
 
 Case Study
 
@@ -274,7 +274,7 @@ Railways
 
 ](https://sentratech.in/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html) [
 
-!
+![Bridge Scour: How IoT Sensors and Digital Twins Catch What Inspections Miss](https://sentratech.in/image/blogs/banners/blogs_bridge-scour-iot-sensors-digital-twins.webp)
 
 Blog
 
@@ -284,7 +284,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/bridge-scour-monitoring-iot-digital-twins.html) [
 
-!
+![3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/image/articles/article_3d-laser-scanning-lidar-infrastructure-digital-twins.webp)
 
 Article
 
@@ -294,7 +294,7 @@ Digital Twin
 
 ](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html) [
 
-!
+![Structural Health Monitoring of Highway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_structural-health-monitoring-of-highway-bridges.webp)
 
 Case Study
 
@@ -304,7 +304,7 @@ Infrastructure
 
 ](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html) [
 
-!
+![What Is Ground Penetrating Radar (GPR)? A Technical Guide for Roads and Tunnels](https://sentratech.in/image/blogs/banners/blogs_what-is-ground-penetrating-radar.webp)
 
 Blog
 
@@ -314,7 +314,7 @@ Advanced NDT
 
 ](https://sentratech.in/blogs/what-is-ground-penetrating-radar-gpr-infrastructure-monitoring.html) [
 
-!
+![AI Is Coming for Infrastructure Monitoring](https://sentratech.in/image/articles/articles_ai_for_bridge_monitoring.webp)
 
 Article
 
@@ -490,7 +490,7 @@ Sentra's bridge inspection capability serves the full range of infrastructure ow
 
 [
 
-!
+![Railway Authorities](https://sentratech.in/image/industries/hero/railway-infrastructure.webp)
 
 ### Railway Authorities
 
@@ -500,7 +500,7 @@ Explore
 
 ](https://sentratech.in/industries/railway-infrastructure-monitoring.html) [
 
-!
+![Highway Agencies](https://sentratech.in/image/industries/hero/bridge-structure.webp)
 
 ### Highway Agencies
 
@@ -510,7 +510,7 @@ Explore
 
 ](https://sentratech.in/industries/bridges-highways-monitoring.html)
 
-!
+![Municipal Corporations](https://sentratech.in/image/industries/hero/buildings-skyscrapers.webp)
 
 ### Municipal Corporations
 
@@ -518,7 +518,7 @@ City bridge portfolios, urban flyovers, and pedestrian bridges
 
 [
 
-!
+![Port Authorities](https://sentratech.in/image/industries/hero/port-containers.webp)
 
 ### Port Authorities
 
@@ -528,7 +528,7 @@ Explore
 
 ](https://sentratech.in/industries/ports-marine-monitoring.html)
 
-!
+![Defence Infrastructure](https://sentratech.in/image/solutions/showcase/bridge%20inspection/Underwater%20Bridge%20Foundation.webp)
 
 ### Defence Infrastructure
 

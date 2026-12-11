@@ -1,6 +1,6 @@
 # Railway Track Monitoring Systems: What to Measure and Why
 
-> What a railway track monitoring system in India should measure: track geometry, rail temperature and stress, formation settlement, dynamic response, transition zones and slopes.
+> What a railway track monitoring system in India should measure: track geometry, rail stress, settlement, dynamic response, transition zones and slopes.
 
 Published: 2026-10-23  
 Source: https://sentratech.in/blogs/railway-track-monitoring-system.html

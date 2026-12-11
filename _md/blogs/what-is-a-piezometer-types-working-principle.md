@@ -1,6 +1,6 @@
 # What Is a Piezometer? Types, Working Principle & Applications
 
-> What a piezometer is, how standpipe, vibrating wire, pneumatic and other types work, how they are installed, and where they are used in dams, slopes and excavations.
+> What a piezometer is, how standpipe, vibrating wire and pneumatic types work, how they are installed, and where they are used in dams, slopes and excavations.
 
 Published: 2026-11-26  
 Source: https://sentratech.in/blogs/what-is-a-piezometer-types-working-principle.html

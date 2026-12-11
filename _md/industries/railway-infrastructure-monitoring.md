@@ -1,6 +1,6 @@
 # Railway Infrastructure Monitoring in India | Sentra
 
-> Railway infrastructure monitoring in India: vibration, tilt, strain and settlement sensors for tracks, bridges and viaducts, with early warning under live traffic.
+> Railway infrastructure monitoring in India: vibration, tilt, strain and settlement sensors for tracks, bridges and viaducts, with early warning under traffic.
 
 Source: https://sentratech.in/industries/railway-infrastructure-monitoring.html
 

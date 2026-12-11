@@ -1,6 +1,6 @@
 # Infrastructure Digital Twin Services in India | Sentra
 
-> Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data bound to each component, for bridges, railways and substations.
+> Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data on each component, for bridges, railways and substations.
 
 Source: https://sentratech.in/solutions/digital-twin.html
 
@@ -202,7 +202,7 @@ Smart Cities
 
 ](https://sentratech.in/article/building-resilient-smart-cities-with-data-driven-insights.html) [
 
-!
+![Digital Twin for Predictive Maintenance: How It Works, Benefits, Architecture & Implementation](https://sentratech.in/image/articles/article_digital-twin-predictive-maintenance-sentra.webp)
 
 Article
 
@@ -212,7 +212,7 @@ Digital Twin
 
 ](https://sentratech.in/article/digital-twin-predictive-maintenance-sentra.html) [
 
-!
+![Railway Bridge Digital Twin Using Drone and LiDAR Inspection](https://sentratech.in/image/case-studies/banners/case_studies_railway-bridge-digital-twin-drone-lidar-inspection.webp)
 
 Case Study
 
@@ -222,7 +222,7 @@ Railways
 
 ](https://sentratech.in/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html) [
 
-!
+![3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/image/articles/article_3d-laser-scanning-lidar-infrastructure-digital-twins.webp)
 
 Article
 
@@ -232,7 +232,7 @@ Digital Twin
 
 ](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html) [
 
-!
+![The Future of Digital Twins: Mesh, Point Clouds, and Gaussian Splatting Compared](https://sentratech.in/image/blogs/banners/blogs_future-digital-twins-mesh-point-cloud-gaussian-splatting.webp)
 
 Blog
 
@@ -242,7 +242,7 @@ Digital Twin
 
 ](https://sentratech.in/blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html) [
 
-!
+![Bridge Scour: How IoT Sensors and Digital Twins Catch What Inspections Miss](https://sentratech.in/image/blogs/banners/blogs_bridge-scour-iot-sensors-digital-twins.webp)
 
 Blog
 
@@ -252,7 +252,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/bridge-scour-monitoring-iot-digital-twins.html) [
 
-!
+![Handheld SLAM vs. TLS for Highway Bridge Surveys, A Comparison Study](https://sentratech.in/image/case-studies/banners/case_studies_handheld-slam-vs-tls-highway-bridge-surveys.webp)
 
 Case Study
 
@@ -262,7 +262,7 @@ Comparison Study
 
 ](https://sentratech.in/case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html) [
 
-!
+![Dam Safety Monitoring: How LiDAR, Drones, Sensors & Digital Twins Are Transforming Dam Inspection](https://sentratech.in/image/blogs/banners/blogs_dam-safety-monitoring-lidar-drones-digital-twins.webp)
 
 Blog
 
@@ -272,7 +272,7 @@ Dams
 
 ](https://sentratech.in/blogs/dam-safety-monitoring-lidar-drones-digital-twins.html) [
 
-!
+![Port & Marine Infrastructure Monitoring: Protecting Jetties, Quays & Offshore Structures](https://sentratech.in/image/articles/article_port-marine-infrastructure-monitoring.webp)
 
 Article
 
@@ -282,7 +282,7 @@ Ports
 
 ](https://sentratech.in/article/port-marine-infrastructure-monitoring.html) [
 
-!
+![Building Resilient Smart Cities with Data-Driven Insights](https://sentratech.in/image/articles/article_Building%20Resilient%20Smart%20Cities%20with%20Data-Driven%20Insights.webp)
 
 Article
 
@@ -446,7 +446,7 @@ Sentra's Digital Twin solutions serve the full range of sectors where real-time 
 
 [
 
-!
+![AEC](https://sentratech.in/image/industries/hero/construction-tunnelling.webp)
 
 ### AEC
 
@@ -456,7 +456,7 @@ Explore
 
 ](https://sentratech.in/industries/construction-tunnelling-monitoring.html) [
 
-!
+![Infrastructure](https://sentratech.in/image/industries/hero/bridge-structure.webp)
 
 ### Infrastructure
 
@@ -466,7 +466,7 @@ Explore
 
 ](https://sentratech.in/industries/bridges-highways-monitoring.html) [
 
-!
+![Facilities Management](https://sentratech.in/image/industries/hero/buildings-skyscrapers.webp)
 
 ### Facilities Management
 
@@ -476,7 +476,7 @@ Explore
 
 ](https://sentratech.in/industries/buildings-highrise-monitoring.html)
 
-!
+![Smart Cities](https://sentratech.in/image/solutions/showcase/digital%20twin/City-scale%20Digital%20Twin%20for%20smart%20infrastructure%20management.webp)
 
 ### Smart Cities
 
@@ -484,7 +484,7 @@ Municipal corporations and urban development authorities
 
 [
 
-!
+![Industrial](https://sentratech.in/image/industries/hero/factory-industrial.webp)
 
 ### Industrial
 
@@ -494,7 +494,7 @@ Explore
 
 ](https://sentratech.in/industries/industrial-facilities-monitoring.html) [
 
-!
+![Transportation](https://sentratech.in/image/industries/hero/railway-infrastructure.webp)
 
 ### Transportation
 

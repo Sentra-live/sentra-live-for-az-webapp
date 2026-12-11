@@ -218,7 +218,7 @@ AI & Monitoring
 
 ](https://sentratech.in/article/ai-infrastructure-monitoring.html) [
 
-!
+![Railway Bridge Fatigue Life Assessment and Load Testing](https://sentratech.in/image/case-studies/banners/case_studies_railway-bridge-fatigue-life-assessment-load-testing.webp)
 
 Case Study
 
@@ -228,7 +228,7 @@ Railways
 
 ](https://sentratech.in/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html) [
 
-!
+![10 Construction Technologies Redefining the Industry](https://sentratech.in/image/articles/articles_10constructiontechnologiesredefiningtheindustry.webp)
 
 Article
 
@@ -238,7 +238,7 @@ Construction Tech
 
 ](https://sentratech.in/article/10-construction-technologies-redefining-the-industry.html) [
 
-!
+![Structural Health Monitoring of Highway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_structural-health-monitoring-of-highway-bridges.webp)
 
 Case Study
 
@@ -248,7 +248,7 @@ Infrastructure
 
 ](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html) [
 
-!
+![Fatigue Life Assessment](https://sentratech.in/image/blogs/banners/blogs_fatigue-life-assessment.webp)
 
 Blog
 
@@ -258,7 +258,7 @@ Fatigue Analysis
 
 ](https://sentratech.in/blogs/fatigue-life-assessment.html) [
 
-!
+![Track to the Future: How Remote Monitoring Helps Safeguard Rail and Civil Infrastructure](https://sentratech.in/image/articles/article_track-to-the-future-remote-monitoring-rail-infrastructure.webp)
 
 Article
 
@@ -268,7 +268,7 @@ Rail Infrastructure
 
 ](https://sentratech.in/article/track-to-the-future-remote-monitoring-rail-infrastructure.html) [
 
-!
+![IoT Bridge Monitoring & Sensor Installation on Railway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.webp)
 
 Case Study
 
@@ -278,7 +278,7 @@ Railways
 
 ](https://sentratech.in/case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html) [
 
-!
+![Building Resilient Smart Cities with Data-Driven Insights](https://sentratech.in/image/articles/article_Building%20Resilient%20Smart%20Cities%20with%20Data-Driven%20Insights.webp)
 
 Article
 
@@ -288,7 +288,7 @@ Smart Cities
 
 ](https://sentratech.in/article/building-resilient-smart-cities-with-data-driven-insights.html) [
 
-!
+![Real-Time Monitoring Solutions](https://sentratech.in/image/blogs/banners/blogs_real-time-monitoring-solutions-transforming-infrastructure-safety-performance.webp)
 
 Blog
 
@@ -298,7 +298,7 @@ Monitoring
 
 ](https://sentratech.in/blogs/real-time-monitoring-solutions-transforming-infrastructure-safety-performance.html) [
 
-!
+![BridgePulse: AI & Drone Technology for Bridge Health Monitoring](https://sentratech.in/image/case-studies/banners/case_studies_bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.webp)
 
 Case Study
 
@@ -308,7 +308,7 @@ Bridge Safety
 
 ](https://sentratech.in/case-studies/bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.html) [
 
-!
+![AI Is Coming for Infrastructure Monitoring](https://sentratech.in/image/articles/articles_ai_for_bridge_monitoring.webp)
 
 Article
 
@@ -482,7 +482,7 @@ Industries
 
 Our advisory practice serves a broad range of organisations, anywhere that independent expertise in monitoring, inspection, or digital engineering adds value.
 
-!
+![Government & Public Sector](https://sentratech.in/image/industries/hero/bridge-structure.webp)
 
 ### Government & Public Sector
 
@@ -490,7 +490,7 @@ Ministries, national highway authorities, and railways seeking independent techn
 
 [
 
-!
+![Infrastructure Developers](https://sentratech.in/image/industries/hero/construction-tunnelling.webp)
 
 ### Infrastructure Developers
 
@@ -500,7 +500,7 @@ Explore
 
 ](https://sentratech.in/industries/construction-tunnelling-monitoring.html) [
 
-!
+![Asset Owners & Operators](https://sentratech.in/image/industries/hero/factory-industrial.webp)
 
 ### Asset Owners & Operators
 
@@ -510,13 +510,13 @@ Explore
 
 ](https://sentratech.in/industries/industrial-facilities-monitoring.html)
 
-!
+![Financial & Insurance Sector](https://sentratech.in/image/industries/hero/buildings-skyscrapers.webp)
 
 ### Financial & Insurance Sector
 
 Lenders and insurers requiring independent technical due diligence on infrastructure assets, monitoring programmes, and maintenance practices.
 
-!
+![EPC & Construction](https://sentratech.in/image/industries/hero/railway-infrastructure.webp)
 
 ### EPC & Construction
 

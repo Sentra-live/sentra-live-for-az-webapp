@@ -1,4 +1,4 @@
-# Construction & Tunnelling Monitoring: Vibration Control | Sentra
+# Construction & Tunnelling Vibration Monitoring | Sentra
 
 > Real-time deformation, convergence and vibration control during deep excavation, tunnelling and high-rise construction phases using Sentra's IoT sensors.
 

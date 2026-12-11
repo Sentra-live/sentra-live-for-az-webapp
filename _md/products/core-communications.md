@@ -1,4 +1,4 @@
-# Core Communications: IoT Connectivity for Monitoring Systems | Sentra
+# Core Communications: IoT Connectivity for SHM | Sentra
 
 > Deploy robust, secure IoT networks with Sentra's Core Communications: narrowband & broadband gateways, repeaters, and cloud connectivity for monitoring.
 

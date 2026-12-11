@@ -216,7 +216,7 @@ Structural Health
 
 ](https://sentratech.in/blogs/seismic-monitoring-buildings-critical-infrastructure.html) [
 
-!
+![Railway Bridge Fatigue Life Assessment and Load Testing](https://sentratech.in/image/case-studies/banners/case_studies_railway-bridge-fatigue-life-assessment-load-testing.webp)
 
 Case Study
 
@@ -226,7 +226,7 @@ Railways
 
 ](https://sentratech.in/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html) [
 
-!
+![Fatigue Life Assessment](https://sentratech.in/image/blogs/banners/blogs_fatigue-life-assessment.webp)
 
 Blog
 
@@ -236,7 +236,7 @@ Fatigue Analysis
 
 ](https://sentratech.in/blogs/fatigue-life-assessment.html) [
 
-!
+![What Is a Strain Gauge? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-strain-gauge-types-working-principle.webp)
 
 Blog
 
@@ -246,7 +246,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-a-strain-gauge-types-working-principle.html) [
 
-!
+![IoT Bridge Monitoring & Sensor Installation on Railway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.webp)
 
 Case Study
 
@@ -256,7 +256,7 @@ Railways
 
 ](https://sentratech.in/case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html) [
 
-!
+![What Is an Accelerometer Sensor? Working Principle, Types & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-an-accelerometer-sensor-guide.webp)
 
 Blog
 
@@ -266,7 +266,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-an-accelerometer-sensor-guide.html) [
 
-!
+![Structural Health Monitoring of Highway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_structural-health-monitoring-of-highway-bridges.webp)
 
 Case Study
 
@@ -276,7 +276,7 @@ Infrastructure
 
 ](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html) [
 
-!
+![Track to the Future: How Remote Monitoring Helps Safeguard Rail and Civil Infrastructure](https://sentratech.in/image/articles/article_track-to-the-future-remote-monitoring-rail-infrastructure.webp)
 
 Article
 
@@ -286,7 +286,7 @@ Rail Infrastructure
 
 ](https://sentratech.in/article/track-to-the-future-remote-monitoring-rail-infrastructure.html) [
 
-!
+![10 Early Warning Signs Your Bridge Needs Continuous Monitoring](https://sentratech.in/image/blogs/banners/blogs_10-early-warning-signs-bridge-continuous-monitoring.webp)
 
 Blog
 
@@ -296,7 +296,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/10-early-warning-signs-bridge-continuous-monitoring.html) [
 
-!
+![Seismic Monitoring for Buildings and Critical Infrastructure](https://sentratech.in/image/blogs/banners/blogs_seismic-monitoring-buildings-critical-infrastructure.webp)
 
 Blog
 
@@ -476,7 +476,7 @@ Fatigue failure is the critical failure mode for a wide range of assets subject 
 
 [
 
-!
+![Railway Networks](https://sentratech.in/image/industries/hero/railway-infrastructure.webp)
 
 ### Railway Networks
 
@@ -486,7 +486,7 @@ Explore
 
 ](https://sentratech.in/industries/railway-infrastructure-monitoring.html) [
 
-!
+![Steel Bridges](https://sentratech.in/image/industries/hero/bridge-structure.webp)
 
 ### Steel Bridges
 
@@ -496,13 +496,13 @@ Explore
 
 ](https://sentratech.in/industries/bridges-highways-monitoring.html)
 
-!
+![Offshore Platforms](https://sentratech.in/image/industries/hero/port-containers.webp)
 
 ### Offshore Platforms
 
 Jacket structures, topsides, and riser systems under wave and current loading
 
-!
+![Wind Turbines](https://sentratech.in/image/solutions/showcase/fatigue/Hotspot%20Stress%20Mapping.webp)
 
 ### Wind Turbines
 
@@ -510,7 +510,7 @@ Tower welds, monopile connections, and nacelle structures under aerodynamic load
 
 [
 
-!
+![Heavy Machinery](https://sentratech.in/image/industries/hero/factory-industrial.webp)
 
 ### Heavy Machinery
 

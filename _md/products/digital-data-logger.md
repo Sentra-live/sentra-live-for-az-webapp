@@ -1,4 +1,4 @@
-# Digital Data Logger: RS485 ModBus Wireless Data Acquisition | Sentra
+# Digital Data Logger: RS485 ModBus Wireless | Sentra
 
 > Digital Data Logger: wirelessly stream data from digital sensors using ModBus RTU. Connect IPIs, MPBXs, weather stations and more. Up to 15 km range, IP68.
 

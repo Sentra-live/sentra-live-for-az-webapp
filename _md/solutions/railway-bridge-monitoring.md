@@ -4,7 +4,7 @@
 
 Source: https://sentratech.in/solutions/railway-bridge-monitoring.html
 
-!
+![Railway Bridge Monitoring](https://sentratech.in/image/solutions/landing-pages/railway/railway-bridge-field.webp)
 
 ![Structural engineers carrying out a close bridge inspection](https://sentratech.in/image/solutions/landing-pages/railway/bridge-inspection.webp)
 

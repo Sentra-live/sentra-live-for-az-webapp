@@ -1,13 +1,13 @@
-# Sentra - Smart. Secure. Scalable.
+# Structural Health Monitoring & IoT Sensors in India | Sentra
 
-> IoT edge devices, sensor networks and AI analytics for monitoring bridges, tunnels and industrial infrastructure.
+> Structural health monitoring in India: IoT sensors, data loggers and AI analytics for bridges, railways, tunnels, dams and buildings. 200+ projects completed.
 
 Source: https://sentratech.in/index.html
 
-!
+![Visualisation of live sensor data streams for infrastructure monitoring](https://sentratech.in/image/misc/hero-poster.webp)
 
 ## Smart. Secure.
-Scalable.
+Scalable.Structural Health Monitoring & IoT Sensors in India
 
 Structural health monitoring that shows how your assets are actually behaving. We turn sensor readings, engineering data and digital twins into early warnings and maintenance decisions.
 

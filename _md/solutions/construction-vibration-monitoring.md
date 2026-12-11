@@ -4,7 +4,7 @@
 
 Source: https://sentratech.in/solutions/construction-vibration-monitoring.html
 
-!
+![Construction Vibration Monitoring](https://sentratech.in/image/solutions/landing-pages/construction/step1.webp)
 
 ![Portable vibration monitor used for construction threshold monitoring](https://sentratech.in/image/solutions/landing-pages/construction/vibration-monitor.webp)
 

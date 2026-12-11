@@ -41,9 +41,9 @@ What Sentra delivers, by discipline.
 - [Construction Vibration Monitoring Services](https://sentratech.in/solutions/construction-vibration-monitoring.html): Construction vibration monitoring for piling, demolition, tunnelling and blasting: wireless sensors on nearby buildings, PPV alerts and compliance..
 - [Consulting & Advisory Services](https://sentratech.in/solutions/consulting-and-advisory-services.html): Vendor-neutral consulting for structural monitoring, asset management and digital engineering
 - [Digital Engineering & Documentation](https://sentratech.in/solutions/digital-engineering-and-documentation.html): ISO 19650-aligned BIM, scan-to-BIM, digital twin, and asset information management services that build a lasting digital foundation for your..
-- [Infrastructure Digital Twin Services in India](https://sentratech.in/solutions/digital-twin.html): Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data bound to each component, for bridges, railways..
+- [Infrastructure Digital Twin Services in India](https://sentratech.in/solutions/digital-twin.html): Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data on each component, for bridges, railways and..
 - [Fatigue & Residual Life Assessment](https://sentratech.in/solutions/fatigue-and-residual-life-assessment.html): Engineering-grade fatigue and residual life assessment for bridges, steel structures and offshore platforms: quantify remaining life and extend..
-- [Geotechnical Monitoring Services India](https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html): Geotechnical monitoring services in India: inclinometers, piezometers, settlement and vibration monitoring with Amber/Red alerts for excavations,..
+- [Geotechnical Monitoring Services India](https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html): Geotechnical monitoring in India: inclinometers, piezometers, settlement and vibration sensors with Amber/Red alerts for excavations, tunnels and..
 - [Predictive Maintenance & Condition Monitoring](https://sentratech.in/solutions/predictive-maintenance-condition-monitoring.html): IoT predictive maintenance for pumps, motors, fans, compressors and gearboxes: wireless vibration and temperature sensors with alerts before failure
 - [Railway Bridge Monitoring System](https://sentratech.in/solutions/railway-bridge-monitoring.html): Railway bridge monitoring under live train loads: strain, deflection, vibration and tilt sensors, load testing and fatigue life assessment to RDSO..
 - [Structural Health Monitoring Services in India](https://sentratech.in/solutions/structural-health-monitoring.html): Structural health monitoring services in India: site survey, sensor design, installation, 24/7 analytics and alerts for bridges, railways, buildings..
@@ -52,10 +52,10 @@ What Sentra delivers, by discipline.
 
 The same capabilities framed by sector.
 
-- [Bridge Health Monitoring System India](https://sentratech.in/industries/bridges-highways-monitoring.html): Bridge monitoring system for highway and railway bridges in India: strain, tilt, displacement and vibration sensors with real-time alerts and..
-- [Building & High-Rise Structural Monitoring: IoT Sensors](https://sentratech.in/industries/buildings-highrise-monitoring.html): Settlement monitoring, tilt tracking and seismic response systems for residential, commercial and heritage buildings using Sentra's IoT sensor..
-- [Construction & Tunnelling Monitoring: Vibration Control](https://sentratech.in/industries/construction-tunnelling-monitoring.html): Real-time deformation, convergence and vibration control during deep excavation, tunnelling and high-rise construction phases using Sentra's IoT..
-- [Dam & Reservoir Monitoring: IoT Sensors & GNSS Tracking](https://sentratech.in/industries/dams-reservoirs-monitoring.html): GNSS-based displacement, pore pressure and seepage monitoring for earthfill, concrete and masonry dams using Sentra's wireless IoT sensor networks
+- [Bridge Health Monitoring System India](https://sentratech.in/industries/bridges-highways-monitoring.html): Bridge monitoring system for highway and railway bridges in India: strain, tilt, displacement and vibration sensors with real-time alerts and reports
+- [Building & High-Rise Structural Monitoring](https://sentratech.in/industries/buildings-highrise-monitoring.html): Settlement monitoring, tilt tracking and seismic response systems for residential, commercial and heritage buildings using Sentra's IoT sensor..
+- [Construction & Tunnelling Vibration Monitoring](https://sentratech.in/industries/construction-tunnelling-monitoring.html): Real-time deformation, convergence and vibration control during deep excavation, tunnelling and high-rise construction phases using Sentra's IoT..
+- [Dam & Reservoir Monitoring: IoT Sensors & GNSS](https://sentratech.in/industries/dams-reservoirs-monitoring.html): GNSS-based displacement, pore pressure and seepage monitoring for earthfill, concrete and masonry dams using Sentra's wireless IoT sensor networks
 - [Industrial Vibration & Condition Monitoring](https://sentratech.in/industries/industrial-facilities-monitoring.html): Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with predictive..
 - [Mining & Geotechnical Monitoring: Slope Stability](https://sentratech.in/industries/mining-geotechnical-monitoring.html): Slope stability, subsidence and ground deformation monitoring for open-pit mines, tunnels and retaining structures using Sentra's IoT sensors
 - [Port & Marine Monitoring: Corrosion & Load Tracking](https://sentratech.in/industries/ports-marine-monitoring.html): Corrosion tracking, jetty tilt and structural load monitoring for quays, wharves and offshore platforms using Sentra's IoT sensors in harsh marine..
@@ -66,7 +66,7 @@ The same capabilities framed by sector.
 Hardware: laser scanners, wireless and wired sensors, data loggers, communications.
 
 - [Accelerometer: Vibration & Motion Sensor](https://sentratech.in/products/accelerometers.html): Triaxial MEMS accelerometer for vibration, seismic and dynamic motion monitoring with ±16g range, 0.5-250Hz bandwidth, IP65 rated and LoRa..
-- [Analog Data Logger: 4-Channel Wireless Data Acquisition](https://sentratech.in/products/analog-data-logger.html): 4-channel wireless analog data logger for voltage, current, Wheatstone bridge and thermistor sensors
+- [4-Channel Wireless Analog Data Logger](https://sentratech.in/products/analog-data-logger.html): 4-channel wireless analog data logger for voltage, current, Wheatstone bridge and thermistor sensors
 - [Core Communications: IoT Connectivity for SHM](https://sentratech.in/products/core-communications.html): Deploy robust, secure IoT networks with Sentra's Core Communications: narrowband & broadband gateways, repeaters, and cloud connectivity for..
 - [Digital Data Logger: RS485 ModBus Wireless](https://sentratech.in/products/digital-data-logger.html): Digital Data Logger: wirelessly stream data from digital sensors using ModBus RTU
 - [Edge Devices: Rugged IoT Sensors & Data Loggers](https://sentratech.in/products/edge-devices.html): Sentra edge devices: rugged sensors, low-power data loggers and gateways for long-term, remote infrastructure monitoring deployments
@@ -75,33 +75,33 @@ Hardware: laser scanners, wireless and wired sensors, data loggers, communicatio
 - [Laser Scanners: XGRIDS SLAM LiDAR & Spatial Cameras](https://sentratech.in/products/laser-scanners.html): Sentra is the official India reseller for XGRIDS laser scanners: Lixel K2, PortalCam & Lixel L2 Pro
 - [Laser Tiltmeter: Distance & Tilt Monitoring](https://sentratech.in/products/laser-tiltmeter.html): 2-in-1 Laser Distance Meter and 3-axis tiltmeter for sub-millimeter convergence monitoring
 - [LCC: 3D Gaussian Splatting Content Platform](https://sentratech.in/products/lcc.html): LCC by XGRIDS: capture, create and share 3D Gaussian Splatting models with Studio, Cloud, Model & Scene Editor, available in India via Sentra
-- [Lixel K2: Handheld SLAM LiDAR Scanner with RTK](https://sentratech.in/products/lixel-k2.html): Lixel K2 by XGRIDS: lightweight handheld SLAM LiDAR scanner with onboard RTK, 200,000 pts/s, 1cm accuracy and up to 100m range
+- [Lixel K2 Handheld SLAM LiDAR Scanner with RTK](https://sentratech.in/products/lixel-k2.html): Lixel K2 by XGRIDS: lightweight handheld SLAM LiDAR scanner with onboard RTK, 200,000 pts/s, 1cm accuracy and up to 100m range
 - [Lixel L2 Pro: Handheld SLAM LiDAR Scanner](https://sentratech.in/products/lixel-l2-pro.html): Lixel L2 Pro by XGRIDS: handheld SLAM LiDAR scanner with dual 48MP panoramic camera, up to 640,000 pts/s and 300m range
-- [Lixel L3: High-Accuracy Spatial Scanner (5mm)](https://sentratech.in/products/lixel-l3.html): XGRIDS Lixel L3: high-accuracy spatial scanner with 5mm relative accuracy, triple 50MP cameras and built-in RTK
+- [Lixel L3 High-Accuracy 5 mm Spatial Scanner](https://sentratech.in/products/lixel-l3.html): XGRIDS Lixel L3: high-accuracy spatial scanner with 5mm relative accuracy, triple 50MP cameras and built-in RTK
 - [LixelStudio: Point Cloud Processing Workstation](https://sentratech.in/products/lixelstudio.html): LixelStudio by XGRIDS: one-click processing from raw scan data to production-ready point clouds, with SLAM mapping and BIM/CAD/GIS export, via Sentra
 - [Piconode: Ultra-Compact Wireless Data Logger](https://sentratech.in/products/piconode-data-logger.html): Piconode: ultra-compact wireless data logger for analog sensors
 - [PortalCam: The First True Spatial Camera](https://sentratech.in/products/portalcam.html): PortalCam by XGRIDS: the world's first handheld spatial camera, fusing LiDAR depth, RGB imaging and edge AI for real-time 3D Gaussian Splatting
 - [K20 Edge Repeater: Network Range Extender](https://sentratech.in/products/repeater.html): K20 Edge Repeater extends LoRaWAN coverage underground and through obstacles
 - [Strain Gauge: Precision Strain Sensor](https://sentratech.in/products/strain-gauges.html): Vibrating wire strain gauges for precision stress and deformation measurement on steel, concrete and rock
 - [Thread X3: Broadband Communications Node](https://sentratech.in/products/thread.html): Thread X3 broadband 4G/LTE node for high-throughput sensor networks
-- [Wireless Tiltmeter: 3-Axis Event Detection & Monitoring](https://sentratech.in/products/tiltmeter-event-detection.html): Wireless 3-axis tiltmeter with event detection, edge processing, and up to 10-year battery life
+- [Wireless 3-Axis Tiltmeter with Event Detection](https://sentratech.in/products/tiltmeter-event-detection.html): Wireless 3-axis tiltmeter with event detection, edge processing, and up to 10-year battery life
 - [Tiltmeter: 3-Axis Wireless Tilt Sensor](https://sentratech.in/products/tiltmeter.html): High-accuracy wireless tiltmeter for angular displacement and tilt trends in structures, slopes, and rail tracks
-- [Vibrating Wire RCR: Embedded Data Logger for Concrete](https://sentratech.in/products/vibrating-wire-rcr.html): Vibrating Wire RCR: ultra-robust wireless data logger embedded in precast concrete
-- [G7 Vibrating Wire Data Logger: Wireless Data Acquisition](https://sentratech.in/products/vibrating-wire.html): G7 Vibrating Wire Data Logger: wirelessly stream data from all leading vibrating wire sensor manufacturers
+- [Vibrating Wire RCR Embedded Concrete Data Logger](https://sentratech.in/products/vibrating-wire-rcr.html): Vibrating Wire RCR: ultra-robust wireless data logger embedded in precast concrete
+- [G7 Wireless Vibrating Wire Data Logger](https://sentratech.in/products/vibrating-wire.html): G7 Vibrating Wire Data Logger: wirelessly stream data from all leading vibrating wire sensor manufacturers
 - [Wireless Vibration Meter: Tri-Axial Monitoring](https://sentratech.in/products/vibration-meter.html): Wireless tri-axial vibration meter for automated, long-term structural vibration monitoring
-- [Wired Sensors: Precision Monitoring for Structural Health](https://sentratech.in/products/wired-sensors.html): High-precision accelerometers and strain gauges engineered for accurate, reliable structural health monitoring in challenging infrastructure..
+- [Wired Sensors for Structural Health Monitoring](https://sentratech.in/products/wired-sensors.html): High-precision accelerometers and strain gauges engineered for accurate, reliable structural health monitoring in challenging infrastructure..
 
 ## Key pages
 
-- [Sentra](https://sentratech.in/index.html): IoT edge devices, sensor networks and AI analytics for monitoring bridges, tunnels and industrial infrastructure
+- [Structural Health Monitoring & IoT Sensors in India](https://sentratech.in/index.html): Structural health monitoring in India: IoT sensors, data loggers and AI analytics for bridges, railways, tunnels, dams and buildings
 - [About Sentra](https://sentratech.in/about.html): Learn about Sentra; our mission to make infrastructure safer with IoT and AI, our engineering team, and our track record delivering monitoring..
 - [Solutions: Infrastructure Monitoring](https://sentratech.in/solutions.html): IoT sensor networks and analytics for monitoring bridges, tunnels, dams, and other critical infrastructure
-- [Products: Sentra](https://sentratech.in/products.html): Explore Sentra's innovative products for smart structural monitoring, wireless/wired sensors, communications, and advanced IoT solutions
+- [Structural Health Monitoring & IoT Sensor Products](https://sentratech.in/products.html): Explore Sentra's innovative products for smart structural monitoring, wireless/wired sensors, communications, and advanced IoT solutions
 - [Industries: SENTRA: Smart Structural Monitoring](https://sentratech.in/industries.html): Sentra delivers IoT structural monitoring solutions across Railways, Bridges, Buildings, Dams, Mining, Ports, Construction, and Industrial sectors
 - [Resources Hub: Blogs, Case Studies & Articles](https://sentratech.in/resources.html): One place for everything Sentra publishes: blogs, case studies and articles on IoT, structural health monitoring and predictive maintenance
 - [Partnership](https://sentratech.in/partnership.html): Learn about partnership opportunities with Sentra to collaborate on cutting-edge structural health monitoring and IoT projects
 - [Contact Sentra: Request a Demo or Talk to Sales](https://sentratech.in/contact.html): Contact Sentra for demos, pilots or technical queries
-- [Request a Monitoring Assessment: Bridges, Railways, Dams](https://sentratech.in/monitoring-assessment.html): Tell our engineers about your bridge, railway, building, dam, tunnel, mine or industrial asset and get a recommended structural health monitoring..
+- [Request a Structural Monitoring Assessment](https://sentratech.in/monitoring-assessment.html): Tell our engineers about your bridge, railway, building, dam, tunnel, mine or industrial asset and get a recommended structural health monitoring..
 
 ## Reference
 

@@ -1,4 +1,4 @@
-# Request a Monitoring Assessment: Bridges, Railways, Dams | Sentra
+# Request a Structural Monitoring Assessment | Sentra
 
 > Tell our engineers about your bridge, railway, building, dam, tunnel, mine or industrial asset and get a recommended structural health monitoring approach.
 

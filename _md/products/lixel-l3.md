@@ -1,4 +1,4 @@
-# Lixel L3: High-Accuracy Spatial Scanner (5mm) | Sentra × XGRIDS
+# Lixel L3 High-Accuracy 5 mm Spatial Scanner | Sentra
 
 > XGRIDS Lixel L3: high-accuracy spatial scanner with 5mm relative accuracy, triple 50MP cameras and built-in RTK. Official India reseller: Sentra.
 

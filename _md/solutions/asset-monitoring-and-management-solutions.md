@@ -224,7 +224,7 @@ Smart Cities
 
 ](https://sentratech.in/article/building-resilient-smart-cities-with-data-driven-insights.html) [
 
-!
+![Predictive Maintenance for Industrial Facilities: How IoT Vibration Sensors Prevent Failure](https://sentratech.in/image/articles/articles_predictive-maintenance-industrial-facilities.webp)
 
 Article
 
@@ -234,7 +234,7 @@ Industrial
 
 ](https://sentratech.in/article/predictive-maintenance-industrial-facilities-iot-vibration-sensors.html) [
 
-!
+![IoT Bridge Monitoring & Sensor Installation on Railway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.webp)
 
 Case Study
 
@@ -244,7 +244,7 @@ Railways
 
 ](https://sentratech.in/case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html) [
 
-!
+![Asset Monitoring & Facility Management](https://sentratech.in/image/blogs/banners/blogs_asset-monitoring-facility-management.webp)
 
 Blog
 
@@ -254,7 +254,7 @@ Facility Management
 
 ](https://sentratech.in/blogs/asset-monitoring-facility-management.html) [
 
-!
+![Digital Twin for Predictive Maintenance: How It Works, Benefits, Architecture & Implementation](https://sentratech.in/image/articles/article_digital-twin-predictive-maintenance-sentra.webp)
 
 Article
 
@@ -264,7 +264,7 @@ Digital Twin
 
 ](https://sentratech.in/article/digital-twin-predictive-maintenance-sentra.html) [
 
-!
+![Port & Marine Infrastructure Monitoring: Protecting Jetties, Quays & Offshore Structures](https://sentratech.in/image/articles/article_port-marine-infrastructure-monitoring.webp)
 
 Article
 
@@ -274,7 +274,7 @@ Ports
 
 ](https://sentratech.in/article/port-marine-infrastructure-monitoring.html) [
 
-!
+![What Is a Data Logger? Types, How They Work & How to Choose One](https://sentratech.in/image/blogs/banners/blogs_what-is-a-data-logger-types-guide.webp)
 
 Blog
 
@@ -284,7 +284,7 @@ IoT Sensors
 
 ](https://sentratech.in/blogs/what-is-a-data-logger-types-guide.html) [
 
-!
+![Intelligent Pump House Monitoring & Control](https://sentratech.in/image/articles/article_Intelligent%20Pump%20House%20Monitoring%20%26%20Control.webp)
 
 Article
 
@@ -294,7 +294,7 @@ Smart Pumping
 
 ](https://sentratech.in/article/intelligent-pump-house-monitoring-and-control.html) [
 
-!
+![Real-Time Monitoring Solutions](https://sentratech.in/image/blogs/banners/blogs_real-time-monitoring-solutions-transforming-infrastructure-safety-performance.webp)
 
 Blog
 
@@ -304,7 +304,7 @@ Monitoring
 
 ](https://sentratech.in/blogs/real-time-monitoring-solutions-transforming-infrastructure-safety-performance.html) [
 
-!
+![Advanced IoT Solutions](https://sentratech.in/image/blogs/banners/blogs_advanced-iot-solutions.webp)
 
 Blog
 
@@ -314,7 +314,7 @@ IoT Sensors
 
 ](https://sentratech.in/blogs/advanced-iot-solutions.html) [
 
-!
+![Building Resilient Smart Cities with Data-Driven Insights](https://sentratech.in/image/articles/article_Building%20Resilient%20Smart%20Cities%20with%20Data-Driven%20Insights.webp)
 
 Article
 
@@ -534,7 +534,7 @@ Wherever critical rotating, static, or process equipment needs to keep running, 
 
 [
 
-!
+![Manufacturing Plants](https://sentratech.in/image/industries/hero/factory-industrial.webp)
 
 ### Manufacturing Plants
 
@@ -544,13 +544,13 @@ Explore
 
 ](https://sentratech.in/industries/industrial-facilities-monitoring.html)
 
-!
+![Water Treatment](https://sentratech.in/image/industries/hero/dam-water.webp)
 
 ### Water Treatment
 
 Pumps, blowers, UV systems, and water distribution infrastructure
 
-!
+![Power Utilities](https://sentratech.in/image/solutions/showcase/asset%20monitoring/IoT%20Sensor%20Network.webp)
 
 ### Power Utilities
 
@@ -558,7 +558,7 @@ Turbines, generators, transformers, and auxiliary power equipment
 
 [
 
-!
+![Mining](https://sentratech.in/image/industries/hero/mining-excavators.webp)
 
 ### Mining
 
@@ -568,7 +568,7 @@ Explore
 
 ](https://sentratech.in/industries/mining-geotechnical-monitoring.html) [
 
-!
+![Ports & Logistics](https://sentratech.in/image/industries/hero/port-containers.webp)
 
 ### Ports & Logistics
 

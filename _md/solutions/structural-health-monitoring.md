@@ -216,7 +216,7 @@ Bridge Safety
 
 ](https://sentratech.in/case-studies/bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.html) [
 
-!
+![Structural Health Monitoring of Highway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_structural-health-monitoring-of-highway-bridges.webp)
 
 Case Study
 
@@ -226,7 +226,7 @@ Infrastructure
 
 ](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html) [
 
-!
+![Railway Bridge Fatigue Life Assessment and Load Testing](https://sentratech.in/image/case-studies/banners/case_studies_railway-bridge-fatigue-life-assessment-load-testing.webp)
 
 Case Study
 
@@ -236,7 +236,7 @@ Railways
 
 ](https://sentratech.in/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html) [
 
-!
+![AI Is Coming for Infrastructure Monitoring](https://sentratech.in/image/articles/articles_ai_for_bridge_monitoring.webp)
 
 Article
 
@@ -246,7 +246,7 @@ AI & Monitoring
 
 ](https://sentratech.in/article/ai-infrastructure-monitoring.html) [
 
-!
+![Railway Bridge Digital Twin Using Drone and LiDAR Inspection](https://sentratech.in/image/case-studies/banners/case_studies_railway-bridge-digital-twin-drone-lidar-inspection.webp)
 
 Case Study
 
@@ -256,7 +256,7 @@ Railways
 
 ](https://sentratech.in/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html) [
 
-!
+![IoT Bridge Monitoring & Sensor Installation on Railway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.webp)
 
 Case Study
 
@@ -266,7 +266,7 @@ Railways
 
 ](https://sentratech.in/case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html) [
 
-!
+![IoT Infrastructure Monitoring: Sensors, Edge Gateways and Digital Twins](https://sentratech.in/image/articles/article_revolutionizing-infrastructure-monitoring-with-iot.webp)
 
 Article
 
@@ -276,7 +276,7 @@ IoT Innovation
 
 ](https://sentratech.in/article/revolutionizing-infrastructure-monitoring-with-iot.html) [
 
-!
+![BridgePulse: AI & Drone Technology for Bridge Health Monitoring](https://sentratech.in/image/case-studies/banners/case_studies_bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.webp)
 
 Case Study
 
@@ -378,7 +378,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/top-5-hidden-structural-damages-bridge-inspection.html) [
 
-!
+![Continuous Building Monitoring with IoT Sensors: What Actually Gets Measured](https://sentratech.in/image/blogs/banners/blogs_continuous-building-monitoring-iot-sensors.webp)
 
 Blog
 
@@ -388,7 +388,7 @@ Structural Health
 
 ](https://sentratech.in/blogs/continuous-building-shm-iot-sensors.html) [
 
-!
+![Bridge Scour: How IoT Sensors and Digital Twins Catch What Inspections Miss](https://sentratech.in/image/blogs/banners/blogs_bridge-scour-iot-sensors-digital-twins.webp)
 
 Blog
 
@@ -398,7 +398,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/bridge-scour-monitoring-iot-digital-twins.html) [
 
-!
+![What Is a Strain Gauge? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-strain-gauge-types-working-principle.webp)
 
 Blog
 
@@ -408,7 +408,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-a-strain-gauge-types-working-principle.html) [
 
-!
+![What Is an Accelerometer Sensor? Working Principle, Types & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-an-accelerometer-sensor-guide.webp)
 
 Blog
 
@@ -418,7 +418,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-an-accelerometer-sensor-guide.html) [
 
-!
+![Seismic Monitoring for Buildings and Critical Infrastructure](https://sentratech.in/image/blogs/banners/blogs_seismic-monitoring-buildings-critical-infrastructure.webp)
 
 Blog
 
@@ -428,7 +428,7 @@ Structural Health
 
 ](https://sentratech.in/blogs/seismic-monitoring-buildings-critical-infrastructure.html) [
 
-!
+![Monitoring Construction-Induced Vibrations in Urban Environments](https://sentratech.in/image/blogs/banners/blogs_monitoring-construction-induced-vibrations.webp)
 
 Blog
 
@@ -438,7 +438,7 @@ Structural Monitoring
 
 ](https://sentratech.in/blogs/monitoring-construction-induced-vibrations.html) [
 
-!
+![10 Early Warning Signs Your Bridge Needs Continuous Monitoring](https://sentratech.in/image/blogs/banners/blogs_10-early-warning-signs-bridge-continuous-monitoring.webp)
 
 Blog
 
@@ -448,7 +448,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/10-early-warning-signs-bridge-continuous-monitoring.html) [
 
-!
+![Structural Health Monitoring](https://sentratech.in/image/blogs/banners/blogs_structural-health-monitoring.webp)
 
 Blog
 
@@ -458,7 +458,7 @@ Structural Health
 
 ](https://sentratech.in/blogs/structural-health-monitoring.html) [
 
-!
+![Top 5 Hidden Structural Damages Manual Bridge Inspection Misses](https://sentratech.in/image/blogs/banners/blogs_top-5-hidden-structural-damages-bridge-inspection.webp)
 
 Blog
 
@@ -680,7 +680,7 @@ Sentra's SHM solutions are tailored for the asset types, operating environments,
 
 [
 
-!
+![Railway Networks](https://sentratech.in/image/industries/hero/railway-infrastructure.webp)
 
 ### Railway Networks
 
@@ -690,7 +690,7 @@ Explore
 
 ](https://sentratech.in/industries/railway-infrastructure-monitoring.html) [
 
-!
+![Road Bridges](https://sentratech.in/image/industries/hero/bridge-structure.webp)
 
 ### Road Bridges
 
@@ -700,7 +700,7 @@ Explore
 
 ](https://sentratech.in/industries/bridges-highways-monitoring.html) [
 
-!
+![High-Rise Buildings](https://sentratech.in/image/industries/hero/buildings-skyscrapers.webp)
 
 ### High-Rise Buildings
 
@@ -710,7 +710,7 @@ Explore
 
 ](https://sentratech.in/industries/buildings-highrise-monitoring.html) [
 
-!
+![Dams & Reservoirs](https://sentratech.in/image/industries/hero/dam-water.webp)
 
 ### Dams & Reservoirs
 
@@ -720,7 +720,7 @@ Explore
 
 ](https://sentratech.in/industries/dams-reservoirs-monitoring.html) [
 
-!
+![Ports & Marine](https://sentratech.in/image/industries/hero/port-containers.webp)
 
 ### Ports & Marine
 

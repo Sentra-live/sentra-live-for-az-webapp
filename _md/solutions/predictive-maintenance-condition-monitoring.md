@@ -4,7 +4,7 @@
 
 Source: https://sentratech.in/solutions/predictive-maintenance-condition-monitoring.html
 
-!
+![Predictive Maintenance & Condition Monitoring](https://sentratech.in/image/solutions/landing-pages/predictive/mechanical-room.webp)
 
 ![Critical rotating equipment prioritised for condition monitoring](https://sentratech.in/image/solutions/landing-pages/predictive/step1.webp)
 

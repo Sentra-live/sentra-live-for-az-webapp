@@ -208,7 +208,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-an-accelerometer-sensor-guide.html) [
 
-!
+![What Is Ground Penetrating Radar (GPR)? A Technical Guide for Roads and Tunnels](https://sentratech.in/image/blogs/banners/blogs_what-is-ground-penetrating-radar.webp)
 
 Blog
 
@@ -218,7 +218,7 @@ Advanced NDT
 
 ](https://sentratech.in/blogs/what-is-ground-penetrating-radar-gpr-infrastructure-monitoring.html) [
 
-!
+![BridgePulse: AI & Drone Technology for Bridge Health Monitoring](https://sentratech.in/image/case-studies/banners/case_studies_bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.webp)
 
 Case Study
 
@@ -228,7 +228,7 @@ Bridge Safety
 
 ](https://sentratech.in/case-studies/bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.html) [
 
-!
+![Top 5 Hidden Structural Damages Manual Bridge Inspection Misses](https://sentratech.in/image/blogs/banners/blogs_top-5-hidden-structural-damages-bridge-inspection.webp)
 
 Blog
 
@@ -238,7 +238,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/top-5-hidden-structural-damages-bridge-inspection.html) [
 
-!
+![Structural Health Monitoring of Highway Bridges](https://sentratech.in/image/case-studies/banners/case_studies_structural-health-monitoring-of-highway-bridges.webp)
 
 Case Study
 
@@ -248,7 +248,7 @@ Infrastructure
 
 ](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html) [
 
-!
+![Fatigue Life Assessment](https://sentratech.in/image/blogs/banners/blogs_fatigue-life-assessment.webp)
 
 Blog
 
@@ -258,7 +258,7 @@ Fatigue Analysis
 
 ](https://sentratech.in/blogs/fatigue-life-assessment.html) [
 
-!
+![AI Is Coming for Infrastructure Monitoring](https://sentratech.in/image/articles/articles_ai_for_bridge_monitoring.webp)
 
 Article
 
@@ -268,7 +268,7 @@ AI & Monitoring
 
 ](https://sentratech.in/article/ai-infrastructure-monitoring.html) [
 
-!
+![What Is a Strain Gauge? Types, Working Principle & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-a-strain-gauge-types-working-principle.webp)
 
 Blog
 
@@ -278,7 +278,7 @@ Sensor Technology
 
 ](https://sentratech.in/blogs/what-is-a-strain-gauge-types-working-principle.html) [
 
-!
+![10 Early Warning Signs Your Bridge Needs Continuous Monitoring](https://sentratech.in/image/blogs/banners/blogs_10-early-warning-signs-bridge-continuous-monitoring.webp)
 
 Blog
 
@@ -288,7 +288,7 @@ Bridge Safety
 
 ](https://sentratech.in/blogs/10-early-warning-signs-bridge-continuous-monitoring.html) [
 
-!
+![What Is an Accelerometer Sensor? Working Principle, Types & Applications](https://sentratech.in/image/blogs/banners/blogs_what-is-an-accelerometer-sensor-guide.webp)
 
 Blog
 
@@ -466,7 +466,7 @@ Industries
 
 Sentra's NDT capability serves the full range of industries where material integrity is critical to operational safety and regulatory compliance.
 
-!
+![Oil & Gas](https://sentratech.in/image/solutions/showcase/advanced%20ndt/Industrial%20Pipeline%20Inspection.webp)
 
 ### Oil & Gas
 
@@ -474,7 +474,7 @@ Pipelines, pressure vessels, storage tanks, and structural steelwork
 
 [
 
-!
+![Power Plants](https://sentratech.in/image/industries/hero/factory-industrial.webp)
 
 ### Power Plants
 
@@ -484,7 +484,7 @@ Explore
 
 ](https://sentratech.in/industries/industrial-facilities-monitoring.html)
 
-!
+![Manufacturing](https://sentratech.in/image/solutions/showcase/advanced%20ndt/Advanced%20ultrasonic%20phased-array%20inspection%20in%20progress.webp)
 
 ### Manufacturing
 
@@ -492,7 +492,7 @@ Fabrication weld inspection, incoming material testing, and QA inspection
 
 [
 
-!
+![Civil Engineering](https://sentratech.in/image/industries/hero/bridge-structure.webp)
 
 ### Civil Engineering
 
@@ -502,7 +502,7 @@ Explore
 
 ](https://sentratech.in/industries/bridges-highways-monitoring.html)
 
-!
+![Petrochemical](https://sentratech.in/image/solutions/showcase/advanced%20ndt/Radiographic%20Testing.webp)
 
 ### Petrochemical
 
