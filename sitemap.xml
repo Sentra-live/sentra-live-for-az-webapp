@@ -239,6 +239,14 @@
             <priority>0.8</priority>
       </url>
 
+      <!-- AI guide -->
+      <url>
+            <loc>https://sentratech.in/ai.html</loc>
+            <lastmod>2026-12-11</lastmod>
+            <changefreq>monthly</changefreq>
+            <priority>0.8</priority>
+      </url>
+
       <!-- FAQ Page -->
       <url>
             <loc>https://sentratech.in/faq.html</loc>

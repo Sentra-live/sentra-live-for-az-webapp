@@ -29,7 +29,7 @@ const CONTENT_DIRS = ['blogs', 'article', 'case-studies', 'solutions', 'industri
 
 // Root-level pages worth serving. Partials (header/footer/sidebar) and
 // utility pages are deliberately absent - they are not documents.
-const ROOT_PAGES = [
+const ROOT_PAGES = ['ai.html', 
     'index.html', 'about.html', 'solutions.html', 'products.html', 'industries.html',
     'resources.html', 'partnership.html', 'contact.html', 'monitoring-assessment.html', 'glossary.html', 'faq.html',
     'document-center.html', 'testimonial.html', 'videos.html'
