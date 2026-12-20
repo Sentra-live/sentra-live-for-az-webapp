@@ -243,8 +243,6 @@ The rebound hammer reflects the hardness of roughly the outer 30 mm of concrete.
 
 A typical structural audit of a reinforced concrete building combines a visual survey with rebound hammer and UPV tests for concrete quality, cover meter and half-cell potential tests for reinforcement and corrosion, carbonation depth checks, and a limited number of cores to calibrate the results.
 
-Banner photo: [Schmidt hammer](https://commons.wikimedia.org/wiki/File:Schmidt_hammer.jpg) by Arjuncm3, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons.
-
 Related service [Advanced Non-Destructive Testing (NDT) ](https://sentratech.in/solutions/advanced-non-destructive-testing-ndt.html)
 
 - [Structural Health Monitoring (SHM): Complete Guide](https://sentratech.in/blogs/structural-health-monitoring.html)

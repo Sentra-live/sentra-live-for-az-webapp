@@ -205,8 +205,6 @@ That depends on the contract, which is why it should be agreed early. Owners sho
 
 No. The full lifecycle approach suits large and complex projects, but smaller projects benefit from parts of it, such as a pre-construction condition survey and vibration monitoring for a basement next to older buildings. Start with the highest risk and grow from there.
 
-Banner photo: [Highrises under construction near Financial district](https://commons.wikimedia.org/wiki/File:Highrises_under_construction_near_Financial_district.jpg) by iMahesh, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
-
 Related service [Infrastructure Digital Twins ](https://sentratech.in/solutions/digital-twin.html)
 
 - [Digital Twin for Predictive Maintenance: How It Works, Benefits, Architecture & Implementation](https://sentratech.in/article/digital-twin-predictive-maintenance-sentra.html)
