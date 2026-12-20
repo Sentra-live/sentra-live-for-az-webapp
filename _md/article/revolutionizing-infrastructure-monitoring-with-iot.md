@@ -61,7 +61,7 @@ All four follow the same loop. The system senses, transmits, analyses and trigge
 
 Related service [Structural Health Monitoring Services ](https://sentratech.in/solutions/structural-health-monitoring.html)
 
-- [Structural Health Monitoring](https://sentratech.in/blogs/structural-health-monitoring.html)
+- [Structural Health Monitoring (SHM): Complete Guide](https://sentratech.in/blogs/structural-health-monitoring.html)
 
 - [How Much Does Structural Health Monitoring Cost? What Drives the Price](https://sentratech.in/blogs/structural-health-monitoring-cost-factors.html)
 

@@ -129,7 +129,7 @@ Wireless tiltmeters suit most occupied buildings, because they need no cable rou
 
 Related service [Buildings & High-Rise Monitoring ](https://sentratech.in/industries/buildings-highrise-monitoring.html)
 
-- [Structural Health Monitoring](https://sentratech.in/blogs/structural-health-monitoring.html)
+- [Structural Health Monitoring (SHM): Complete Guide](https://sentratech.in/blogs/structural-health-monitoring.html)
 
 - [How Much Does Structural Health Monitoring Cost? What Drives the Price](https://sentratech.in/blogs/structural-health-monitoring-cost-factors.html)
 

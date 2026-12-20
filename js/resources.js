@@ -9,6 +9,18 @@
     var RESOURCES = [
         // ---------- Blogs ----------
         {
+            id: 'blog-non-destructive-testing-of-concrete-rebound-hammer-upv',
+            title: 'Non-Destructive Testing of Concrete: Rebound Hammer, UPV and Other NDT Tests Explained',
+            excerpt: 'How the rebound hammer and ultrasonic pulse velocity tests work, how to read the results against IS codes, and when to add cover meter, half-cell, carbonation and core tests.',
+            category: 'Advanced NDT',
+            color: 'orange',
+            type: 'blogs',
+            date: '20 Dec 2026',
+            image: './image/blogs/banners/blogs_non-destructive-testing-of-concrete-rebound-hammer-upv.webp',
+            link: './blogs/non-destructive-testing-of-concrete-rebound-hammer-upv.html',
+            featured: true
+        },
+        {
             id: 'blog-what-is-a-piezometer-types-working-principle',
             title: 'What Is a Piezometer? Types, Working Principle & Applications',
             excerpt: 'Piezometer types, from standpipe to vibrating wire, how they work and are installed, and where they are used in dams, embankments, excavations, tunnels and slopes.',
@@ -454,6 +466,18 @@
         },
 
         // ---------- Articles ----------
+        {
+            id: 'art-digital-twin-in-construction-pre-to-post-construction',
+            title: 'Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction',
+            excerpt: 'How a digital twin carries building intelligence through the whole lifecycle: site and neighbour surveys, construction monitoring, a usable handover model, and structural health monitoring in operation.',
+            category: 'Digital Twin',
+            color: 'purple',
+            type: 'articles',
+            date: '20 Dec 2026',
+            image: './image/articles/article_digital-twin-in-construction-pre-to-post-construction.webp',
+            link: './article/digital-twin-in-construction-pre-to-post-construction.html',
+            featured: true
+        },
         {
             id: 'art-ai-iot-bim-digital-twin-predictive-maintenance',
             title: 'The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own',

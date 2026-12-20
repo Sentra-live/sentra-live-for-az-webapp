@@ -1,6 +1,6 @@
 # Bridge Health Monitoring System India | Sentra
 
-> Bridge monitoring system for highway and railway bridges in India: strain, tilt, displacement and vibration sensors with real-time alerts and reports.
+> Bridge monitoring system for highway and railway bridges in India: strain, tilt, displacement and vibration sensors with real-time alerts and engineering reports.
 
 Source: https://sentratech.in/industries/bridges-highways-monitoring.html
 

@@ -253,7 +253,7 @@ Related service [Infrastructure Digital Twins ](https://sentratech.in/solutions/
 
 - [The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own](https://sentratech.in/article/ai-iot-bim-digital-twin-predictive-maintenance.html)
 
-- [3D Laser Scanning & LiDAR for Infrastructure: How Reality Capture Powers Digital Twins](https://sentratech.in/article/3d-laser-scanning-lidar-infrastructure-digital-twins.html)
+- [Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction](https://sentratech.in/article/digital-twin-in-construction-pre-to-post-construction.html)
 
 [Request a monitoring assessment for your asset](https://sentratech.in/monitoring-assessment.html?source=future-digital-twins-mesh-point-cloud-gaussian-splatting)
 

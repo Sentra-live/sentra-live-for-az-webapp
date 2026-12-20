@@ -657,6 +657,26 @@ Our latest blogs, case studies and company news on IoT monitoring, real projects
 
 [
 
+![Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction](https://sentratech.in/image/articles/article_digital-twin-in-construction-pre-to-post-construction.webp)
+
+Article
+
+Digital Twin
+
+#### Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction
+
+](https://sentratech.in/article/digital-twin-in-construction-pre-to-post-construction.html) [
+
+![Non-Destructive Testing of Concrete: Rebound Hammer, UPV and Other NDT Tests Explained](https://sentratech.in/image/blogs/banners/blogs_non-destructive-testing-of-concrete-rebound-hammer-upv.webp)
+
+Blog
+
+Advanced NDT
+
+#### Non-Destructive Testing of Concrete: Rebound Hammer, UPV and Other NDT Tests Explained
+
+](https://sentratech.in/blogs/non-destructive-testing-of-concrete-rebound-hammer-upv.html) [
+
 ![The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own](https://sentratech.in/image/articles/article_ai-iot-bim-digital-twin-predictive-maintenance.webp)
 
 Article
@@ -966,6 +986,26 @@ Structural Health
 #### Continuous Building Monitoring with IoT Sensors: What Actually Gets Measured
 
 ](https://sentratech.in/blogs/continuous-building-shm-iot-sensors.html) [
+
+![Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction](https://sentratech.in/image/articles/article_digital-twin-in-construction-pre-to-post-construction.webp)
+
+Article
+
+Digital Twin
+
+#### Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction
+
+](https://sentratech.in/article/digital-twin-in-construction-pre-to-post-construction.html) [
+
+![Non-Destructive Testing of Concrete: Rebound Hammer, UPV and Other NDT Tests Explained](https://sentratech.in/image/blogs/banners/blogs_non-destructive-testing-of-concrete-rebound-hammer-upv.webp)
+
+Blog
+
+Advanced NDT
+
+#### Non-Destructive Testing of Concrete: Rebound Hammer, UPV and Other NDT Tests Explained
+
+](https://sentratech.in/blogs/non-destructive-testing-of-concrete-rebound-hammer-upv.html) [
 
 ![The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own](https://sentratech.in/image/articles/article_ai-iot-bim-digital-twin-predictive-maintenance.webp)
 
@@ -1671,6 +1711,26 @@ Articles on IoT adoption, infrastructure monitoring, AI and automation, with pra
 [View All Articles](https://sentratech.in/resources.html#articles)
 
 [
+
+![Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction](https://sentratech.in/image/articles/article_digital-twin-in-construction-pre-to-post-construction.webp)
+
+Digital Twin
+
+#### Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction
+
+Digital Twin · Dec 20, 2026
+
+](https://sentratech.in/article/digital-twin-in-construction-pre-to-post-construction.html) [
+
+![Non-Destructive Testing of Concrete: Rebound Hammer, UPV and Other NDT Tests Explained](https://sentratech.in/image/blogs/banners/blogs_non-destructive-testing-of-concrete-rebound-hammer-upv.webp)
+
+Advanced NDT
+
+#### Non-Destructive Testing of Concrete: Rebound Hammer, UPV and Other NDT Tests Explained
+
+Advanced NDT · Dec 20, 2026
+
+](https://sentratech.in/blogs/non-destructive-testing-of-concrete-rebound-hammer-upv.html) [
 
 ![The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own](https://sentratech.in/image/articles/article_ai-iot-bim-digital-twin-predictive-maintenance.webp)
 

@@ -69,7 +69,7 @@ Useful readings and basic alerts arrive within hours to days of installation. Ac
 
 Related service [Structural Health Monitoring Services ](https://sentratech.in/solutions/structural-health-monitoring.html)
 
-- [Structural Health Monitoring](https://sentratech.in/blogs/structural-health-monitoring.html)
+- [Structural Health Monitoring (SHM): Complete Guide](https://sentratech.in/blogs/structural-health-monitoring.html)
 
 - [Continuous Building Monitoring with IoT Sensors: What Actually Gets Measured](https://sentratech.in/blogs/continuous-building-shm-iot-sensors.html)
 

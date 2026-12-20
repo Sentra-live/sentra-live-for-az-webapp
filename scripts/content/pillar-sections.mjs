@@ -505,6 +505,7 @@ export const POST_CLUSTERS = [
             ['blogs/tiltmeters-high-rise-building-monitoring.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
             ['article/building-health-data-ownership.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
             ['blogs/structural-audit-vs-structural-health-monitoring.html', ['Buildings & High-Rise Monitoring', '/industries/buildings-highrise-monitoring.html'], 'building'],
+            ['blogs/non-destructive-testing-of-concrete-rebound-hammer-upv.html', ['Advanced Non-Destructive Testing (NDT)', '/solutions/advanced-non-destructive-testing-ndt.html']],
         ],
     },
     {
@@ -527,6 +528,7 @@ export const POST_CLUSTERS = [
         posts: [
             'article/digital-twin-predictive-maintenance-sentra.html',
             'article/ai-iot-bim-digital-twin-predictive-maintenance.html',
+            'article/digital-twin-in-construction-pre-to-post-construction.html',
             'blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html',
             'article/3d-laser-scanning-lidar-infrastructure-digital-twins.html',
             'article/building-resilient-smart-cities-with-data-driven-insights.html',

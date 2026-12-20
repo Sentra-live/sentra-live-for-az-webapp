@@ -119,7 +119,7 @@ Related service [Infrastructure Digital Twins ](https://sentratech.in/solutions/
 
 - [The Infrastructure That Thinks: How AI, IoT and BIM Give a Digital Twin a Brain of Its Own](https://sentratech.in/article/ai-iot-bim-digital-twin-predictive-maintenance.html)
 
-- [The Future of Digital Twins: Mesh, Point Clouds, and Gaussian Splatting Compared](https://sentratech.in/blogs/future-digital-twins-mesh-point-cloud-gaussian-splatting.html)
+- [Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction](https://sentratech.in/article/digital-twin-in-construction-pre-to-post-construction.html)
 
 [Request a monitoring assessment for your asset](https://sentratech.in/monitoring-assessment.html?source=handheld-slam-vs-tls-highway-bridge-surveys)
 
