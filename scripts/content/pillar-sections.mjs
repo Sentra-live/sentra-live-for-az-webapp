@@ -538,6 +538,8 @@ export const POST_CLUSTERS = [
             'case-studies/amaravati-capital-city-digital-twin.html',
             ['blogs/scan-to-bim-handheld-lidar-workflow.html', ['Digital Engineering & Documentation', '/solutions/digital-engineering-and-documentation.html']],
             ['case-studies/apcrda-digital-twin-facility-management.html', ['Asset Monitoring & Management Solutions', '/solutions/asset-monitoring-and-management-solutions.html']],
+            ['blogs/visual-positioning-system-vps-indoor-outdoor-navigation.html', ['Digital Engineering & Documentation', '/solutions/digital-engineering-and-documentation.html']],
+            ['case-studies/hospital-lidar-scanning-vps-navigation-kerala.html', ['Digital Engineering & Documentation', '/solutions/digital-engineering-and-documentation.html']],
         ],
     },
     {

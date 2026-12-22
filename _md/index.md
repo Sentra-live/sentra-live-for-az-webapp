@@ -657,6 +657,26 @@ Our latest blogs, case studies and company news on IoT monitoring, real projects
 
 [
 
+![Visual Positioning System (VPS): How 3D Scanning Enables Indoor and Outdoor Navigation](https://sentratech.in/image/blogs/banners/blogs_visual-positioning-system-vps-indoor-outdoor-navigation.webp)
+
+Blog
+
+Digital Twin
+
+#### Visual Positioning System (VPS): How 3D Scanning Enables Indoor and Outdoor Navigation
+
+](https://sentratech.in/blogs/visual-positioning-system-vps-indoor-outdoor-navigation.html) [
+
+![Hospital LiDAR Scanning for Indoor and Outdoor VPS Navigation in Kerala](https://sentratech.in/image/case-studies/banners/case_studies_hospital-lidar-scanning-vps-navigation-kerala.webp)
+
+Case Study
+
+Digital Twin
+
+#### Hospital LiDAR Scanning for Indoor and Outdoor VPS Navigation in Kerala
+
+](https://sentratech.in/case-studies/hospital-lidar-scanning-vps-navigation-kerala.html) [
+
 ![Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction](https://sentratech.in/image/articles/article_digital-twin-in-construction-pre-to-post-construction.webp)
 
 Article
@@ -986,6 +1006,26 @@ Structural Health
 #### Continuous Building Monitoring with IoT Sensors: What Actually Gets Measured
 
 ](https://sentratech.in/blogs/continuous-building-shm-iot-sensors.html) [
+
+![Visual Positioning System (VPS): How 3D Scanning Enables Indoor and Outdoor Navigation](https://sentratech.in/image/blogs/banners/blogs_visual-positioning-system-vps-indoor-outdoor-navigation.webp)
+
+Blog
+
+Digital Twin
+
+#### Visual Positioning System (VPS): How 3D Scanning Enables Indoor and Outdoor Navigation
+
+](https://sentratech.in/blogs/visual-positioning-system-vps-indoor-outdoor-navigation.html) [
+
+![Hospital LiDAR Scanning for Indoor and Outdoor VPS Navigation in Kerala](https://sentratech.in/image/case-studies/banners/case_studies_hospital-lidar-scanning-vps-navigation-kerala.webp)
+
+Case Study
+
+Digital Twin
+
+#### Hospital LiDAR Scanning for Indoor and Outdoor VPS Navigation in Kerala
+
+](https://sentratech.in/case-studies/hospital-lidar-scanning-vps-navigation-kerala.html) [
 
 ![Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction](https://sentratech.in/image/articles/article_digital-twin-in-construction-pre-to-post-construction.webp)
 
@@ -1711,6 +1751,26 @@ Articles on IoT adoption, infrastructure monitoring, AI and automation, with pra
 [View All Articles](https://sentratech.in/resources.html#articles)
 
 [
+
+![Visual Positioning System (VPS): How 3D Scanning Enables Indoor and Outdoor Navigation](https://sentratech.in/image/blogs/banners/blogs_visual-positioning-system-vps-indoor-outdoor-navigation.webp)
+
+Digital Twin
+
+#### Visual Positioning System (VPS): How 3D Scanning Enables Indoor and Outdoor Navigation
+
+Digital Twin · Dec 22, 2026
+
+](https://sentratech.in/blogs/visual-positioning-system-vps-indoor-outdoor-navigation.html) [
+
+![Hospital LiDAR Scanning for Indoor and Outdoor VPS Navigation in Kerala](https://sentratech.in/image/case-studies/banners/case_studies_hospital-lidar-scanning-vps-navigation-kerala.webp)
+
+Digital Twin
+
+#### Hospital LiDAR Scanning for Indoor and Outdoor VPS Navigation in Kerala
+
+Digital Twin · Dec 22, 2026
+
+](https://sentratech.in/case-studies/hospital-lidar-scanning-vps-navigation-kerala.html) [
 
 ![Digital Twin in Construction: Building Intelligence from Pre-Construction to Post-Construction](https://sentratech.in/image/articles/article_digital-twin-in-construction-pre-to-post-construction.webp)
 

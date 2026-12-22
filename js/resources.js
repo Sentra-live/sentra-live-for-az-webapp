@@ -9,6 +9,18 @@
     var RESOURCES = [
         // ---------- Blogs ----------
         {
+            id: 'blog-visual-positioning-system-vps-indoor-outdoor-navigation',
+            title: 'Visual Positioning System (VPS): How 3D Scanning Enables Indoor and Outdoor Navigation',
+            excerpt: 'What a visual positioning system is, why GPS fails indoors, how VPS matches a camera view to a 3D map, and how handheld LiDAR scanning builds that map for hospitals, airports and campuses.',
+            category: 'Digital Twin',
+            color: 'orange',
+            type: 'blogs',
+            date: '22 Dec 2026',
+            image: './image/blogs/banners/blogs_visual-positioning-system-vps-indoor-outdoor-navigation.webp',
+            link: './blogs/visual-positioning-system-vps-indoor-outdoor-navigation.html',
+            featured: true
+        },
+        {
             id: 'blog-non-destructive-testing-of-concrete-rebound-hammer-upv',
             title: 'Non-Destructive Testing of Concrete: Rebound Hammer, UPV and Other NDT Tests Explained',
             excerpt: 'How the rebound hammer and ultrasonic pulse velocity tests work, how to read the results against IS codes, and when to add cover meter, half-cell, carbonation and core tests.',
@@ -358,6 +370,18 @@
         },
 
         // ---------- Case Studies ----------
+        {
+            id: 'cs-hospital-lidar-scanning-vps-navigation-kerala',
+            title: 'Hospital LiDAR Scanning for Indoor and Outdoor VPS Navigation in Kerala',
+            excerpt: 'Lixel K2 scanner rental, two days of LiDAR scanning and VPS data support for a Kerala firm building indoor and outdoor navigation for a hospital.',
+            category: 'Digital Twin',
+            color: 'orange',
+            type: 'case-studies',
+            date: '22 Dec 2026',
+            image: './image/case-studies/banners/case_studies_hospital-lidar-scanning-vps-navigation-kerala.webp',
+            link: './case-studies/hospital-lidar-scanning-vps-navigation-kerala.html',
+            featured: true
+        },
         {
             id: 'cs-apcrda-digital-twin-facility-management',
             title: 'APCRDA Digital Twin and Facility Management: Real-Time Asset Tracking and Centralised Oversight',
