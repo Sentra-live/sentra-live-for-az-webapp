@@ -53,7 +53,7 @@ Instead of buying a scanner for one project, the client rented an [XGRIDS Lixel 
 
 #### 02. Two days of scanning by a Sentra surveying expert
 
-Sentra assigned a surveying expert to the project, who guided the client's team and carried out the scanning on site over two days, covering indoor areas and the outdoor campus. Because the K2 captures while the operator walks, routes through corridors, lobbies and outdoor paths were recorded as continuous walks, without tripods or targets in the way of people using the hospital.
+Sentra assigned a surveying expert to the project, who guided the client's team and carried out the scanning on site over two days, covering indoor areas and the outdoor campus. Our surveyor planned the scan routes with the client, set up RTK for the outdoor capture, and checked coverage on site. Because the K2 captures while the operator walks, routes through corridors, lobbies and outdoor paths were recorded as continuous walks, without tripods or targets in the way of people using the hospital.
 
 #### 03. Solution support for VPS
 
