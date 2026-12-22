@@ -5,7 +5,7 @@
 Published: 2026-12-22  
 Source: https://sentratech.in/case-studies/hospital-lidar-scanning-vps-navigation-kerala.html
 
-A Kerala-based firm developing a visual positioning system (VPS) for hospital wayfinding needed an accurate 3D capture of the hospital, inside and out. Sentra supplied a Lixel K2 handheld LiDAR scanner on rental, carried out two days of scanning, and supported the team with the data their VPS needed for indoor and outdoor navigation.
+A Kerala-based firm developing a visual positioning system (VPS) for hospital wayfinding needed an accurate 3D capture of the hospital, inside and out. Sentra supplied a Lixel K2 handheld LiDAR scanner on rental, assigned a surveying expert who guided the capture and scanned the hospital over two days, and supported the team with the data their VPS needed for indoor and outdoor navigation.
 
 Hospitals are some of the hardest buildings to find your way around. Patients and visitors arrive anxious and in a hurry, campuses grow block by block over the years, and the route from the gate to a particular OPD, lab or ward is rarely obvious. Phone navigation gets people to the hospital, then stops being useful at the entrance, because GPS does not work reliably indoors.
 
@@ -27,7 +27,7 @@ Sentra (Clove Technologies)
 
 What we provided
 
-Lixel K2 rental 2 days of scanning VPS data support Indoor + outdoor
+Lixel K2 rental 2 days of expert scanning VPS data support Indoor + outdoor
 
 Goal
 
@@ -51,9 +51,9 @@ A VPS is only as good as the 3D map behind it. The client needed a capture of th
 
 Instead of buying a scanner for one project, the client rented an [XGRIDS Lixel K2](https://sentratech.in/products/lixel-k2.html) from Sentra, an official XGRIDS reseller in India. The K2 is a 1.2 kg handheld SLAM LiDAR scanner that captures up to 200,000 points per second, with three cameras for imagery and an onboard RTK module for georeferencing outdoors.
 
-#### 02. Two days of scanning
+#### 02. Two days of scanning by a Sentra surveying expert
 
-The hospital was scanned over two days, covering indoor areas and the outdoor campus. Because the K2 captures while the operator walks, routes through corridors, lobbies and outdoor paths were recorded as continuous walks, without tripods or targets in the way of people using the hospital.
+Sentra assigned a surveying expert to the project, who guided the client's team and carried out the scanning on site over two days, covering indoor areas and the outdoor campus. Because the K2 captures while the operator walks, routes through corridors, lobbies and outdoor paths were recorded as continuous walks, without tripods or targets in the way of people using the hospital.
 
 #### 03. Solution support for VPS
 
@@ -83,7 +83,7 @@ The client completed the hospital capture within the two-day window, without buy
 
 - **Agree data needs before going on site.** Confirm the formats, imagery and coordinate system the VPS platform expects.
 
-- **Rent when the need is project-based.** For a one-off capture, renting a scanner with operator support can make more sense than buying one.
+- **Rent when the need is project-based.** For a one-off capture, renting a scanner together with an experienced surveyor to plan and carry out the capture can make more sense than buying one and learning on the job.
 
 Related service [Digital Engineering & Documentation ](https://sentratech.in/solutions/digital-engineering-and-documentation.html)
 
