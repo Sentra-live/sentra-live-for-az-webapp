@@ -73,7 +73,7 @@ export const PILLARS = {
         engineer: 'Talk to an SHM Engineer',
         seo: {
             title: 'Bridge Health Monitoring System India | Sentra',
-            description: 'Bridge monitoring system for highway and railway bridges in India: strain, tilt, displacement and vibration sensors with real-time alerts and engineering reports.',
+            description: 'Bridge monitoring for highway and railway bridges in India: strain, tilt, displacement and vibration sensors with real-time alerts and engineering reports.',
             subtitle: {
                 from: /<p>Continuous displacement, strain and inclination monitoring for bridges and highway structures to detect structural degradation before it becomes critical.<\/p>/,
                 to: '<p>A bridge monitoring system that tracks displacement, strain, tilt and vibration continuously, so you know how your bridge is behaving between inspections.</p>',
@@ -129,7 +129,7 @@ export const PILLARS = {
         engineer: 'Talk to a Geotechnical Engineer',
         seo: {
             title: 'Geotechnical Monitoring Services India | Sentra',
-            description: 'Geotechnical monitoring services in India: inclinometers, piezometers, settlement and vibration monitoring with Amber/Red alerts for excavations, tunnels, slopes and dams.',
+            description: 'Geotechnical monitoring in India: inclinometers, piezometers, settlement and vibration sensors with Amber/Red alerts for excavations, tunnels, slopes, dams.',
             subtitle: {
                 from: /<p class="sol-hero-subtitle">Ground-level intelligence that keeps projects safe and on schedule: real-time\s+settlement, slope stability, and piezometric data from sub-millimetre precision instruments.<\/p>/,
                 to: '<p class="sol-hero-subtitle">Geotechnical monitoring services that keep projects safe and on schedule: real-time settlement, slope stability and piezometric data from sub-millimetre precision instruments.</p>',
@@ -183,7 +183,7 @@ export const PILLARS = {
         engineer: 'Talk to an Engineer',
         seo: {
             title: 'Infrastructure Digital Twin Services in India | Sentra',
-            description: 'Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data bound to each component, for bridges, railways and substations.',
+            description: 'Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data on each component, for bridges, railways and substations.',
             subtitle: {
                 from: /<p class="sol-hero-subtitle">A living digital replica of your physical assets, integrating BIM, IoT sensor\s+data, and predictive analytics to enable real-time visibility, simulation, and smarter decisions.<\/p>/,
                 to: '<p class="sol-hero-subtitle">Digital twins for bridges, railways and substations in India: measured reality capture, BIM and live IoT sensor data in one model of your asset.</p>',
@@ -237,7 +237,7 @@ export const PILLARS = {
         engineer: 'Talk to an Engineer',
         seo: {
             title: 'Industrial Vibration & Condition Monitoring | Sentra',
-            description: 'Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with predictive maintenance alerts.',
+            description: 'Industrial condition monitoring: wireless vibration, temperature and current sensors for pumps, motors, compressors and transformers, with predictive alerts.',
             subtitle: {
                 from: /<p>Asset health, predictive maintenance and equipment vibration monitoring for power plants, refineries and process industries.<\/p>/,
                 to: '<p>Vibration and condition monitoring that detects equipment deterioration before failure disrupts operations in power plants, refineries and process industries.</p>',

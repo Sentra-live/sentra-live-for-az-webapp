@@ -1,6 +1,6 @@
 # Infrastructure Digital Twin Services in India | Sentra
 
-> Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data bound to each component, for bridges, railways and substations.
+> Infrastructure digital twins in India, built from LiDAR and drone capture with live IoT sensor data on each component, for bridges, railways and substations.
 
 Source: https://sentratech.in/solutions/digital-twin.html
 

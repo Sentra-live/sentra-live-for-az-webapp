@@ -1,6 +1,6 @@
 # Geotechnical Monitoring Services India | Sentra
 
-> Geotechnical monitoring services in India: inclinometers, piezometers, settlement and vibration monitoring with Amber/Red alerts for excavations, tunnels, slopes and dams.
+> Geotechnical monitoring in India: inclinometers, piezometers, settlement and vibration sensors with Amber/Red alerts for excavations, tunnels, slopes, dams.
 
 Source: https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html
 
