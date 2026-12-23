@@ -108,10 +108,15 @@ app.use((req, res, next) => {
 // Serve static files from src directory
 app.use(express.static(path.join(__dirname)));
 
-// OpenRouter Configuration
+// Primary AI endpoint: self-hosted Amu (vision-capable). Key comes from AMU_API_KEY.
+const AMU_API_URL = 'https://amu.sentratech.in/v1/chat/completions';
+const AMU_MODEL_NAME = 'amu-4b:v3.7';
+const AMU_TIMEOUT_MS = 30000; // then fall back to OpenRouter
+
+// Fallback: OpenRouter Configuration
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY || "";
 const OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions";
-const MODEL_NAME = "nvidia/nemotron-3-nano-30b-a3b:free";
+const MODEL_NAME = "nvidia/nemotron-3.5-super-vl:free"; // same fallback model as index.js
 
 // Simple rate limiter for Gemini API
 const rateLimitStore = {};
@@ -1494,17 +1499,57 @@ app.get('/api/health', (req, res) => {
   });
 });
 
+// Builds the user turn. With an image it uses the OpenAI content-array format.
+function buildChatMessages(message, file, withImage) {
+  const prompt = `${SYSTEM_INSTRUCTION}\n\nUser query: ${message}`;
+  const hasImage = !!file?.data && /^image\/[a-z0-9.+-]+$/i.test(file.mimeType || '');
+  if (!hasImage) return [{ role: 'user', content: prompt }];
+  // The fallback model is text-only, so tell it the image is missing instead of letting it guess.
+  if (!withImage) return [{ role: 'user', content: `${prompt}\n\n[The user attached an image, but image analysis is temporarily unavailable. Say so.]` }];
+  return [{
+    role: 'user',
+    content: [
+      { type: 'text', text: prompt },
+      { type: 'image_url', image_url: { url: `data:${file.mimeType};base64,${file.data}` } }
+    ]
+  }];
+}
+
+// Returns the reply text, or null on any failure so the caller can fall back.
+async function askAmu(apiKey, message, file) {
+  if (!apiKey) {
+    console.warn('Chat: AMU_API_KEY not set, using OpenRouter');
+    return null;
+  }
+  try {
+    const res = await fetch(AMU_API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
+      body: JSON.stringify({ model: AMU_MODEL_NAME, messages: buildChatMessages(message, file, true) }),
+      signal: AbortSignal.timeout(AMU_TIMEOUT_MS)
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+    const text = (await res.json()).choices?.[0]?.message?.content;
+    if (!text?.trim()) throw new Error('empty response');
+    return text;
+  } catch (e) {
+    console.warn('Chat: Amu failed, falling back to OpenRouter:', e.message || e);
+    return null;
+  }
+}
+
 // Chat Endpoint
 app.post('/api/chat', async (req, res) => {
   try {
-    const { message } = req.body;
+    const { message, file } = req.body;
 
     if (!message) {
       return res.status(400).json({ error: 'Message is required' });
     }
 
-    // Construct the prompt with system instruction
-    const fullPrompt = `${SYSTEM_INSTRUCTION}\n\nUser query: ${message}`;
+    // Try Amu first, then fall back to OpenRouter
+    const amuText = await askAmu(process.env.AMU_API_KEY, message, file);
+    if (amuText) return res.json({ response: amuText, message: amuText, provider: 'amu' });
 
     // Call OpenRouter API with retry logic
     const apiCall = async () => {
@@ -1518,12 +1563,7 @@ app.post('/api/chat', async (req, res) => {
         },
         body: JSON.stringify({
           model: MODEL_NAME,
-          messages: [
-            {
-              role: 'user',
-              content: fullPrompt
-            }
-          ]
+          messages: buildChatMessages(message, file, false)
         })
       });
 

@@ -10,7 +10,8 @@
  * - POST /api/newsletter     Newsletter subscribe → Google Sheet
  *
  * Required Worker Secrets (set via `wrangler secret put`):
- * - OPENROUTER_API_KEY
+ * - AMU_API_KEY           Primary AI endpoint
+ * - OPENROUTER_API_KEY    Fallback AI endpoint
  * - GOOGLE_SERVICE_ACCOUNT_EMAIL
  * - GOOGLE_PRIVATE_KEY
  *
@@ -21,8 +22,14 @@
 
 // ─── Config ────────────────────────────────────────────────────────────────────
 
+// Primary AI endpoint: self-hosted Amu (vision-capable). Key comes from AMU_API_KEY.
+const AMU_API_URL = 'https://amu.sentratech.in/v1/chat/completions';
+const AMU_MODEL_NAME = 'amu-4b:v3.7';
+const AMU_TIMEOUT_MS = 30000; // then fall back to OpenRouter
+
+// Fallback endpoint - OpenRouter (used when Amu is unavailable)
 const OPENROUTER_API_URL = 'https://openrouter.ai/api/v1/chat/completions';
-const MODEL_NAME = 'nvidia/nemotron-3-super-120b-a12b:free'; // verified live via OpenRouter's /api/v1/models - 1M context, ~12B active params (MoE), high usage/availability
+const MODEL_NAME = 'nvidia/nemotron-3.5-super-vl:free'; // fallback only. Previous model (nemotron-3-super-120b-a12b:free) was removed from OpenRouter in 2026; this one checked against /api/v1/models on 2026-12-23
 const RATE_LIMIT_REQUESTS = 60;
 const RATE_LIMIT_WINDOW = 60000;
 
@@ -347,11 +354,51 @@ async function handleHealth() {
     });
 }
 
+// Builds the user turn. With an image it uses the OpenAI content-array format.
+function buildChatMessages(message, file, withImage) {
+    const prompt = `${SYSTEM_INSTRUCTION}\n\nUser query: ${message}`;
+    const hasImage = !!file?.data && /^image\/[a-z0-9.+-]+$/i.test(file.mimeType || '');
+    if (!hasImage) return [{ role: 'user', content: prompt }];
+    // The fallback model is text-only, so tell it the image is missing instead of letting it guess.
+    if (!withImage) return [{ role: 'user', content: `${prompt}\n\n[The user attached an image, but image analysis is temporarily unavailable. Say so.]` }];
+    return [{
+        role: 'user',
+        content: [
+            { type: 'text', text: prompt },
+            { type: 'image_url', image_url: { url: `data:${file.mimeType};base64,${file.data}` } }
+        ]
+    }];
+}
+
+// Returns the reply text, or null on any failure so the caller can fall back.
+async function askAmu(apiKey, message, file) {
+    if (!apiKey) {
+        console.warn('Chat: AMU_API_KEY not set, using OpenRouter');
+        return null;
+    }
+    try {
+        const res = await fetch(AMU_API_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
+            body: JSON.stringify({ model: AMU_MODEL_NAME, messages: buildChatMessages(message, file, true) }),
+            signal: AbortSignal.timeout(AMU_TIMEOUT_MS)
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+        const text = (await res.json()).choices?.[0]?.message?.content;
+        if (!text?.trim()) throw new Error('empty response');
+        return text;
+    } catch (e) {
+        console.warn('Chat: Amu failed, falling back to OpenRouter:', e.message || e);
+        return null;
+    }
+}
+
 async function handleChat(request, env) {
-    let message;
+    let message, file;
     try {
         const body = await request.json();
         message = body.message;
+        file = body.file;
     } catch (e) {
         console.error('Chat: failed to parse request body:', e.message);
         return jsonRes({ error: 'Invalid request body' }, 400);
@@ -359,8 +406,12 @@ async function handleChat(request, env) {
 
     if (!message || !String(message).trim()) return jsonRes({ error: 'Message is required' }, 400);
 
+    const amuText = await askAmu(env.AMU_API_KEY, message, file);
+    if (amuText) return jsonRes({ response: amuText, message: amuText, provider: 'amu' });
+
+    // Fallback to OpenRouter
     const OPENROUTER_API_KEY = env.OPENROUTER_API_KEY;
-    if (!OPENROUTER_API_KEY) return jsonRes({ error: 'Missing OpenRouter API key' }, 401);
+    if (!OPENROUTER_API_KEY) return jsonRes({ error: 'AI service unavailable and no fallback configured' }, 503);
 
     try {
         const data = await retryWithBackoff(async () => {
@@ -374,7 +425,7 @@ async function handleChat(request, env) {
                 },
                 body: JSON.stringify({
                     model: MODEL_NAME,
-                    messages: [{ role: 'user', content: `${SYSTEM_INSTRUCTION}\n\nUser query: ${message}` }]
+                    messages: buildChatMessages(message, file, false)
                 })
             });
             if (!res.ok) {
@@ -390,7 +441,8 @@ async function handleChat(request, env) {
 
         if (data.choices?.[0]?.message) {
             const text = data.choices[0].message.content;
-            return jsonRes({ response: text, message: text });
+            console.log('Chat: OpenRouter (fallback) responded successfully');
+            return jsonRes({ response: text, message: text, provider: 'openrouter' });
         }
         console.error('Chat: unexpected OpenRouter response:', JSON.stringify(data).slice(0, 500));
         return jsonRes({ error: 'Unexpected response from AI service' }, 502);
