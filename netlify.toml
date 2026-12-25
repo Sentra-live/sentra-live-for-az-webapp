@@ -71,7 +71,7 @@
     X-Content-Type-Options = "nosniff"
     X-XSS-Protection = "1; mode=block"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=(self)"
     # Points agents at the site map written for them. RFC 8288; the llms-txt
     # relation is not IANA-registered, so treat it as a hint, not a contract.
     Link = "</llms.txt>; rel=\"llms-txt\""
