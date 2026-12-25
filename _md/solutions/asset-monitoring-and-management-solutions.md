@@ -1,6 +1,6 @@
 # Asset Monitoring & Management Solutions in India | Sentra
 
-> Asset monitoring and management in India: IoT sensors and live dashboards for manufacturing, utility and mining assets, with predictive maintenance alerts.
+> Asset monitoring and management in India: IoT sensors and live dashboards for manufacturing, utility and mining assets, with early condition alerts.
 
 Source: https://sentratech.in/solutions/asset-monitoring-and-management-solutions.html
 
@@ -10,7 +10,7 @@ Manufacturing Water Treatment Energy & Utilities Mining Ports
 
 ## Asset Monitoring & Management in India
 
-Real-time asset health, predictive failure alerts and lifecycle dashboards across every site you operate in India.
+Real-time asset health, early condition alerts and lifecycle dashboards across every site you operate in India.
 
 [Connect with Our Expert ](https://sentratech.in/monitoring-assessment.html?asset=industrial&amp;source=asset-monitoring-and-management-solutions) [Explore Solution](#sol-overview)
 
@@ -18,13 +18,13 @@ What We Do
 
 ## Real-Time Monitoring Across Every Asset
 
-Sentra's IoT-native asset monitoring platform connects your physical assets to a cloud analytics layer that predicts failures, optimises maintenance, and extends equipment life. It is built as a real-time infrastructure monitoring system first: every sensor reading reaches the dashboard as it happens, not on a batch schedule, so a developing fault shows up while there is still time to act on it.
+Sentra's IoT-native asset monitoring platform connects your physical assets to a cloud analytics layer that flags unusual behaviour early, so you can plan maintenance and extend equipment life. It is built as a real-time infrastructure monitoring system first: every sensor reading reaches the dashboard as it happens, not on a batch schedule, so a developing fault shows up while there is still time to act on it.
 
 ### From Reactive Repairs to Planned Maintenance
 
 Most industrial and infrastructure operations still manage equipment reactively by maintaining on fixed schedules or responding to failures after they happen. Both approaches are wasteful: scheduled maintenance replaces components before they are worn, and reactive repair means unplanned downtime at the worst possible time.
 
-Sentra's Asset Monitoring and Management solution deploys IoT sensors, including vibration, temperature, pressure, flow, power, and environmental, on critical assets, transmits data continuously via edge-processing gateways, and presents real-time health status, trend analysis, and predictive maintenance alerts through a multi-asset dashboard accessible from any device. Our platform integrates with your existing CMMS, ERP and SCADA systems, so your maintenance team sees condition data next to the records it already has, and can plan work around the actual condition of each asset.
+Sentra's Asset Monitoring and Management solution deploys IoT sensors, including vibration, temperature, pressure, flow, power, and environmental, on critical assets, transmits data continuously via edge-processing gateways, and presents real-time health status, trend analysis, and early condition alerts through a multi-asset dashboard accessible from any device. Our platform integrates with your existing CMMS, ERP and SCADA systems, so your maintenance team sees condition data next to the records it already has, and can plan work around the actual condition of each asset.
 
 This is what separates an IoT solution built for infrastructure from a generic industrial-IoT platform retrofitted onto it: the sensor types, mounting hardware, communication protocols and alert thresholds are chosen for bridges, dams, pump houses and industrial plant specifically, not adapted from a consumer or factory-floor product.
 
@@ -114,7 +114,7 @@ Continuous asset health
 
 ![Asset monitoring dashboard with real-time KPIs](https://sentratech.in/image/solutions/showcase/asset%20monitoring/Asset%20monitoring%20dashboard%20with%20real-time%20KPIs.webp)
 
-**Asset monitoring dashboard** Health status, trends and predictive maintenance alerts on any device.
+**Asset monitoring dashboard** Health status, trends and condition alerts on any device.
 
 Asset Monitoring Resources
 
@@ -346,15 +346,15 @@ Gateways process readings at the edge and transmit them continuously to the clou
 
 03 · Analyse
 
-### Health scores & prediction
+### Health scores & early warning
 
-Composite health scores, trend analysis and predictive models flag deterioration early.
+Composite health scores, trend analysis and anomaly detection flag deterioration early.
 
 04 · Act
 
 ### Alerts & integrations
 
-Predictive maintenance alerts reach your team on any device and flow into CMMS, ERP and SCADA.
+Condition alerts reach your team on any device and flow into CMMS, ERP and SCADA.
 
 Process
 
@@ -408,7 +408,7 @@ When thresholds are breached, alerts are delivered via dashboard, SMS, and email
 
 ### Lifecycle Reporting
 
-Periodic reports track asset health trends, alert frequency, maintenance actions taken, and remaining useful life projections by supporting capital planning and maintenance strategy optimisation.
+Periodic reports track asset health trends, alert frequency, maintenance actions taken, and condition trends, supporting capital planning and maintenance strategy optimisation.
 
 01 / 06
 
@@ -426,9 +426,9 @@ Asset monitoring dashboard with real-time KPIs
 
 IoT Sensor Network
 
-![Predictive Analytics](https://sentratech.in/image/solutions/showcase/asset%20monitoring/Predictive%20Analytics.webp)
+![Condition Analytics](https://sentratech.in/image/solutions/showcase/asset%20monitoring/Predictive%20Analytics.webp)
 
-Predictive Analytics
+Condition Analytics
 
 ![Real-time Dashboards](https://sentratech.in/image/solutions/showcase/asset%20monitoring/Real-time%20Dashboards.webp)
 
@@ -460,7 +460,7 @@ Continuous health monitoring identifies deterioration before it causes failure b
 
 ### Predictive Maintenance
 
-Machine learning models trained on your assets' sensor signatures predict failure modes and remaining useful life: moving maintenance from time-based schedules to condition-driven precision.
+Machine learning learns how each asset normally behaves and flags what changes, so maintenance moves from fixed schedules to the actual condition of the equipment.
 
 ### Extend Equipment Lifecycle
 
@@ -480,11 +480,11 @@ Monitor assets across multiple plants and sites from a single dashboard, enablin
 
 ### Data-Driven Capital Planning
 
-Accurate remaining useful life estimates and asset health trends provide the engineering basis for capital replacement planning by replacing guesswork with data-backed investment decisions.
+Asset health trends and condition history give you an engineering basis for capital replacement planning, in place of guesswork.
 
 [ Next step
 
-### See predictive monitoring on your equipment
+### See condition monitoring on your equipment
 
 Request a Demo ](https://sentratech.in/monitoring-assessment.html?asset=industrial&amp;source=asset-monitoring-and-management-solutions)
 
@@ -512,13 +512,13 @@ Time-based maintenance replaces bearings, seals, and components that are often p
 
 ### Safety Hazards from Failure
 
-Catastrophic mechanical failures: burst pipelines, seized bearings, overheated motors: create serious safety hazards for operating staff. Predictive monitoring prevents the conditions that lead to these events.
+Catastrophic mechanical failures: burst pipelines, seized bearings, overheated motors: create serious safety hazards for operating staff. Condition monitoring gives early warning, so your team can act before a fault becomes dangerous.
 
 4. 04
 
 ### High Spare Parts Inventory Cost
 
-Without condition data, maintenance teams hold excessive spare parts inventory as insurance against unexpected failures. Predictive monitoring enables just-in-time parts procurement based on forecast needs.
+Without condition data, maintenance teams hold excessive spare parts inventory as insurance against unexpected failures. Condition monitoring shows which assets are deteriorating, so parts can be ordered when they are needed.
 
 5. 05
 
@@ -666,7 +666,7 @@ Our platform can monitor a wide range of asset types including: rotating equipme
 
 ##
 
-Alert accuracy improves over time as predictive models learn each asset's specific behaviour. During the initial 4–8 week baseline period, alerts are primarily threshold-based. As the AI models accumulate asset-specific data, predictive alerts typically achieve 70–85% accuracy for failure prediction within a 2–4 week horizon for common rotating equipment failure modes. False alarm rates are actively managed through threshold tuning and model refinement as part of our ongoing support service.
+Alert quality improves as the system learns each asset's normal behaviour. During the initial 4–8 week baseline period, alerts are mainly based on engineering thresholds. After that, anomaly detection also flags changes from the asset's own baseline. Alerts show that something has changed and where to look; they do not forecast a failure date. We manage false alarms through threshold tuning and model refinement as part of our ongoing support service.
 
 ##
 
@@ -680,7 +680,7 @@ Free Consultation Available
 
 ## Connect with Our Asset Expert
 
-Share your asset management challenges and we'll show you exactly how predictive monitoring would work for your equipment and operations, with a live demo and ROI estimate.
+Share your asset management challenges and we'll show you exactly how condition monitoring would work for your equipment and operations, with a live demo and ROI estimate.
 
 - No obligation
 

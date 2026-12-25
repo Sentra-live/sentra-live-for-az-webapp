@@ -111,7 +111,7 @@
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/home.css">
     <link rel="stylesheet" href="./css/home-videos.css">
-    <link rel="stylesheet" href="./css/home-ai.css">
+    <link rel="stylesheet" href="./css/home-ai.css?v=2">
     <link rel="stylesheet" href="./css/solutions-v2.css">
     <link rel="stylesheet" href="./css/chatbot.css">
     <link rel="preload"
@@ -2498,7 +2498,7 @@
                         <h2 class="title-heading intro-heading-compact">From monitoring to maintenance, with AI at every stage</h2>
                     </div>
                     <div class="aim-head-side">
-                        <p class="intro-text-compact mb-0">See what AI does at each stage of an asset’s life, which of our solutions it supports, and where it fits in projects we have worked on.</p>
+                        <p class="intro-text-compact mb-0">What AI does at each stage of an asset’s life, and where it fits in our projects.</p>
                         <div class="link-wrapper">
                             <a href="./technology/ai-in-shm.html">How our AI works, and its limits</a>
                             <i class="fa-solid fa-circle-arrow-right"></i>
@@ -2537,37 +2537,37 @@
                             </div>
                             <div class="aim-copy">
                                 <h3>AI that learns how your structure normally behaves</h3>
-                                <p>Sensors record strain, tilt, vibration and displacement around the clock. AI reads the stream and points engineers to the readings that do not fit.</p>
+                                <p>Sensors record around the clock. AI points engineers to the readings that do not fit.</p>
                                 <ul class="aim-ai">
-                                    <li><strong>Anomaly detection</strong><span>Learns the normal pattern from a structure’s own history and flags what departs from it.</span></li>
-                                    <li><strong>Weather and traffic separation</strong><span>Accounts for temperature and load first, because they move readings more than early damage does.</span></li>
-                                    <li><strong>Alerts engineers can act on</strong><span>Each alert names the component and maps to an engineering threshold.</span></li>
+                                    <li>Spots unusual behaviour</li>
+                                    <li>Separates out weather and traffic effects</li>
+                                    <li>Ties each alert to a component</li>
+                                </ul>
+                                <h4 class="aim-label">Solutions</h4>
+                                <ul class="aim-solutions">
+                                    <li><a href="./solutions/structural-health-monitoring.html">Structural Health Monitoring</a></li>
+                                    <li><a href="./solutions/railway-bridge-monitoring.html">Railway Bridge Monitoring</a></li>
+                                    <li><a href="./solutions/geotechnical-and-foundation-monitoring.html">Geotechnical &amp; Foundation Monitoring</a></li>
+                                    <li><a href="./solutions/construction-vibration-monitoring.html">Construction Vibration Monitoring</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <div class="aim-solutions">
-                            <h4>Solutions</h4>
-                            <ul>
-                                <li><a href="./solutions/structural-health-monitoring.html">Structural Health Monitoring</a></li>
-                                <li><a href="./solutions/railway-bridge-monitoring.html">Railway Bridge Monitoring</a></li>
-                                <li><a href="./solutions/geotechnical-and-foundation-monitoring.html">Geotechnical &amp; Foundation Monitoring</a></li>
-                                <li><a href="./solutions/construction-vibration-monitoring.html">Construction Vibration Monitoring</a></li>
-                            </ul>
-                        </div>
                         <div class="aim-cases" data-count="2">
                             <a class="aim-case" href="./case-studies/structural-health-monitoring-of-highway-bridges.html">
-                                <span class="aim-case-client">Highway bridge</span>
-                                <h4>Structural Health Monitoring of Highway Bridges</h4>
-                                <p>A year of continuous data on a 30-year-old bridge carrying about 55,000 vehicles a day.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>A full year of seasons and traffic is the baseline anomaly detection needs to tell a real change from a hot day.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/highway-bridge.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">Highway bridge</span>
+                                    <h4>Structural Health Monitoring of Highway Bridges</h4>
+                                    <p><strong>Where AI helps:</strong> A year of data is the baseline for telling real change from a hot day.</p>
+                                </div>
                             </a>
                             <a class="aim-case" href="./case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html">
-                                <span class="aim-case-client">Railway bridge</span>
-                                <h4>IoT Monitoring on a 1960s Railway Bridge</h4>
-                                <p>Strain, deflection, vibration and tilt logged at 100 Hz for three months under live trains.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>Anomaly detection can screen every train pass and bring forward the few that need an engineer’s attention.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/railway-iot.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">Railway bridge</span>
+                                    <h4>IoT Monitoring on a 1960s Railway Bridge</h4>
+                                    <p><strong>Where AI helps:</strong> Can screen every train pass and bring forward the few that matter.</p>
+                                </div>
                             </a>
                         </div>
                     </div>
@@ -2579,35 +2579,35 @@
                             </div>
                             <div class="aim-copy">
                                 <h3>AI that finds and measures defects in drone imagery</h3>
-                                <p>Drones reach what inspectors cannot. Computer vision then checks every image the same way, on every visit.</p>
+                                <p>Drones capture the structure. Computer vision checks every image the same way.</p>
                                 <ul class="aim-ai">
-                                    <li><strong>Crack and rust detection</strong><span>Neural networks trained on bridge defects mark cracks and corrosion on the 3D model.</span></li>
-                                    <li><strong>Measurement and severity</strong><span>Crack width and depth are estimated, located by GPS and graded Low, Moderate or Critical.</span></li>
-                                    <li><strong>Scan-to-scan comparison</strong><span>Each scan is compared with the last, so a growing defect stands out.</span></li>
+                                    <li>Detects cracks and rust</li>
+                                    <li>Measures and grades each defect</li>
+                                    <li>Compares every scan with the last</li>
+                                </ul>
+                                <h4 class="aim-label">Solutions</h4>
+                                <ul class="aim-solutions">
+                                    <li><a href="./solutions/bridge-inspection-and-condition-assessment.html">Bridge Inspection &amp; Condition Assessment</a></li>
+                                    <li><a href="./solutions/advanced-non-destructive-testing-ndt.html">Advanced Non-Destructive Testing</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <div class="aim-solutions">
-                            <h4>Solutions</h4>
-                            <ul>
-                                <li><a href="./solutions/bridge-inspection-and-condition-assessment.html">Bridge Inspection &amp; Condition Assessment</a></li>
-                                <li><a href="./solutions/advanced-non-destructive-testing-ndt.html">Advanced Non-Destructive Testing</a></li>
-                            </ul>
-                        </div>
                         <div class="aim-cases" data-count="2">
                             <a class="aim-case" href="./case-studies/bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.html">
-                                <span class="aim-case-client">Indian Railways</span>
-                                <h4>BridgePulse: AI and Drone Bridge Inspection</h4>
-                                <p>Bridges across Andhra Pradesh scanned by drone, with every defect recorded and tracked between visits.</p>
-                                <div class="aim-case-ai"><strong>AI in this project</strong><span>Detects cracks and rust, grades severity and shows engineers which defects are growing.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/bridgepulse.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">Indian Railways</span>
+                                    <h4>BridgePulse: AI and Drone Bridge Inspection</h4>
+                                    <p><strong>AI in this project:</strong> Detects cracks and rust and shows which defects are growing.</p>
+                                </div>
                             </a>
                             <a class="aim-case" href="./case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html">
-                                <span class="aim-case-client">XGRIDS comparison study</span>
-                                <h4>Handheld SLAM vs TLS for Bridge Surveys</h4>
-                                <p>A full bridge survey finished in about 6 hours instead of 7.5 days, within 1 cm of the static scan.</p>
-                                <div class="aim-case-ai"><strong>AI in this study</strong><span>The scanner’s AI pipeline removed about 90% of moving traffic and people from the point cloud.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/slam-bridge.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">XGRIDS comparison study</span>
+                                    <h4>Handheld SLAM vs TLS for Bridge Surveys</h4>
+                                    <p><strong>AI in this study:</strong> Cleared about 90% of moving objects from the scan automatically.</p>
+                                </div>
                             </a>
                         </div>
                     </div>
@@ -2619,36 +2619,36 @@
                             </div>
                             <div class="aim-copy">
                                 <h3>AI narrows the search. Engineering models decide.</h3>
-                                <p>How much life is left is a safety decision, so every step has to be checkable. AI prepares the evidence and proven engineering methods give the answer.</p>
+                                <p>AI prepares the evidence. Proven engineering methods give the answer.</p>
                                 <ul class="aim-ai">
-                                    <li><strong>Cleaner evidence</strong><span>Temperature and traffic effects are separated from the response that matters.</span></li>
-                                    <li><strong>Alerts checked against reality</strong><span>Load tests, known events and inspection findings are used to validate what the AI flags.</span></li>
-                                    <li><strong>Physics-based life estimates</strong><span>Rainflow counting, S-N curves and calibrated finite element models set the residual life.</span></li>
+                                    <li>Cleaner data for engineers</li>
+                                    <li>Alerts checked against load tests</li>
+                                    <li>Residual life from physics-based models</li>
+                                </ul>
+                                <h4 class="aim-label">Solutions</h4>
+                                <ul class="aim-solutions">
+                                    <li><a href="./solutions/fatigue-and-residual-life-assessment.html">Fatigue &amp; Residual Life Assessment</a></li>
+                                    <li><a href="./solutions/bridge-load-testing.html">Bridge Load Testing</a></li>
+                                    <li><a href="./solutions/consulting-and-advisory-services.html">Consulting &amp; Advisory Services</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <div class="aim-solutions">
-                            <h4>Solutions</h4>
-                            <ul>
-                                <li><a href="./solutions/fatigue-and-residual-life-assessment.html">Fatigue &amp; Residual Life Assessment</a></li>
-                                <li><a href="./solutions/bridge-load-testing.html">Bridge Load Testing</a></li>
-                                <li><a href="./solutions/consulting-and-advisory-services.html">Consulting &amp; Advisory Services</a></li>
-                            </ul>
-                        </div>
                         <div class="aim-cases" data-count="2">
                             <a class="aim-case" href="./case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html">
-                                <span class="aim-case-client">Railway bridge</span>
-                                <h4>Residual Life from Live Train Data</h4>
-                                <p>Fatigue index of 0.63 against a limit of 1.0, with 12 to 15 years of residual life estimated.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>With monitoring kept on after the assessment, a flagged change in behaviour can prompt a fresh calculation.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/railway-residual-life.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">Railway bridge</span>
+                                    <h4>Residual Life from Live Train Data</h4>
+                                    <p><strong>Where AI helps:</strong> A flagged change in behaviour can prompt a fresh calculation.</p>
+                                </div>
                             </a>
                             <a class="aim-case" href="./case-studies/railway-bridge-fatigue-life-assessment-load-testing.html">
-                                <span class="aim-case-client">South Central Railway</span>
-                                <h4>Fatigue Life Assessment and Load Testing</h4>
-                                <p>A method for assessing two steel bridges for 25 t axle loads, using sensors, load tests and a calibrated model.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>Load tests give known events to check anomaly alerts against before anyone relies on them.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/railway-fatigue.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">South Central Railway</span>
+                                    <h4>Fatigue Life Assessment and Load Testing</h4>
+                                    <p><strong>Where AI helps:</strong> Load tests give known events to check AI alerts against.</p>
+                                </div>
                             </a>
                         </div>
                     </div>
@@ -2660,42 +2660,43 @@
                             </div>
                             <div class="aim-copy">
                                 <h3>AI findings, shown exactly where they happen</h3>
-                                <p>A digital twin gives each reading, defect and repair a place on the 3D model. AI results stop being rows in a report and become something your team can see.</p>
+                                <p>Every reading, defect and repair gets a place on the 3D model.</p>
                                 <ul class="aim-ai">
-                                    <li><strong>Alerts on the component</strong><span>Sensor channels are tied to model components, so an anomaly opens on the member it concerns.</span></li>
-                                    <li><strong>Defects on the model</strong><span>Detected cracks and rust are overlaid on the 3D structure and kept with its history.</span></li>
-                                    <li><strong>Faster scan to model</strong><span>AI-assisted clean-up strips moving objects from point clouds before modelling starts.</span></li>
+                                    <li>Alerts open on the component</li>
+                                    <li>Defects overlaid on the model</li>
+                                    <li>Faster clean-up from scan to model</li>
+                                </ul>
+                                <h4 class="aim-label">Solutions</h4>
+                                <ul class="aim-solutions">
+                                    <li><a href="./solutions/digital-twin.html">Digital Twin</a></li>
+                                    <li><a href="./solutions/digital-engineering-and-documentation.html">Digital Engineering &amp; Documentation</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <div class="aim-solutions">
-                            <h4>Solutions</h4>
-                            <ul>
-                                <li><a href="./solutions/digital-twin.html">Digital Twin</a></li>
-                                <li><a href="./solutions/digital-engineering-and-documentation.html">Digital Engineering &amp; Documentation</a></li>
-                            </ul>
-                        </div>
                         <div class="aim-cases" data-count="3">
                             <a class="aim-case" href="./case-studies/amaravati-capital-city-digital-twin.html">
-                                <span class="aim-case-client">Amaravati, Andhra Pradesh</span>
-                                <h4>Amaravati Capital City Digital Twin</h4>
-                                <p>Land, BIM, construction, drone, CCTV and IoT data on one map for the city’s command centre.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>With every feed on one map, an anomaly can be read next to the assets and activity around it.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/amaravati.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">Amaravati</span>
+                                    <h4>Amaravati Capital City Digital Twin</h4>
+                                    <p><strong>Where AI helps:</strong> Anomalies can be read next to the assets around them.</p>
+                                </div>
                             </a>
                             <a class="aim-case" href="./case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html">
-                                <span class="aim-case-client">South Central Railway</span>
-                                <h4>Railway Bridge Digital Twin</h4>
-                                <p>A 40.23 m steel span captured by drone and LiDAR, then modelled component by component.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>Defects found in later drone surveys can attach to the exact member they affect.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/railway-twin.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">South Central Railway</span>
+                                    <h4>Railway Bridge Digital Twin</h4>
+                                    <p><strong>Where AI helps:</strong> New defects can attach to the exact member affected.</p>
+                                </div>
                             </a>
                             <a class="aim-case" href="./case-studies/hospital-lidar-scanning-vps-navigation-kerala.html">
-                                <span class="aim-case-client">Hospital, Kerala</span>
-                                <h4>LiDAR Scanning for VPS Navigation</h4>
-                                <p>A working hospital scanned indoors and outdoors in two days, without tripods in corridors.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>The scan is the 3D map the client’s own app needs to match what a phone camera sees and guide visitors.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/hospital-vps.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">Hospital, Kerala</span>
+                                    <h4>LiDAR Scanning for VPS Navigation</h4>
+                                    <p><strong>Where AI helps:</strong> The scan is the map the client’s navigation app matches to.</p>
+                                </div>
                             </a>
                         </div>
                     </div>
@@ -2707,35 +2708,35 @@
                             </div>
                             <div class="aim-copy">
                                 <h3>AI that helps you fix the right thing first</h3>
-                                <p>Monitoring pays off when it changes what gets repaired and when. AI findings feed a maintenance plan based on condition, not only on the calendar.</p>
+                                <p>AI findings feed a plan based on condition, not only on the calendar.</p>
                                 <ul class="aim-ai">
-                                    <li><strong>Priority by severity</strong><span>Graded defects show which repairs come first and which can wait.</span></li>
-                                    <li><strong>Early signs in equipment</strong><span>Vibration and temperature trends reveal bearing wear, imbalance and misalignment.</span></li>
-                                    <li><strong>Follow-up after repair</strong><span>New scans and readings show whether the repair has held.</span></li>
+                                    <li>Ranks repairs by severity</li>
+                                    <li>Shows early signs of equipment wear</li>
+                                    <li>Confirms whether a repair has held</li>
+                                </ul>
+                                <h4 class="aim-label">Solutions</h4>
+                                <ul class="aim-solutions">
+                                    <li><a href="./solutions/predictive-maintenance-condition-monitoring.html">Predictive Maintenance &amp; Condition Monitoring</a></li>
+                                    <li><a href="./solutions/asset-monitoring-and-management-solutions.html">Asset Monitoring &amp; Management</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <div class="aim-solutions">
-                            <h4>Solutions</h4>
-                            <ul>
-                                <li><a href="./solutions/predictive-maintenance-condition-monitoring.html">Predictive Maintenance &amp; Condition Monitoring</a></li>
-                                <li><a href="./solutions/asset-monitoring-and-management-solutions.html">Asset Monitoring &amp; Management</a></li>
-                            </ul>
-                        </div>
                         <div class="aim-cases" data-count="2">
                             <a class="aim-case" href="./case-studies/substation-digital-asset-management-predictive-maintenance.html">
-                                <span class="aim-case-client">TGNPDCL, Telangana</span>
-                                <h4>Bathupally Substation Digital Twin</h4>
-                                <p>Maintenance points, measurements and construction records attached to each piece of equipment.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>Once sensors are added, condition alerts can open on the transformer or gantry they refer to.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/substation.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">TGNPDCL, Telangana</span>
+                                    <h4>Bathupally Substation Digital Twin</h4>
+                                    <p><strong>Where AI helps:</strong> Once sensors are added, alerts can open on the equipment itself.</p>
+                                </div>
                             </a>
                             <a class="aim-case" href="./case-studies/apcrda-digital-twin-facility-management.html">
-                                <span class="aim-case-client">APCRDA, Amaravati</span>
-                                <h4>Digital Twin and Facility Management</h4>
-                                <p>Service requests, work orders and assets on one platform linked to the building model.</p>
-                                <div class="aim-case-ai"><strong>Where AI helps</strong><span>As building systems are connected, early warnings can become planned work orders.</span></div>
-                                <span class="aim-case-more">Read case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                <img src="./image/case-studies/thumbs/apcrda.webp" alt="" width="640" height="400" loading="lazy" decoding="async">
+                                <div class="aim-case-body">
+                                    <span class="aim-case-client">APCRDA, Amaravati</span>
+                                    <h4>Digital Twin and Facility Management</h4>
+                                    <p><strong>Where AI helps:</strong> Early warnings can become planned work orders.</p>
+                                </div>
                             </a>
                         </div>
                     </div>

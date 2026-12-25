@@ -40,45 +40,43 @@ body.lightmode .aim{
 @keyframes aim-in{from{opacity:0;transform:translateY(8px)}}
 
 .aim-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.aim-media{align-self:stretch;min-height:360px;position:relative;border-radius:24px;overflow:hidden}
+.aim-media{align-self:stretch;min-height:340px;position:relative;border-radius:24px;overflow:hidden}
 .aim-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .aim-copy h3{font-size:26px;font-weight:700;line-height:1.25;letter-spacing:-.01em;color:var(--aim-heading);margin:0 0 12px;text-wrap:balance}
 .aim-copy>p{font-size:15px;line-height:1.65;color:var(--aim-text);margin:0 0 22px}
-.aim-ai{list-style:none;margin:0;padding:0}
-.aim-ai li{position:relative;padding:14px 0 14px 30px;border-top:1px solid var(--aim-line)}
-.aim-ai li:last-child{padding-bottom:0}
-.aim-ai li::before{content:"\f00c";font:900 13px/1 "Font Awesome 6 Free";position:absolute;left:2px;top:19px;color:#f48120}
-.aim-ai strong{display:block;font-size:15px;font-weight:700;line-height:1.4;color:var(--aim-heading)}
-.aim-ai span{display:block;font-size:14px;line-height:1.55;color:var(--aim-text);margin-top:2px}
+.aim-ai{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.aim-ai li{position:relative;padding-left:28px;font-size:15px;font-weight:600;line-height:1.45;color:var(--aim-heading)}
+.aim-ai li::before{content:"\f00c";font:900 13px/1 "Font Awesome 6 Free";position:absolute;left:0;top:5px;color:#f48120}
 
-/* Solutions row */
-.aim-solutions{display:flex;align-items:center;gap:12px 20px;margin:32px 0 20px}
-.aim-solutions h4{font-size:15px;font-weight:700;line-height:1.3;color:var(--aim-heading);margin:0;flex-shrink:0}
-.aim-solutions ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.aim .aim-solutions a{display:block;padding:9px 16px;border-radius:50px;border:1px solid var(--aim-line);background:var(--aim-surface);font-size:13px;font-weight:600;line-height:1.3;color:var(--aim-heading);text-decoration:none;transition:border-color .25s ease,color .25s ease}
+/* Solution links */
+.aim-label{font-size:14px;font-weight:600;line-height:1.3;color:var(--aim-text);margin:26px 0 12px;padding-top:22px;border-top:1px solid var(--aim-line)}
+.aim-solutions{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.aim .aim-solutions a{display:block;padding:8px 14px;border-radius:50px;border:1px solid var(--aim-line);background:var(--aim-surface);font-size:13px;font-weight:600;line-height:1.3;color:var(--aim-heading);text-decoration:none;transition:border-color .25s ease,color .25s ease}
 .aim .aim-solutions a:hover{border-color:#f48120;color:var(--aim-link)}
 
-/* Case studies */
-.aim-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+/* Case studies: thumbnail beside text, or on top when there are three */
+.aim-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
 .aim-cases[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
-.aim .aim-case{display:flex;flex-direction:column;padding:26px;border-radius:18px;background:var(--aim-surface);border:1px solid var(--aim-line);color:var(--aim-text);text-decoration:none;transition:border-color .25s ease,box-shadow .25s ease}
-.aim .aim-case:hover{border-color:rgba(244,129,32,.5);box-shadow:0 14px 32px rgba(0,0,0,.12);color:var(--aim-text)}
-.aim-case-client{font-size:13px;font-weight:600;line-height:1.4;margin-bottom:6px}
-.aim-case h4{font-size:18px;font-weight:700;line-height:1.35;color:var(--aim-heading);margin:0 0 8px}
-.aim-case p{font-size:14px;line-height:1.6;color:inherit;margin:0 0 18px}
-.aim-case-ai{margin-top:auto;padding:14px 16px;border-radius:12px;background:rgba(244,129,32,.09);font-size:14px;line-height:1.55}
-.aim-case-ai strong{display:block;font-size:13px;font-weight:700;color:var(--aim-link);margin-bottom:2px}
-.aim-case-ai span{color:var(--aim-heading)}
-body:not(.lightmode) .aim-case-ai span{color:rgba(255,255,255,.88)}
-.aim-case-more{margin-top:18px;font-size:14px;font-weight:600;color:var(--aim-link)}
-.aim-case-more i{font-size:12px;margin-left:6px;transition:transform .25s ease}
-.aim-case:hover .aim-case-more i{transform:translateX(4px)}
+.aim .aim-case{display:grid;grid-template-columns:210px minmax(0,1fr);border-radius:18px;overflow:hidden;background:var(--aim-surface);border:1px solid var(--aim-line);color:var(--aim-text);text-decoration:none;transition:border-color .25s ease}
+.aim .aim-case:hover{border-color:#f48120;color:var(--aim-text)}
+.aim-case img{width:100%;height:100%;min-height:168px;object-fit:cover}
+.aim-case-body{padding:20px 22px;align-self:center}
+.aim-case-client{display:block;font-size:13px;font-weight:500;line-height:1.4;margin-bottom:4px}
+.aim-case h4{font-size:17px;font-weight:700;line-height:1.35;color:var(--aim-heading);margin:0 0 8px}
+.aim-case p{font-size:14px;line-height:1.55;color:inherit;margin:0}
+.aim-case p strong{font-weight:600;color:var(--aim-link)}
+.aim-cases[data-count="3"] .aim-case{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+.aim-cases[data-count="3"] .aim-case img{height:auto;min-height:0;aspect-ratio:2/1}
+.aim-cases[data-count="3"] .aim-case-body{align-self:start}
 
 @media (max-width:991px){
     .aim-head,.aim-main{grid-template-columns:minmax(0,1fr)}
     .aim-main{gap:28px}
     .aim-media{min-height:0;aspect-ratio:16/9}
-    .aim-cases[data-count="3"]{grid-template-columns:minmax(0,1fr)}
+    .aim .aim-cases,.aim .aim-cases[data-count="3"]{grid-template-columns:minmax(0,1fr);gap:14px}
+    .aim-cases[data-count="3"] .aim-case{grid-template-columns:210px minmax(0,1fr);grid-template-rows:auto}
+    .aim-cases[data-count="3"] .aim-case img{height:100%;min-height:150px;aspect-ratio:auto}
+    .aim-cases[data-count="3"] .aim-case-body{align-self:center}
 }
 @media (max-width:767px){
     .aim-tabs{margin-bottom:24px}
@@ -88,9 +86,10 @@ body:not(.lightmode) .aim-case-ai span{color:rgba(255,255,255,.88)}
     .aim-tab-icon .material-symbols-outlined{font-size:20px}
     .aim-media{border-radius:18px}
     .aim-copy h3{font-size:22px}
-    .aim-solutions{flex-direction:column;align-items:flex-start}
-    .aim-cases{grid-template-columns:minmax(0,1fr);gap:14px}
-    .aim .aim-case{padding:20px}
+    .aim .aim-cases .aim-case{grid-template-columns:112px minmax(0,1fr)}
+    .aim-case-body{padding:16px}
+    .aim-case h4{font-size:15px}
+    .aim-case p{font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){
     .aim.is-ready .aim-panel{animation:none}

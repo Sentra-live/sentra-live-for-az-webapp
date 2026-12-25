@@ -40,7 +40,7 @@ Sentra builds the twin from what is actually on site. Drone survey, terrestrial 
 
 Live data sync
 
-Asset Intelligence IoT Monitoring Integration Predictive Analytics
+Asset Intelligence IoT Monitoring Integration Anomaly Detection
 
 ### What It Brings Together
 
@@ -54,9 +54,9 @@ Centralise asset information from design through operations by bringing together
 
 Connect live sensor data from structural, environmental, and operational monitoring systems directly into the Digital Twin by enabling real-time condition visualisation within the 3D model.
 
-#### Predictive Analytics
+#### Anomaly Detection
 
-Machine learning models analyse sensor data streams to predict equipment failure, structural deterioration, and energy performance by enabling proactive intervention and reduced downtime.
+Machine learning flags unusual behaviour in sensor data and shows it on the component it concerns, so engineers can investigate early. Residual life is assessed separately, using engineering models.
 
 #### Facility Management
 
@@ -330,7 +330,7 @@ Live data streams from IoT sensors, including structural, environmental, energy,
 
 ### Analytics & Dashboard Configuration
 
-Alert thresholds, predictive models, and custom dashboards are configured to visualise key performance indicators, operational metrics, and condition data in the 3D model context.
+Alert thresholds, anomaly detection, and custom dashboards are configured to visualise key performance indicators, operational metrics, and condition data in the 3D model context.
 
 ![Validation & User Training](https://sentratech.in/image/solutions/Solutions%20Stages/digital-twin/stage%205.webp)
 
@@ -642,7 +642,7 @@ Can't find what you're looking for? [Contact our team](https://sentratech.in/con
 
 ##
 
-A BIM model is a static digital representation of an asset, capturing geometry, attributes, and relationships as they existed at a point in time. A Digital Twin is a BIM model connected to live data streams from IoT sensors, maintenance systems, and operational records by creating a continuously updated digital representation that mirrors the current real-world state of the physical asset. The Digital Twin enables real-time performance monitoring, anomaly detection, and predictive analytics in the spatial context of the 3D model.
+A BIM model is a static digital representation of an asset, capturing geometry, attributes, and relationships as they existed at a point in time. A Digital Twin is a BIM model connected to live data streams from IoT sensors, maintenance systems, and operational records by creating a continuously updated digital representation that mirrors the current real-world state of the physical asset. The Digital Twin enables real-time performance monitoring, anomaly detection, and condition analysis in the spatial context of the 3D model.
 
 ##
 
@@ -650,7 +650,7 @@ A Digital Twin ingests data from multiple sources: BIM models, IoT sensors (stru
 
 ##
 
-Key benefits include: reduced downtime through real-time anomaly detection and predictive maintenance; improved operational efficiency via optimised resource utilisation and energy management; better capital planning through accurate asset health and lifecycle data; enhanced safety through continuous environmental and structural monitoring; and improved collaboration between design, construction, and operations teams working from a single source of truth.
+Key benefits include: reduced downtime through real-time anomaly detection and condition-based maintenance; improved operational efficiency via optimised resource utilisation and energy management; better capital planning through accurate asset health and lifecycle data; enhanced safety through continuous environmental and structural monitoring; and improved collaboration between design, construction, and operations teams working from a single source of truth.
 
 ##
 
