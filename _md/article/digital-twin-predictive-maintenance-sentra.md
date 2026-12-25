@@ -197,7 +197,7 @@ Several established technologies combine to make this work:
 
 - **Time-series data platforms**: for storing and querying high-frequency telemetry at scale.
 
-- **Analytics and machine learning**: for baselining normal behaviour, detecting anomalies and forecasting failure modes.
+- **Analytics and machine learning**: for baselining normal behaviour, detecting anomalies and helping engineers identify likely failure modes.
 
 - **Integration layers**: secure APIs connecting the twin to SCADA, BMS, CMMS/EAM and ERP systems so insight becomes action.
 
@@ -213,7 +213,7 @@ A bridge is instrumented with an appropriate mix of vibration sensors, accelerom
 
 ##### 2. Industrial Equipment
 
-A pump or motor is monitored for vibration, temperature and power draw. Bearing wear, imbalance or misalignment rarely fails instantly; it develops through detectable stages. A gradual rise in vibration amplitude or energy consumption signals developing deterioration; the twin flags the trend, estimates remaining useful life, and maintenance is scheduled into a planned window rather than triggered by a breakdown at the worst possible time.
+A pump or motor is monitored for vibration, temperature and power draw. Bearing wear, imbalance or misalignment rarely fails instantly; it develops through detectable stages. A gradual rise in vibration amplitude or energy consumption signals developing deterioration; the twin flags the trend, engineers judge how urgent it is, and maintenance is scheduled into a planned window rather than triggered by a breakdown at the worst possible time.
 
 ##### 3. Railway Infrastructure
 
@@ -309,19 +309,19 @@ Sentra brings together the two halves this challenge requires: the digital engin
 
 On the foundation side, Sentra's [digital engineering and documentation](https://sentratech.in/solutions/digital-engineering-and-documentation.html) services cover reality capture, scan-to-BIM and digital twin integration by connecting BIM models to live sensor data and delivering information in line with ISO 19650 so it stays usable across the asset lifecycle.
 
-On the live-data side, Sentra's [asset monitoring and management platform](https://sentratech.in/solutions/asset-monitoring-and-management-solutions.html) is IoT-native: it deploys vibration, temperature, pressure, flow, power and environmental sensors on critical assets, transmits data through edge-processing gateways, and presents real-time health status, trend analysis and predictive maintenance alerts through a multi-asset dashboard. It integrates with existing CMMS, ERP and SCADA systems, including so a monitoring alert can flow straight into a work order rather than sitting on a screen.
+On the live-data side, Sentra's [asset monitoring and management platform](https://sentratech.in/solutions/asset-monitoring-and-management-solutions.html) is IoT-native: it deploys vibration, temperature, pressure, flow, power and environmental sensors on critical assets, transmits data through edge-processing gateways, and presents real-time health status, trend analysis and early condition alerts through a multi-asset dashboard. Our machine learning flags unusual behaviour for engineers to investigate; it does not forecast a failure date from sensor data alone. Where remaining life matters, such as fatigue in a steel bridge, we assess it separately with engineering models. It integrates with existing CMMS, ERP and SCADA systems, including so a monitoring alert can flow straight into a work order rather than sitting on a screen.
 
 This maps directly onto the loop described in this article, following a clear sequence:
 
 Sentra's Approach
 
-Monitor → Understand → Predict → Act
+Monitor → Understand → Prioritise → Act
 
-Complementary capabilities: [structural health monitoring](https://sentratech.in/solutions/structural-health-monitoring.html), [bridge inspection and condition assessment](https://sentratech.in/solutions/bridge-inspection-and-condition-assessment.html), [fatigue and residual life assessment](https://sentratech.in/solutions/fatigue-and-residual-life-assessment.html) and [geotechnical and foundation monitoring](https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html): extend the same predictive philosophy across civil and structural assets, from railway bridges to smart-city infrastructure.
+Complementary capabilities: [structural health monitoring](https://sentratech.in/solutions/structural-health-monitoring.html), [bridge inspection and condition assessment](https://sentratech.in/solutions/bridge-inspection-and-condition-assessment.html), [fatigue and residual life assessment](https://sentratech.in/solutions/fatigue-and-residual-life-assessment.html) and [geotechnical and foundation monitoring](https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html): extend the same condition-based approach across civil and structural assets, from railway bridges to smart-city infrastructure.
 
 ##### The Question Worth Asking
 
-We are collecting asset data, but are we actually using it to predict what happens next? If the answer is uncertain, that is the conversation to have.
+We are collecting asset data, but are we actually using it to decide what to do next? If the answer is uncertain, that is the conversation to have.
 
 This article is for general information and does not constitute engineering, financial or legal advice. Statistics attributed to third parties reflect published research and outcomes vary by context.
 
@@ -333,7 +333,7 @@ It is a dynamic digital representation of a physical asset that combines asset i
 
 ##
 
-It provides the connected environment where live data is contextualised against the asset model and its history, so analytics can establish normal behaviour, detect anomalies, predict likely failure modes, prioritise action, and feed maintenance results back in to keep improving.
+It provides the connected environment where live data is contextualised against the asset model and its history, so analytics can establish normal behaviour, detect anomalies, help identify likely failure modes, prioritise action, and feed maintenance results back in to keep improving.
 
 ##
 
@@ -353,7 +353,7 @@ Commonly vibration, temperature, pressure, flow, power and environmental sensors
 
 ##
 
-They can help anticipate developing failures, detecting deviations from normal behaviour and forecasting likely failure modes and timeframes. Accuracy depends on data quality and model maturity and improves as the system learns each asset; it supports better decisions rather than guaranteeing certainty.
+They can give early warning of developing faults by detecting deviations from normal behaviour, which helps engineers identify likely failure modes and plan action. They do not reliably give an exact failure date. Results depend on data quality and improve as the system learns each asset.
 
 ##
 
@@ -385,7 +385,7 @@ Data quality, legacy-system interoperability, sensor and network reliability, cy
 
 ##
 
-Sentra combines digital engineering (scan-to-BIM, digital twin integration, ISO 19650 information management) with an IoT-native asset monitoring platform: edge-connected sensors, real-time dashboards, predictive alerts, and integration with CMMS/ERP/SCADA: following a Monitor → Understand → Predict → Act approach.
+Sentra combines digital engineering (scan-to-BIM, digital twin integration, ISO 19650 information management) with an IoT-native asset monitoring platform: edge-connected sensors, real-time dashboards, early condition alerts, and integration with CMMS/ERP/SCADA: following a Monitor → Understand → Prioritise → Act approach.
 
 Related service [Infrastructure Digital Twins ](https://sentratech.in/solutions/digital-twin.html)
 
