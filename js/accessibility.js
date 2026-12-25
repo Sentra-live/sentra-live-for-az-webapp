@@ -17,10 +17,10 @@
 
     if (document.getElementById('sentra-a11y')) return;
 
-    const VERSION = '1';
+    const VERSION = '2';
     const HANDS_URL = new URL('accessibility-hands.js?v=' + VERSION, document.currentScript.src).href;
     const ZOOM_MIN = 0.8, ZOOM_MAX = 2, ZOOM_STEP = 0.1;
-    const SCROLL_SPEED = 750; // px per second while pointing
+    const SCROLL_SPEED = 1800; // px per second at full hand travel
     const SNAP = 90;          // px: how far a hand click reaches for a target
     const INTERACTIVE = 'a[href], button, input:not([type=hidden]), select, textarea, summary, label[for], ' +
         '[role=button], [role=link], [role=tab], [role=menuitem], [onclick], [tabindex]:not([tabindex="-1"])';
@@ -37,20 +37,18 @@
     const PALM = '<rect class="skin" x="20" y="32" width="25" height="24" rx="8"/>';
     const FIST = PALM + '<path class="knuckle" d="M26 34v8M32 34v8M38 34v8"/><path class="f" d="M24 47h11"/><path class="knuckle" d="M23 43.7h13"/>';
     const OPEN = PALM + '<path class="f" d="M23 37L20 17M29.5 35L29 11M36 35L37 13M42 37L45 20M24 49L11 36"/>';
-    const POINTING = PALM + FOLDED + '<path class="f" d="M24 36V12M24 47h10"/><path class="cue" d="M50 24V8M44 14l6-6 6 6"/>';
-    const pinch = (close, sign) => PALM + FOLDED +
-        `<path class="f a-index ${close}" d="M24 36V17"/><path class="f a-thumb ${close}" d="M23 48L10 25"/><path class="cue" d="${sign}"/>`;
+    const POINTING = PALM + FOLDED + '<path class="f" d="M24 36V12M24 47h10"/>';
+    const TWO = PALM + '<path class="knuckle" d="M35 34v8M40.5 35v7"/><path class="f" d="M24 36L21 13M30.5 36L33 12M24 47h10"/>';
+    const THREE = PALM + '<path class="knuckle" d="M40.5 35v7"/><path class="f" d="M24 36L19 15M30 36L30 11M36 36L41 14M24 47h10"/>';
     const THUMB = '<circle class="cue a-hold" pathLength="100" cx="32" cy="34" r="29" transform="rotate(-90 32 34)"/>' +
         '<rect class="skin" x="25" y="24" width="23" height="26" rx="8"/><path class="f" d="M31 27H11"/>' +
         '<path class="knuckle" d="M26 32.5h11M26 38h11M26 43.5h11"/>';
 
     const GUIDE = [
-        ['Scroll up', 'Point index finger up', `<g class="a-point">${POINTING}</g>`],
-        ['Scroll down', 'Point index finger down', `<g transform="rotate(180 32 32)"><g class="a-point">${POINTING}</g></g>`],
-        ['Zoom in', 'Spread thumb and index', pinch('', 'M52 8v14M45 15h14')],
-        ['Zoom out', 'Close thumb and index', pinch('a-close', 'M45 15h14')],
-        ['Move pointer', 'Move your open palm', `<g class="a-roam">${OPEN}</g>`],
-        ['Click', 'Open palm, then fist', `<circle class="cue a-tap" cx="32" cy="40" r="25"/><g class="a-fist">${FIST}</g><g class="a-open">${OPEN}</g>`],
+        ['Move pointer', 'Raise one finger and move it', `<g class="a-roam">${POINTING}</g>`],
+        ['Click', 'Close your hand into a fist', `<circle class="cue a-tap" cx="32" cy="40" r="25"/><g class="a-fist">${FIST}</g><g class="a-open">${POINTING}</g>`],
+        ['Scroll', 'Two fingers, move hand up or down', `<g class="a-lift">${TWO}</g><path class="cue" d="M57 27V13M52 18l5-5 5 5M57 37v14M52 46l5 5 5-5"/>`],
+        ['Zoom', 'Three fingers, move hand up or down', `<g class="a-lift">${THREE}</g><path class="cue" d="M57 12v12M51 18h12M51 46h12"/>`],
         ['Previous page', 'Hold thumb to the left', THUMB],
         ['Next page', 'Hold thumb to the right', `<g transform="matrix(-1 0 0 1 64 0)">${THUMB}</g>`]
     ].map(([name, how, art]) =>
@@ -121,18 +119,13 @@ li svg { display: block; width: 84px; height: 84px; margin: 0 auto 4px; overflow
 .cue { stroke: var(--accent); stroke-width: 3.5; }
 li svg * { animation: 2.4s ease-in-out infinite; }
 ul.paused li svg * { animation-play-state: paused; }
-li svg .a-point { animation-name: point; }
-li svg .a-index { transform-origin: 24px 36px; animation-name: index; }
-li svg .a-thumb { transform-origin: 23px 48px; animation-name: thumb; }
-li svg .a-close { animation-direction: reverse; }
+li svg .a-lift { animation-name: lift; animation-duration: 3.2s; }
 li svg .a-roam { animation-name: roam; animation-duration: 3.2s; }
 li svg .a-fist { animation-name: fist; }
 li svg .a-open { animation-name: open; }
 li svg .a-tap { transform-origin: 32px 40px; animation-name: tap; }
 li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-function: linear; }
-@keyframes point { 0%, 100% { transform: translateY(3px); } 50% { transform: translateY(-4px); } }
-@keyframes index { 0%, 15% { transform: rotate(-42deg); } 70%, 100% { transform: rotate(8deg); } }
-@keyframes thumb { 0%, 15% { transform: rotate(0); } 70%, 100% { transform: rotate(-42deg); } }
+@keyframes lift { 0%, 10%, 100% { transform: translateY(0); } 30%, 45% { transform: translateY(-7px); } 70%, 85% { transform: translateY(8px); } }
 @keyframes roam { 0%, 100% { transform: translate(-7px, 3px); } 35% { transform: translate(6px, -4px); } 70% { transform: translate(5px, 4px); } }
 @keyframes fist { 0%, 40% { opacity: 1; } 48%, 92% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes open { 0%, 40% { opacity: 0; } 48%, 92% { opacity: 1; } 100% { opacity: 0; } }
@@ -147,6 +140,11 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 .tabs [aria-selected=true].aim { box-shadow: inset 0 0 0 2px #111; }
 .dock { left: 14px; bottom: 164px; width: 176px; padding: 8px; }
 .dock video { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px; background: #000; transform: scaleX(-1); display: block; }
+.view { position: relative; }
+/* The dark gap in the middle of the bar is the resting zone. */
+.gauge { position: absolute; right: 8px; top: 8px; bottom: 8px; width: 10px; border-radius: 5px; border: 1px solid #111;
+    background: linear-gradient(#fff 44%, #555 44% 56%, #fff 56%); }
+.gauge i { position: absolute; left: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; background: var(--accent); border: 2px solid #111; }
 .dock p { font-size: 13px; padding: 6px 2px; min-height: 48px; }
 .dock .btn { width: 100%; }
 .ring { position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%;
@@ -162,7 +160,7 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 <div class="outline" hidden></div>
 <div class="ring" hidden></div>
 <section class="dock" aria-label="Hand gesture camera" hidden>
-    <video muted playsinline aria-hidden="true"></video>
+    <div class="view"><video muted playsinline aria-hidden="true"></video><div class="gauge" hidden><i></i></div></div>
     <p></p>
     <button class="btn" data-do="hands">Turn camera off</button>
 </section>
@@ -211,7 +209,7 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 
     const $ = selector => root.querySelector(selector);
     const panel = $('.panel'), fab = $('.fab'), menu = $('.menu'), dock = $('.dock');
-    const ring = $('.ring'), outline = $('.outline'), toast = $('.toast'), dockText = $('.dock p');
+    const ring = $('.ring'), outline = $('.outline'), toast = $('.toast'), dockText = $('.dock p'), gauge = $('.gauge');
     const setSwitch = (name, on) => $('.switch[data-do=' + name + ']').setAttribute('aria-checked', on);
 
     let toastTimer;
@@ -247,8 +245,12 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
     let scrollDir = 0, scrollFrame = 0, scrollLast = 0;
     function setScroll(direction) {
         scrollDir = direction;
-        cancelAnimationFrame(scrollFrame);
-        if (!direction) return;
+        if (!direction) {
+            cancelAnimationFrame(scrollFrame);
+            scrollFrame = 0;
+        }
+        // Called for every camera frame: keep a running loop, only change its speed.
+        if (!direction || scrollFrame) return;
         scrollLast = performance.now();
         scrollFrame = requestAnimationFrame(function step(now) {
             const elapsed = Math.min(64, Math.max(0, now - scrollLast));
@@ -307,7 +309,8 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 
     function labelOf(el) {
         const img = el.querySelector('img[alt]');
-        const text = el.getAttribute('aria-label') || el.innerText || el.getAttribute('title') ||
+        const heading = el.querySelector('h1, h2, h3, h4, h5, h6'); // cards: the title is enough
+        const text = el.getAttribute('aria-label') || (heading && heading.innerText) || el.innerText || el.getAttribute('title') ||
             el.getAttribute('placeholder') || (img && img.alt) || '';
         const clean = text.replace(/\s+/g, ' ').trim();
         return clean.length > 60 ? clean.slice(0, 57) + '...' : clean;
@@ -481,11 +484,11 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 
     const HINTS = {
         none: 'Show one hand to the camera',
-        up: 'Scrolling up',
-        down: 'Scrolling down',
-        pinch: 'Zoom: move thumb and index apart or together. Open your hand to finish.',
+        point: 'Moving pointer. Make a fist to click.',
         palm: 'Moving pointer. Make a fist to click.',
-        fist: 'Open your hand to move the pointer',
+        scroll: 'Scroll: raise or lower your hand',
+        zoom: 'Zoom: raise your hand for larger, lower it for smaller',
+        fist: 'Raise one finger to move the pointer',
         left: 'Hold for previous page',
         right: 'Hold for next page'
     };
@@ -498,7 +501,12 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
         navigate,
         pose(pose) {
             dockText.textContent = HINTS[pose];
-            if (pose !== 'palm' && pose !== 'fist' && handPointer) hidePointer();
+            if (!['point', 'palm', 'fist'].includes(pose) && handPointer) hidePointer();
+        },
+        // Shows how far the hand is from its resting height while scrolling or zooming.
+        level(value) {
+            gauge.hidden = value === null;
+            if (value !== null) gauge.firstElementChild.style.top = 50 - value * 42 + '%';
         },
         move: (x, y) => track(x * innerWidth, y * innerHeight, true),
         click(x, y) {
@@ -532,6 +540,7 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
         if (handsRun) handsRun.abort();
         handsRun = null;
         dock.hidden = true;
+        gauge.hidden = true;
         if (handPointer) hidePointer();
         handPointer = false;
     }
