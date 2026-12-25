@@ -81,8 +81,14 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 .fab svg { width: 28px; height: 28px; }
 .panel, .menu, .dock { position: absolute; background: var(--bg); border: 1px solid var(--line); border-radius: 14px;
     box-shadow: 0 12px 40px rgba(0,0,0,.4); pointer-events: auto; }
-.panel { left: 78px; bottom: 12px; width: 320px; max-width: calc(100vw - 90px); max-height: calc(100vh - 24px);
-    overflow-y: auto; padding: 16px; }
+.panel { left: 78px; bottom: 12px; width: 320px; max-width: calc(100vw - 90px); height: min(440px, calc(100vh - 24px));
+    display: flex; flex-direction: column; padding: 12px 16px 0; }
+.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; margin-top: 6px; background: var(--soft); border-radius: 12px; flex: none; }
+.tabs button { min-height: 44px; padding: 4px; background: none; border: 0; border-radius: 9px; font-weight: 600; }
+.tabs [aria-selected=true] { background: var(--accent); color: #111; }
+.tabs [aria-selected=true]:focus-visible { outline-color: var(--fg); }
+.page { flex: 1; min-height: 0; overflow-y: auto; margin: 0 -16px; padding: 4px 16px 16px; }
+.page:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 h2, h3, p, ul { margin: 0; padding: 0; }
 h2 { font-size: 18px; font-weight: 700; }
 h3 { font-size: 14px; font-weight: 600; margin: 16px 0 8px; color: var(--muted); }
@@ -100,7 +106,6 @@ h3 { font-size: 14px; font-weight: 600; margin: 16px 0 8px; color: var(--muted);
 [aria-checked=true] .track { background: #ba5a09; }
 [aria-checked=true] .track::after { transform: translateX(18px); }
 .note { font-size: 13px; color: var(--muted); }
-.block { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 8px; }
 ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 li { background: var(--soft); border-radius: 10px; padding: 8px; text-align: center; font-size: 13px; line-height: 1.3; }
 li b { display: block; font-weight: 700; font-size: 14px; }
@@ -138,7 +143,8 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 .menu button { width: 100%; min-height: 44px; padding: 8px 10px; background: none; border: 0; border-radius: 9px; text-align: left; overflow-wrap: anywhere; }
 .menu .row { display: flex; border-top: 1px solid var(--line); margin-top: 6px; padding-top: 6px; }
 .menu .row button { text-align: center; }
-.menu .aim, .panel .aim { background: var(--soft); box-shadow: inset 0 0 0 2px var(--accent); }
+.menu .aim, .panel .aim { box-shadow: inset 0 0 0 2px var(--accent); }
+.tabs [aria-selected=true].aim { box-shadow: inset 0 0 0 2px #111; }
 .dock { left: 14px; bottom: 164px; width: 176px; padding: 8px; }
 .dock video { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px; background: #000; transform: scaleX(-1); display: block; }
 .dock p { font-size: 13px; padding: 6px 2px; min-height: 48px; }
@@ -164,6 +170,12 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 <section class="panel" id="panel" role="dialog" aria-labelledby="title" hidden>
     <div class="head"><h2 id="title">Accessibility</h2>
         <button class="icon" data-do="close" aria-label="Close accessibility menu"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="tabs" role="tablist" aria-label="Accessibility options">
+        <button role="tab" id="tab-page" aria-controls="page-page">Page</button>
+        <button role="tab" id="tab-pointer" aria-controls="page-pointer">Pointer</button>
+        <button role="tab" id="tab-gestures" aria-controls="page-gestures">Gestures</button>
+    </div>
+    <div class="page" role="tabpanel" id="page-page" aria-labelledby="tab-page" tabindex="0">
     <h3>Move around</h3>
     <div class="grid">
         <button class="btn" data-do="back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Previous</button>
@@ -179,13 +191,14 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
         <button class="btn" data-do="zoomreset"></button>
         <button class="btn" data-do="zoomin" aria-label="Make page larger"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
     </div>
-    <div class="block">
+    </div>
+    <div class="page" role="tabpanel" id="page-pointer" aria-labelledby="tab-pointer" tabindex="0">
         <button class="switch" role="switch" data-do="pointer" aria-checked="false">Pointer helper<span class="track"></span></button>
         <p class="note">Outlines the closest link or button. Click an empty area to see the best options nearby.</p>
     </div>
-    <div class="block">
+    <div class="page" role="tabpanel" id="page-gestures" aria-labelledby="tab-gestures" tabindex="0">
         <button class="switch" role="switch" data-do="hands" aria-checked="false">Hand gestures<span class="track"></span></button>
-        <p class="note">Uses your camera. Video stays on your device and is never recorded. The first start downloads about 20 MB.</p>
+        <p class="note">Uses your camera. Video stays on your device. First use downloads about 20 MB.</p>
         <div class="guide">Gesture guide<button class="btn" data-do="motion"></button></div>
         <ul>${GUIDE}</ul>
     </div>
@@ -570,6 +583,30 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
             $('[data-do=close]').focus({ preventScroll: true });
         } else if (hadFocus) fab.focus({ preventScroll: true });
     }
+
+    const tabs = [...root.querySelectorAll('[role=tab]')];
+    function selectTab(chosen) {
+        for (const tab of tabs) {
+            const on = tab === chosen;
+            tab.setAttribute('aria-selected', on);
+            tab.tabIndex = on ? 0 : -1; // arrow keys move between tabs
+            $('#' + tab.getAttribute('aria-controls')).hidden = !on;
+        }
+    }
+    selectTab(tabs[0]);
+    $('.tabs').addEventListener('click', e => {
+        const tab = e.target.closest('[role=tab]');
+        if (tab) selectTab(tab);
+    });
+    $('.tabs').addEventListener('keydown', e => {
+        const at = tabs.indexOf(root.activeElement);
+        const to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (to === undefined) return;
+        e.preventDefault();
+        const tab = tabs[(to + tabs.length) % tabs.length];
+        selectTab(tab);
+        tab.focus();
+    });
 
     let motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
     function setMotion(on) {
