@@ -4,6 +4,7 @@
  *  - page zoom, scrolling and previous / next page buttons
  *  - pointer helper: follows the cursor, outlines the closest link or button,
  *    and suggests the best options when an empty area is clicked
+ *  - the button can be dragged to either side, or held to tuck it behind an arrow
  *  - hand gestures through the camera (accessibility-hands.js, loaded on demand)
  *
  * Everything is drawn in a shadow root attached to <html>, outside <body>, so
@@ -17,7 +18,7 @@
 
     if (document.getElementById('sentra-a11y')) return;
 
-    const VERSION = '2';
+    const VERSION = '3';
     const HANDS_URL = new URL('accessibility-hands.js?v=' + VERSION, document.currentScript.src).href;
     const ZOOM_MIN = 0.8, ZOOM_MAX = 2, ZOOM_STEP = 0.1;
     const SCROLL_SPEED = 1800; // px per second at full hand travel
@@ -62,7 +63,7 @@
     root.innerHTML = `
 <style>
 :host { all: initial; position: fixed; inset: 0; z-index: 2147483000; pointer-events: none;
-    --bg: #161618; --fg: #fff; --muted: #b9b9bf; --line: #3a3a40; --soft: #26262a; --accent: #f48120;
+    --bg: #161618; --fg: #fff; --muted: #b9b9bf; --line: #3a3a40; --soft: #26262a; --accent: #f48120; --edge: 14px; --beside: 78px;
     font: 500 15px/1.4 "Plus Jakarta Sans", system-ui, sans-serif; color: var(--fg); }
 :host([data-theme=light]) { --bg: #fff; --fg: #17171a; --muted: #55555c; --line: #d4d4d9; --soft: #f1f1f3; }
 @media print { :host { display: none; } }
@@ -73,13 +74,22 @@ button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 button:disabled { opacity: .45; cursor: default; }
 svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 /* High enough to clear the audio player bar, low enough to clear the hero text. */
-.fab { position: absolute; left: 14px; bottom: 96px; width: 52px; height: 52px; border-radius: 50%;
+.fab { position: absolute; left: var(--edge); bottom: 96px; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; width: 52px; height: 52px; border-radius: 50%;
     border: 2px solid #fff; background: var(--accent); color: #111; display: grid; place-items: center; box-shadow: 0 4px 16px rgba(0,0,0,.35); }
 .fab:focus-visible { outline-color: #fff; box-shadow: 0 0 0 7px #111; }
-.fab svg { width: 28px; height: 28px; }
+.fab svg { width: 28px; height: 28px; pointer-events: none; }
+.fab.held { transform: scale(.8); transition: transform .6s; }
+.fab.dragging { cursor: grabbing; box-shadow: 0 10px 28px rgba(0,0,0,.5); }
+.tab { position: absolute; left: 0; bottom: 96px; width: 28px; height: 60px; padding: 0; display: grid; place-items: center;
+    background: var(--accent); color: #111; border: 2px solid #fff; border-left: 0; border-radius: 0 12px 12px 0; box-shadow: 0 4px 16px rgba(0,0,0,.35); }
+.tab:focus-visible { outline-color: #fff; box-shadow: 0 0 0 7px #111; }
+:host([data-side=right]) .fab { left: auto; right: var(--edge); }
+:host([data-side=right]) .tab { left: auto; right: 0; transform: scaleX(-1); }
+:host([data-side=right]) .panel { left: auto; right: var(--beside); }
+:host([data-side=right]) .dock { left: auto; right: var(--edge); }
 .panel, .menu, .dock { position: absolute; background: var(--bg); border: 1px solid var(--line); border-radius: 14px;
     box-shadow: 0 12px 40px rgba(0,0,0,.4); pointer-events: auto; }
-.panel { left: 78px; bottom: 12px; width: 320px; max-width: calc(100vw - 90px); height: min(440px, calc(100vh - 24px));
+.panel { left: var(--beside); bottom: 12px; width: 320px; max-width: calc(100vw - 90px); height: min(520px, calc(100vh - 24px));
     display: flex; flex-direction: column; padding: 12px 16px 0; }
 .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; margin-top: 6px; background: var(--soft); border-radius: 12px; flex: none; }
 .tabs button { min-height: 44px; padding: 4px; background: none; border: 0; border-radius: 9px; font-weight: 600; }
@@ -138,7 +148,7 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 .menu .row button { text-align: center; }
 .menu .aim, .panel .aim { box-shadow: inset 0 0 0 2px var(--accent); }
 .tabs [aria-selected=true].aim { box-shadow: inset 0 0 0 2px #111; }
-.dock { left: 14px; bottom: 164px; width: 176px; padding: 8px; }
+.dock { left: var(--edge); bottom: 164px; width: 176px; padding: 8px; }
 .dock video { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px; background: #000; transform: scaleX(-1); display: block; }
 .view { position: relative; }
 /* The dark gap in the middle of the bar is the resting zone. */
@@ -154,7 +164,7 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 .toast { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); background: #111; color: #fff; border: 1px solid #fff;
     border-radius: 10px; padding: 10px 16px; max-width: 80vw; }
 .toast:empty { display: none; }
-@media (max-width: 520px) { .fab { left: 8px; width: 46px; height: 46px; } .panel { left: 62px; max-width: calc(100vw - 72px); } .dock { width: 140px; } }
+@media (max-width: 520px) { :host { --edge: 8px; --beside: 62px; } .fab { width: 46px; height: 46px; } .panel { max-width: calc(100vw - 72px); } .dock { width: 140px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 <div class="outline" hidden></div>
@@ -189,6 +199,11 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
         <button class="btn" data-do="zoomreset"></button>
         <button class="btn" data-do="zoomin" aria-label="Make page larger"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
     </div>
+    <h3>This button</h3>
+    <div class="grid">
+        <button class="btn" data-do="side">Switch side</button>
+        <button class="btn" data-do="hide">Hide</button>
+    </div>
     </div>
     <div class="page" role="tabpanel" id="page-pointer" aria-labelledby="tab-pointer" tabindex="0">
         <button class="switch" role="switch" data-do="pointer" aria-checked="false">Pointer helper<span class="track"></span></button>
@@ -201,8 +216,11 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
         <ul>${GUIDE}</ul>
     </div>
 </section>
-<button class="fab" data-do="toggle" aria-label="Accessibility menu" aria-expanded="false" aria-controls="panel">
+<button class="fab" data-do="toggle" aria-label="Accessibility menu" aria-expanded="false" aria-controls="panel" title="Drag to move, hold to hide">
     <svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="1.6"/><path d="M4.5 8.5L12 10l7.5-1.5M12 10v4.5M12 14.5L8.5 21M12 14.5l3.5 6.5"/></svg>
+</button>
+<button class="tab" data-do="show" aria-label="Show accessibility button" title="Show accessibility button" hidden>
+    <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
 </button>
 <div class="toast" role="status"></div>`;
     document.documentElement.appendChild(host);
@@ -627,7 +645,95 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
     }
     setMotion(motion);
 
+    /* ---------- Moving and hiding the button ---------- */
+
+    const HOLD_TO_HIDE = 700; // ms
+    const tab = $('.tab');
+    let bottom = parseFloat(store.get('localStorage', 'a11yBottom')) || 96;
+
+    function place() {
+        // On the right, stay above the chat button in the corner.
+        const lowest = host.dataset.side === 'right' ? 96 : 12;
+        const at = Math.max(lowest, Math.min(bottom, innerHeight - 72));
+        fab.style.left = fab.style.right = '';
+        fab.style.bottom = tab.style.bottom = at + 'px';
+        // The camera preview goes above the button, or below it when there's no room.
+        const DOCK = 240;
+        dock.style.bottom = (at + 68 + DOCK < innerHeight ? at + 68 : Math.max(12, at - DOCK - 8)) + 'px';
+    }
+    function setSide(side) {
+        host.dataset.side = side;
+        store.set('localStorage', 'a11ySide', side);
+        place();
+    }
+    function setHidden(hidden, focus) {
+        fab.hidden = hidden;
+        tab.hidden = !hidden;
+        store.set('localStorage', 'a11yHidden', hidden ? '1' : '');
+        if (hidden) togglePanel(false);
+        if (focus) (hidden ? tab : fab).focus({ preventScroll: true });
+    }
+
+    let press = null, swallowClick = false;
+    function endPress() {
+        if (press) clearTimeout(press.timer);
+        press = null;
+        fab.classList.remove('held', 'dragging');
+    }
+    fab.addEventListener('pointerdown', e => {
+        if (e.button || press) return;
+        const box = fab.getBoundingClientRect();
+        press = { id: e.pointerId, x: e.clientX, y: e.clientY, left: box.left, bottom: innerHeight - box.bottom, size: box.width, moved: false };
+        fab.setPointerCapture(e.pointerId);
+        fab.classList.add('held');
+        const held = press;
+        press.timer = setTimeout(() => {
+            // Browsers deliver movement once per frame, so on a busy page a drag
+            // can arrive late. Let two frames pass before calling this a hold.
+            requestAnimationFrame(() => requestAnimationFrame(() => {
+                if (press !== held || held.moved) return;
+                endPress();
+                swallowClick = true;
+                setHidden(true);
+                say('Button hidden. Press the arrow at the edge to bring it back.');
+            }));
+        }, HOLD_TO_HIDE);
+    });
+    fab.addEventListener('pointermove', e => {
+        if (!press || e.pointerId !== press.id) return;
+        const dx = e.clientX - press.x, dy = e.clientY - press.y;
+        if (!press.moved) {
+            if (Math.hypot(dx, dy) < 8) return; // a shaky hand is not a drag
+            press.moved = true;
+            clearTimeout(press.timer);
+            fab.classList.remove('held');
+            fab.classList.add('dragging');
+            togglePanel(false);
+        }
+        fab.style.right = 'auto';
+        fab.style.left = Math.max(4, Math.min(press.left + dx, innerWidth - press.size - 4)) + 'px';
+        fab.style.bottom = Math.max(4, Math.min(press.bottom - dy, innerHeight - press.size - 4)) + 'px';
+    });
+    fab.addEventListener('pointerup', () => {
+        if (press && press.moved) {
+            swallowClick = true;
+            const box = fab.getBoundingClientRect();
+            bottom = innerHeight - box.bottom;
+            store.set('localStorage', 'a11yBottom', Math.round(bottom));
+            setSide(box.left + box.width / 2 < innerWidth / 2 ? 'left' : 'right');
+        }
+        endPress();
+    });
+    fab.addEventListener('pointercancel', () => { endPress(); place(); });
+    fab.addEventListener('contextmenu', e => { if (press) e.preventDefault(); }); // long press on touch screens
+    // The click that follows a drag or hold must not open the menu.
+    addEventListener('pointerup', () => setTimeout(() => { swallowClick = false; }), true);
+    addEventListener('resize', place);
+
     const commands = {
+        side: () => setSide(host.dataset.side === 'right' ? 'left' : 'right'),
+        hide: () => { setHidden(true, true); say('Button hidden. Press the arrow at the edge to bring it back.'); },
+        show: () => setHidden(false, true),
         motion: () => setMotion(!motion),
         toggle: () => togglePanel(panel.hidden),
         close: () => togglePanel(false),
@@ -645,6 +751,7 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
     };
     root.addEventListener('click', e => {
         const button = e.target.closest('[data-do]');
+        if (swallowClick && e.isTrusted) return;
         if (button) commands[button.dataset.do]();
     });
     document.addEventListener('keydown', e => {
@@ -655,6 +762,8 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
 
     /* ---------- Restore choices from earlier pages ---------- */
 
+    setSide(store.get('localStorage', 'a11ySide') === 'right' ? 'right' : 'left');
+    if (store.get('localStorage', 'a11yHidden')) setHidden(true);
     setZoom(parseFloat(store.get('localStorage', 'a11yZoom')) || 1, true);
     if (store.get('localStorage', 'a11yPointer')) setPointer(true);
     if (store.get('sessionStorage', 'a11yHands') && navigator.permissions) {
