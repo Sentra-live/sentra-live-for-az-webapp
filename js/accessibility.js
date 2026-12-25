@@ -18,7 +18,7 @@
 
     if (document.getElementById('sentra-a11y')) return;
 
-    const VERSION = '3';
+    const VERSION = '4';
     const HANDS_URL = new URL('accessibility-hands.js?v=' + VERSION, document.currentScript.src).href;
     const ZOOM_MIN = 0.8, ZOOM_MAX = 2, ZOOM_STEP = 0.1;
     const SCROLL_SPEED = 1800; // px per second at full hand travel
@@ -683,21 +683,10 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
     fab.addEventListener('pointerdown', e => {
         if (e.button || press) return;
         const box = fab.getBoundingClientRect();
-        press = { id: e.pointerId, x: e.clientX, y: e.clientY, left: box.left, bottom: innerHeight - box.bottom, size: box.width, moved: false };
+        press = { id: e.pointerId, x: e.clientX, y: e.clientY, at: e.timeStamp, left: box.left, bottom: innerHeight - box.bottom, size: box.width, moved: false };
         fab.setPointerCapture(e.pointerId);
         fab.classList.add('held');
-        const held = press;
-        press.timer = setTimeout(() => {
-            // Browsers deliver movement once per frame, so on a busy page a drag
-            // can arrive late. Let two frames pass before calling this a hold.
-            requestAnimationFrame(() => requestAnimationFrame(() => {
-                if (press !== held || held.moved) return;
-                endPress();
-                swallowClick = true;
-                setHidden(true);
-                say('Button hidden. Press the arrow at the edge to bring it back.');
-            }));
-        }, HOLD_TO_HIDE);
+        press.timer = setTimeout(() => say('Let go to hide this button'), HOLD_TO_HIDE);
     });
     fab.addEventListener('pointermove', e => {
         if (!press || e.pointerId !== press.id) return;
@@ -706,6 +695,7 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
             if (Math.hypot(dx, dy) < 8) return; // a shaky hand is not a drag
             press.moved = true;
             clearTimeout(press.timer);
+            toast.textContent = '';
             fab.classList.remove('held');
             fab.classList.add('dragging');
             togglePanel(false);
@@ -714,8 +704,15 @@ li svg .a-hold { stroke-dasharray: 100; animation-name: hold; animation-timing-f
         fab.style.left = Math.max(4, Math.min(press.left + dx, innerWidth - press.size - 4)) + 'px';
         fab.style.bottom = Math.max(4, Math.min(press.bottom - dy, innerHeight - press.size - 4)) + 'px';
     });
-    fab.addEventListener('pointerup', () => {
-        if (press && press.moved) {
+    // Holding is judged on release, from the times of the press and release
+    // themselves: on a busy page movement can arrive late, and judging any
+    // earlier would mistake a drag for a hold.
+    fab.addEventListener('pointerup', e => {
+        if (press && !press.moved && e.timeStamp - press.at >= HOLD_TO_HIDE) {
+            swallowClick = true;
+            setHidden(true);
+            say('Button hidden. Press the arrow at the edge to bring it back.');
+        } else if (press && press.moved) {
             swallowClick = true;
             const box = fab.getBoundingClientRect();
             bottom = innerHeight - box.bottom;
