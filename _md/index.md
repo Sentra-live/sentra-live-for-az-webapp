@@ -99,6 +99,208 @@ Detect equipment deterioration before failure disrupts operations.
 
 ](https://sentratech.in/solutions/predictive-maintenance-condition-monitoring.html)
 
+AI-Based Monitoring
+
+## From monitoring to maintenance, with AI at every stage
+
+See what AI does at each stage of an asset’s life, which of our solutions it supports, and where it fits in projects we have worked on.
+
+[How our AI works, and its limits](https://sentratech.in/technology/ai-in-shm.html)
+
+![Wireless sensors installed on a bridge pier](https://sentratech.in/image/solutions/Homepage/Structural%20Health%20Monitoring.webp)
+
+### AI that learns how your structure normally behaves
+
+Sensors record strain, tilt, vibration and displacement around the clock. AI reads the stream and points engineers to the readings that do not fit.
+
+- **Anomaly detection**Learns the normal pattern from a structure’s own history and flags what departs from it.
+
+- **Weather and traffic separation**Accounts for temperature and load first, because they move readings more than early damage does.
+
+- **Alerts engineers can act on**Each alert names the component and maps to an engineering threshold.
+
+#### Solutions
+
+- [Structural Health Monitoring](https://sentratech.in/solutions/structural-health-monitoring.html)
+
+- [Railway Bridge Monitoring](https://sentratech.in/solutions/railway-bridge-monitoring.html)
+
+- [Geotechnical & Foundation Monitoring](https://sentratech.in/solutions/geotechnical-and-foundation-monitoring.html)
+
+- [Construction Vibration Monitoring](https://sentratech.in/solutions/construction-vibration-monitoring.html)
+
+[ Highway bridge
+
+#### Structural Health Monitoring of Highway Bridges
+
+A year of continuous data on a 30-year-old bridge carrying about 55,000 vehicles a day.
+
+**Where AI helps**A full year of seasons and traffic is the baseline anomaly detection needs to tell a real change from a hot day.
+
+Read case study ](https://sentratech.in/case-studies/structural-health-monitoring-of-highway-bridges.html) [ Railway bridge
+
+#### IoT Monitoring on a 1960s Railway Bridge
+
+Strain, deflection, vibration and tilt logged at 100 Hz for three months under live trains.
+
+**Where AI helps**Anomaly detection can screen every train pass and bring forward the few that need an engineer’s attention.
+
+Read case study ](https://sentratech.in/case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html)
+
+![Illustration of cracks and corrosion highlighted on a steel railway bridge](https://sentratech.in/image/technology/shm-ai-inspection.webp)
+
+### AI that finds and measures defects in drone imagery
+
+Drones reach what inspectors cannot. Computer vision then checks every image the same way, on every visit.
+
+- **Crack and rust detection**Neural networks trained on bridge defects mark cracks and corrosion on the 3D model.
+
+- **Measurement and severity**Crack width and depth are estimated, located by GPS and graded Low, Moderate or Critical.
+
+- **Scan-to-scan comparison**Each scan is compared with the last, so a growing defect stands out.
+
+#### Solutions
+
+- [Bridge Inspection & Condition Assessment](https://sentratech.in/solutions/bridge-inspection-and-condition-assessment.html)
+
+- [Advanced Non-Destructive Testing](https://sentratech.in/solutions/advanced-non-destructive-testing-ndt.html)
+
+[ Indian Railways
+
+#### BridgePulse: AI and Drone Bridge Inspection
+
+Bridges across Andhra Pradesh scanned by drone, with every defect recorded and tracked between visits.
+
+**AI in this project**Detects cracks and rust, grades severity and shows engineers which defects are growing.
+
+Read case study ](https://sentratech.in/case-studies/bridgepluse-ai-and-drone-technology-for-bridge-health-monitoring.html) [ XGRIDS comparison study
+
+#### Handheld SLAM vs TLS for Bridge Surveys
+
+A full bridge survey finished in about 6 hours instead of 7.5 days, within 1 cm of the static scan.
+
+**AI in this study**The scanner’s AI pipeline removed about 90% of moving traffic and people from the point cloud.
+
+Read case study ](https://sentratech.in/case-studies/handheld-slam-vs-tls-highway-bridge-surveys.html)
+
+![Fatigue and residual life assessment of a steel structure](https://sentratech.in/image/solutions/Homepage/Fatigue%20%26%20Residual%20Life%20Assessment.webp)
+
+### AI narrows the search. Engineering models decide.
+
+How much life is left is a safety decision, so every step has to be checkable. AI prepares the evidence and proven engineering methods give the answer.
+
+- **Cleaner evidence**Temperature and traffic effects are separated from the response that matters.
+
+- **Alerts checked against reality**Load tests, known events and inspection findings are used to validate what the AI flags.
+
+- **Physics-based life estimates**Rainflow counting, S-N curves and calibrated finite element models set the residual life.
+
+#### Solutions
+
+- [Fatigue & Residual Life Assessment](https://sentratech.in/solutions/fatigue-and-residual-life-assessment.html)
+
+- [Bridge Load Testing](https://sentratech.in/solutions/bridge-load-testing.html)
+
+- [Consulting & Advisory Services](https://sentratech.in/solutions/consulting-and-advisory-services.html)
+
+[ Railway bridge
+
+#### Residual Life from Live Train Data
+
+Fatigue index of 0.63 against a limit of 1.0, with 12 to 15 years of residual life estimated.
+
+**Where AI helps**With monitoring kept on after the assessment, a flagged change in behaviour can prompt a fresh calculation.
+
+Read case study ](https://sentratech.in/case-studies/iot-bridge-monitoring-and-sensor-installation-on-railway-bridges.html) [ South Central Railway
+
+#### Fatigue Life Assessment and Load Testing
+
+A method for assessing two steel bridges for 25 t axle loads, using sensors, load tests and a calibrated model.
+
+**Where AI helps**Load tests give known events to check anomaly alerts against before anyone relies on them.
+
+Read case study ](https://sentratech.in/case-studies/railway-bridge-fatigue-life-assessment-load-testing.html)
+
+![Illustration of a layered digital twin of a steel railway bridge with sensor points](https://sentratech.in/image/technology/shm-digital-twin.webp)
+
+### AI findings, shown exactly where they happen
+
+A digital twin gives each reading, defect and repair a place on the 3D model. AI results stop being rows in a report and become something your team can see.
+
+- **Alerts on the component**Sensor channels are tied to model components, so an anomaly opens on the member it concerns.
+
+- **Defects on the model**Detected cracks and rust are overlaid on the 3D structure and kept with its history.
+
+- **Faster scan to model**AI-assisted clean-up strips moving objects from point clouds before modelling starts.
+
+#### Solutions
+
+- [Digital Twin](https://sentratech.in/solutions/digital-twin.html)
+
+- [Digital Engineering & Documentation](https://sentratech.in/solutions/digital-engineering-and-documentation.html)
+
+[ Amaravati, Andhra Pradesh
+
+#### Amaravati Capital City Digital Twin
+
+Land, BIM, construction, drone, CCTV and IoT data on one map for the city’s command centre.
+
+**Where AI helps**With every feed on one map, an anomaly can be read next to the assets and activity around it.
+
+Read case study ](https://sentratech.in/case-studies/amaravati-capital-city-digital-twin.html) [ South Central Railway
+
+#### Railway Bridge Digital Twin
+
+A 40.23 m steel span captured by drone and LiDAR, then modelled component by component.
+
+**Where AI helps**Defects found in later drone surveys can attach to the exact member they affect.
+
+Read case study ](https://sentratech.in/case-studies/railway-bridge-digital-twin-drone-lidar-inspection.html) [ Hospital, Kerala
+
+#### LiDAR Scanning for VPS Navigation
+
+A working hospital scanned indoors and outdoors in two days, without tripods in corridors.
+
+**Where AI helps**The scan is the 3D map the client’s own app needs to match what a phone camera sees and guide visitors.
+
+Read case study ](https://sentratech.in/case-studies/hospital-lidar-scanning-vps-navigation-kerala.html)
+
+![Maintenance engineer reviewing equipment condition on a tablet beside a pump motor](https://sentratech.in/image/solutions/landing-pages/predictive/step4.webp)
+
+### AI that helps you fix the right thing first
+
+Monitoring pays off when it changes what gets repaired and when. AI findings feed a maintenance plan based on condition, not only on the calendar.
+
+- **Priority by severity**Graded defects show which repairs come first and which can wait.
+
+- **Early signs in equipment**Vibration and temperature trends reveal bearing wear, imbalance and misalignment.
+
+- **Follow-up after repair**New scans and readings show whether the repair has held.
+
+#### Solutions
+
+- [Predictive Maintenance & Condition Monitoring](https://sentratech.in/solutions/predictive-maintenance-condition-monitoring.html)
+
+- [Asset Monitoring & Management](https://sentratech.in/solutions/asset-monitoring-and-management-solutions.html)
+
+[ TGNPDCL, Telangana
+
+#### Bathupally Substation Digital Twin
+
+Maintenance points, measurements and construction records attached to each piece of equipment.
+
+**Where AI helps**Once sensors are added, condition alerts can open on the transformer or gantry they refer to.
+
+Read case study ](https://sentratech.in/case-studies/substation-digital-asset-management-predictive-maintenance.html) [ APCRDA, Amaravati
+
+#### Digital Twin and Facility Management
+
+Service requests, work orders and assets on one platform linked to the building model.
+
+**Where AI helps**As building systems are connected, early warnings can become planned work orders.
+
+Read case study ](https://sentratech.in/case-studies/apcrda-digital-twin-facility-management.html)
+
 Applications
 
 ## Tailored for Every Sector

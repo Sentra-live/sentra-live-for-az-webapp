@@ -1,0 +1,98 @@
+/* Homepage "AI-Based Monitoring" section: lifecycle tabs from monitoring to maintenance. */
+.aim-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:36px}
+.aim-head-side{display:flex;flex-direction:column;gap:14px}
+
+.aim{
+    --aim-surface:rgba(255,255,255,.04);
+    --aim-line:rgba(255,255,255,.09);
+    --aim-heading:var(--primary);
+    --aim-text:rgba(255,255,255,.74);
+    --aim-page:#0a0a0a;
+    --aim-link:#f48120;
+}
+body.lightmode .aim{
+    --aim-surface:#fff;
+    --aim-line:rgba(24,28,32,.1);
+    --aim-heading:#181c20;
+    --aim-text:#5b636b;
+    --aim-page:#fff;
+    --aim-link:#ba5a09; /* AA contrast on white */
+}
+
+/* Stage rail */
+.aim-tabs{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:32px}
+.aim-tabs[hidden]{display:none}
+.aim-tabs::before{content:"";position:absolute;top:26px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,#f48120 var(--aim-progress,0%),var(--aim-line) var(--aim-progress,0%))}
+.aim .aim-tab{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0;background:none;border:0;color:var(--aim-text);font:600 15px/1.3 var(--global-font);cursor:pointer}
+.aim-tab-icon{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--aim-page);border:2px solid var(--aim-line);color:var(--aim-text);transition:background-color .25s ease,border-color .25s ease,color .25s ease}
+.aim-tab-icon .material-symbols-outlined{font-size:24px}
+.aim-tab.is-done .aim-tab-icon,.aim-tab:hover .aim-tab-icon{border-color:#f48120;color:#f48120}
+.aim .aim-tab[aria-selected="true"]{color:var(--aim-heading)}
+.aim-tab[aria-selected="true"] .aim-tab-icon{background:#f48120;border-color:#f48120;color:#fff}
+.aim-tab:focus-visible{outline:none}
+.aim-tab:focus-visible .aim-tab-icon,.aim a:focus-visible{outline:2px solid #f48120;outline-offset:3px}
+
+/* Panel (all panels stay stacked and readable if JavaScript is off) */
+.aim-panel+.aim-panel{margin-top:56px}
+.aim.is-ready .aim-panel{margin-top:0}
+.aim-panel[hidden]{display:none}
+.aim.is-ready .aim-panel{animation:aim-in .35s ease}
+@keyframes aim-in{from{opacity:0;transform:translateY(8px)}}
+
+.aim-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.aim-media{align-self:stretch;min-height:360px;position:relative;border-radius:24px;overflow:hidden}
+.aim-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.aim-copy h3{font-size:26px;font-weight:700;line-height:1.25;letter-spacing:-.01em;color:var(--aim-heading);margin:0 0 12px;text-wrap:balance}
+.aim-copy>p{font-size:15px;line-height:1.65;color:var(--aim-text);margin:0 0 22px}
+.aim-ai{list-style:none;margin:0;padding:0}
+.aim-ai li{position:relative;padding:14px 0 14px 30px;border-top:1px solid var(--aim-line)}
+.aim-ai li:last-child{padding-bottom:0}
+.aim-ai li::before{content:"\f00c";font:900 13px/1 "Font Awesome 6 Free";position:absolute;left:2px;top:19px;color:#f48120}
+.aim-ai strong{display:block;font-size:15px;font-weight:700;line-height:1.4;color:var(--aim-heading)}
+.aim-ai span{display:block;font-size:14px;line-height:1.55;color:var(--aim-text);margin-top:2px}
+
+/* Solutions row */
+.aim-solutions{display:flex;align-items:center;gap:12px 20px;margin:32px 0 20px}
+.aim-solutions h4{font-size:15px;font-weight:700;line-height:1.3;color:var(--aim-heading);margin:0;flex-shrink:0}
+.aim-solutions ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.aim .aim-solutions a{display:block;padding:9px 16px;border-radius:50px;border:1px solid var(--aim-line);background:var(--aim-surface);font-size:13px;font-weight:600;line-height:1.3;color:var(--aim-heading);text-decoration:none;transition:border-color .25s ease,color .25s ease}
+.aim .aim-solutions a:hover{border-color:#f48120;color:var(--aim-link)}
+
+/* Case studies */
+.aim-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.aim-cases[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.aim .aim-case{display:flex;flex-direction:column;padding:26px;border-radius:18px;background:var(--aim-surface);border:1px solid var(--aim-line);color:var(--aim-text);text-decoration:none;transition:border-color .25s ease,box-shadow .25s ease}
+.aim .aim-case:hover{border-color:rgba(244,129,32,.5);box-shadow:0 14px 32px rgba(0,0,0,.12);color:var(--aim-text)}
+.aim-case-client{font-size:13px;font-weight:600;line-height:1.4;margin-bottom:6px}
+.aim-case h4{font-size:18px;font-weight:700;line-height:1.35;color:var(--aim-heading);margin:0 0 8px}
+.aim-case p{font-size:14px;line-height:1.6;color:inherit;margin:0 0 18px}
+.aim-case-ai{margin-top:auto;padding:14px 16px;border-radius:12px;background:rgba(244,129,32,.09);font-size:14px;line-height:1.55}
+.aim-case-ai strong{display:block;font-size:13px;font-weight:700;color:var(--aim-link);margin-bottom:2px}
+.aim-case-ai span{color:var(--aim-heading)}
+body:not(.lightmode) .aim-case-ai span{color:rgba(255,255,255,.88)}
+.aim-case-more{margin-top:18px;font-size:14px;font-weight:600;color:var(--aim-link)}
+.aim-case-more i{font-size:12px;margin-left:6px;transition:transform .25s ease}
+.aim-case:hover .aim-case-more i{transform:translateX(4px)}
+
+@media (max-width:991px){
+    .aim-head,.aim-main{grid-template-columns:minmax(0,1fr)}
+    .aim-main{gap:28px}
+    .aim-media{min-height:0;aspect-ratio:16/9}
+    .aim-cases[data-count="3"]{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:767px){
+    .aim-tabs{margin-bottom:24px}
+    .aim-tabs::before{top:21px}
+    .aim .aim-tab{font-size:12px;gap:8px}
+    .aim-tab-icon{width:44px;height:44px}
+    .aim-tab-icon .material-symbols-outlined{font-size:20px}
+    .aim-media{border-radius:18px}
+    .aim-copy h3{font-size:22px}
+    .aim-solutions{flex-direction:column;align-items:flex-start}
+    .aim-cases{grid-template-columns:minmax(0,1fr);gap:14px}
+    .aim .aim-case{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){
+    .aim.is-ready .aim-panel{animation:none}
+    .aim *{transition:none!important}
+}
